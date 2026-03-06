@@ -20,17 +20,20 @@ export default function Collaborators() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {/* Card 1 */}
           <div className="border border-gray-200 dark:border-gray-800 rounded-2xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all bg-white dark:bg-gray-900 group">
-            <div className="w-12 h-12 bg-gray-50 dark:bg-gray-800 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-primary/10 transition-colors">
-              <span className="text-2xl">🏛️</span>
+            <div className="h-20 flex items-center mb-6">
+              <img src="/assets/logo_puebla_gob.svg" alt="Gobierno de Puebla" className="h-full object-contain opacity-90 group-hover:opacity-100 transition-opacity" />
             </div>
             <h3 className="text-xl font-bold text-brand-text-body mb-3">{t("feature1.title") || "Gobierno e Instituciones"}</h3>
-            <p className="text-brand-text text-sm leading-relaxed">{t("feature1.description") || "Fomentando el crecimiento económico a través de alianzas estratégicas."}</p>
+            <p className="text-brand-text text-sm leading-relaxed mb-4">{t("feature1.description") || "Fomentando el crecimiento económico a través de alianzas estratégicas."}</p>
+            <a href="https://www.puebla.gob.mx/" target="_blank" rel="noopener noreferrer" className="text-brand-primary font-medium hover:underline text-sm flex items-center gap-1">
+              Conoce más <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
 
           {/* Card 2 */}
           <div className="border border-gray-200 dark:border-gray-800 rounded-2xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all bg-white dark:bg-gray-900 group">
-            <div className="w-12 h-12 bg-gray-50 dark:bg-gray-800 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-primary/10 transition-colors">
-              <span className="text-2xl">🤝</span>
+            <div className="h-20 flex items-center mb-6">
+              <img src="/assets/DES-ECO-TRABAJO_02.png" alt="Iniciativa Privada" className="h-full object-contain opacity-90 group-hover:opacity-100 transition-opacity" />
             </div>
             <h3 className="text-xl font-bold text-brand-text-body mb-3">{t("feature2.title") || "Iniciativa Privada"}</h3>
             <p className="text-brand-text text-sm leading-relaxed mb-4">{t("feature2.description") || "Aportando innovación tecnológica e infraestructura compartida."}</p>
