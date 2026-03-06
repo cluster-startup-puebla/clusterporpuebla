@@ -1,0 +1,18 @@
+{
+  "HomePage": {
+    "title": "Bienvenido a la app",
+    "description": "Esta es una aplicación de directorio. Para comenzar, edita el archivo page.tsx.",
+    "lookingFor": "¿Buscas un punto de partida o más instrucciones? Dirígete a",
+    "templates": "Plantillas",
+    "or": "o el",
+    "learning": "Centro de Aprendizaje",
+    "deployNow": "Desplegar ahora",
+    "documentation": "Documentación"
+  },
+  "Common": {
+    "language": "Idioma",
+    "changeLanguage": "Cambiar idioma",
+    "selectLanguage": "Seleccionar idioma",
+    "loading": "Cargando..."
+  }
+}

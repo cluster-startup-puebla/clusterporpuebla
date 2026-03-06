@@ -1,0 +1,18 @@
+{
+  "HomePage": {
+    "title": "Welcome to the app",
+    "description": "This is a directory application. To get started, edit the page.tsx file.",
+    "lookingFor": "Looking for a starting point or more instructions? Head over to",
+    "templates": "Templates",
+    "or": "or the",
+    "learning": "Learning",
+    "deployNow": "Deploy Now",
+    "documentation": "Documentation"
+  },
+  "Common": {
+    "language": "Language",
+    "changeLanguage": "Change language",
+    "selectLanguage": "Select language",
+    "loading": "Loading..."
+  }
+}
