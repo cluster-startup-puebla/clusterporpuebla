@@ -1,13 +1,68 @@
 {
-  "HomePage": {
-    "title": "Welcome to the app",
-    "description": "This is a directory application. To get started, edit the page.tsx file.",
-    "lookingFor": "Looking for a starting point or more instructions? Head over to",
-    "templates": "Templates",
-    "or": "or the",
-    "learning": "Learning",
-    "deployNow": "Deploy Now",
-    "documentation": "Documentation"
+  "Navigation": {
+    "home": "Home",
+    "clusters": "Clusters",
+    "directory": "Directory",
+    "resources": "Resources",
+    "contact": "Contact",
+    "registerCompany": "Register Company"
+  },
+  "Hero": {
+    "title": "Discover the Puebla Industrial Ecosystem",
+    "subtitle": "Connect with the 24 industrial clusters that drive economic development in Puebla. An integrated network of innovation, talent, and opportunities.",
+    "searchPlaceholder": "Search by industry, sector or region...",
+    "searchButton": "Search",
+    "badge1": "Manufacturing",
+    "badge2": "Automotive",
+    "badge3": "Innovation"
+  },
+  "Collaborators": {
+    "title": "Driven in Collaboration with",
+    "subtitle": "A joint effort to strengthen the industrial competitiveness of Puebla",
+    "feature1": {
+      "title": "Government of the State of Puebla",
+      "description": "In strategic alliance with the state government to promote sustainable industrial growth and quality job generation throughout Puebla."
+    },
+    "feature2": {
+      "title": "SEDETRA",
+      "description": "With SEDETRA's support, we articulate public policies that strengthen production chains and promote investment in Puebla's strategic sectors.",
+      "link": "https://sedetra.puebla.gob.mx/"
+    },
+    "feature3": {
+      "title": "To be confirmed",
+      "description": "Space reserved for third collaborating institution"
+    }
+  },
+  "Clusters": {
+    "title": "Explore Our 24 Industrial Clusters",
+    "subtitle": "Each cluster represents an articulated ecosystem of companies, talent, and specialized infrastructure. Find your sector and connect with business opportunities, collaboration, and growth.",
+    "companies": "active companies",
+    "location": "Location",
+    "viewMore": "View more"
+  },
+  "CTA": {
+    "title": "Do You Want to Join a Cluster?",
+    "description": "Join a business association in your sector and strengthen your business. Clusters group private companies to articulate joint actions, access support programs, share knowledge, and amplify growth opportunities.",
+    "button": "Request Affiliation"
+  },
+  "Footer": {
+    "column1": {
+      "title": "Directory",
+      "links": ["Home", "All Clusters", "Cluster Map", "Statistics"]
+    },
+    "column2": {
+      "title": "Resources",
+      "links": ["Support Programs", "Tax Incentives", "Calls for Proposals", "News"]
+    },
+    "column3": {
+      "title": "Institutional",
+      "links": ["About Us", "Contact", "Privacy Policy", "Terms of Use"]
+    },
+    "column4": {
+      "title": "Follow Us",
+      "links": ["Facebook", "Twitter", "LinkedIn", "YouTube", "Instagram"]
+    },
+    "copyright": "© 2025 Directory of Industrial Clusters of Puebla. Initiative in collaboration with the Government of the State of Puebla and SEDETRA."
   },
   "Common": {
     "language": "Language",

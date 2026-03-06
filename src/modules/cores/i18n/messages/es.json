@@ -1,13 +1,68 @@
 {
-  "HomePage": {
-    "title": "Bienvenido a la app",
-    "description": "Esta es una aplicación de directorio. Para comenzar, edita el archivo page.tsx.",
-    "lookingFor": "¿Buscas un punto de partida o más instrucciones? Dirígete a",
-    "templates": "Plantillas",
-    "or": "o el",
-    "learning": "Centro de Aprendizaje",
-    "deployNow": "Desplegar ahora",
-    "documentation": "Documentación"
+  "Navigation": {
+    "home": "Inicio",
+    "clusters": "Clusters",
+    "directory": "Directorio",
+    "resources": "Recursos",
+    "contact": "Contacto",
+    "registerCompany": "Registrar Empresa"
+  },
+  "Hero": {
+    "title": "Descubre el Ecosistema Industrial Poblano",
+    "subtitle": "Conecta con los 24 clusters industriales que articulan el desarrollo económico de Puebla. Una red integrada de innovación, talento y oportunidades.",
+    "searchPlaceholder": "Busca por industria, sector o región...",
+    "searchButton": "Buscar",
+    "badge1": "Manufactura",
+    "badge2": "Automotriz",
+    "badge3": "Innovación"
+  },
+  "Collaborators": {
+    "title": "Impulsado en Colaboración con",
+    "subtitle": "Un esfuerzo conjunto para fortalecer la competitividad industrial de Puebla",
+    "feature1": {
+      "title": "Gobierno del Estado de Puebla",
+      "description": "En alianza estratégica con el gobierno estatal para promover el crecimiento industrial sostenible y la generación de empleos de calidad en todo el territorio poblano."
+    },
+    "feature2": {
+      "title": "SEDETRA",
+      "description": "Con el respaldo de SEDETRA, articulamos políticas públicas que fortalecen las cadenas productivas y fomentan la inversión en los sectores estratégicos de Puebla.",
+      "link": "https://sedetra.puebla.gob.mx/"
+    },
+    "feature3": {
+      "title": "Por confirmar",
+      "description": "Espacio reservado para tercera institución colaboradora"
+    }
+  },
+  "Clusters": {
+    "title": "Explora Nuestros 24 Clusters Industriales",
+    "subtitle": "Cada cluster representa un ecosistema articulado de empresas, talento e infraestructura especializada. Encuentra tu sector y conecta con oportunidades de negocio, colaboración y crecimiento.",
+    "companies": "empresas activas",
+    "location": "Ubicación",
+    "viewMore": "Ver más"
+  },
+  "CTA": {
+    "title": "¿Quieres Afiliarte a un Cluster?",
+    "description": "Únete a una asociación empresarial de tu sector y fortalece tu negocio. Los clusters agrupan empresas privadas para articular acciones conjuntas, acceder a programas de apoyo, compartir conocimiento y amplificar oportunidades de crecimiento.",
+    "button": "Solicitar Afiliación"
+  },
+  "Footer": {
+    "column1": {
+      "title": "Directorio",
+      "links": ["Inicio", "Todos los Clusters", "Mapa de Clusters", "Estadísticas"]
+    },
+    "column2": {
+      "title": "Recursos",
+      "links": ["Programas de Apoyo", "Incentivos Fiscales", "Convocatorias", "Noticias"]
+    },
+    "column3": {
+      "title": "Institucional",
+      "links": ["Acerca de", "Contacto", "Política de Privacidad", "Términos de Uso"]
+    },
+    "column4": {
+      "title": "Síguenos",
+      "links": ["Facebook", "Twitter", "LinkedIn", "YouTube", "Instagram"]
+    },
+    "copyright": "© 2025 Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA."
   },
   "Common": {
     "language": "Idioma",
