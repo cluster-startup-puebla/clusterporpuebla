@@ -20,7 +20,7 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <h4 className="font-bold text-lg text-brand-text-body mb-4">{t("column1.title") || "Home"}</h4>
             <div className="pr-8">
-              <p className="font-bold text-xl text-brand-primary mb-2">Directorio Institucional</p>
+              <p className="font-bold text-xl text-brand-primary mb-2">ClusterXpuebla</p>
               <p className="text-brand-text text-sm leading-relaxed mb-6">
                 Encuentra las mejores empresas y conecta directamente. El directorio oficial de clusters para potenciar el desarrollo económico.
               </p>
@@ -62,14 +62,10 @@ export default function Footer() {
         </div>
 
         {/* Bottom Section */}
-        <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-100 dark:border-gray-800">
-          <p className="text-sm text-gray-400 mb-4 md:mb-0">
-            {t("copyright") || "© 2026 Directorio Institucional. Todos los derechos reservados."}
+        <div className="flex flex-col md:flex-row justify-center items-center pt-8 border-t border-gray-100 dark:border-gray-800">
+          <p className="text-sm text-gray-400 mb-4 md:mb-0 text-center">
+            {t("copyright") || "© 2026 ClusterXpuebla. Todos los derechos reservados."}
           </p>
-          <div className="flex gap-4 float-right text-gray-400">
-             <span>Terms</span>
-             <span>Privacy</span>
-          </div>
         </div>
         
       </div>
