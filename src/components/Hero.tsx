@@ -1,9 +1,11 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { useSearchStore } from "@/store/useSearchStore";
 
 export default function Hero() {
   const t = useTranslations("Hero");
+  const { searchTerm, setSearchTerm } = useSearchStore();
 
   return (
     <section id="home" className="relative w-full overflow-hidden bg-white dark:bg-brand-background pt-16 pb-24">
@@ -32,6 +34,8 @@ export default function Hero() {
                 type="text"
                 placeholder={t("searchPlaceholder") || "Search any category"}
                 className="flex-grow bg-transparent border-none outline-none px-6 text-brand-text-body placeholder-gray-400"
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
               />
               <button className="bg-brand-primary hover:bg-brand-primary/90 text-white w-12 h-12 rounded-full flex items-center justify-center transition-colors">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">

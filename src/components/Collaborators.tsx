@@ -33,7 +33,7 @@ export default function Collaborators() {
           {/* Card 2 */}
           <div className="border border-gray-200 dark:border-gray-800 rounded-2xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all bg-white dark:bg-gray-900 group">
             <div className="h-20 flex items-center mb-6">
-              <img src="/assets/DES-ECO-TRABAJO_02.png" alt="Iniciativa Privada" className="h-full object-contain opacity-90 group-hover:opacity-100 transition-opacity" />
+              <img src="/assets/sedetra.png" alt="Iniciativa Privada" className="h-full object-contain opacity-90 group-hover:opacity-100 transition-opacity" />
             </div>
             <h3 className="text-xl font-bold text-brand-text-body mb-3">{t("feature2.title") || "Iniciativa Privada"}</h3>
             <p className="text-brand-text text-sm leading-relaxed mb-4">{t("feature2.description") || "Aportando innovación tecnológica e infraestructura compartida."}</p>
