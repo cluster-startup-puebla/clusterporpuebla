@@ -34,19 +34,28 @@ export default function ClustersGrid() {
   const t = useTranslations("Clusters");
 
   return (
-    <section>
-      <h2>{t("title")}</h2>
-      <p>{t("subtitle")}</p>
-      <div>
-        {clusters.map((cluster) => (
-          <ClusterCard
-            key={cluster.id}
-            name={cluster.name}
-            description={cluster.description}
-            location={cluster.location}
-            companies={cluster.companies}
-          />
-        ))}
+    <section id="clusters" className="py-20 bg-gray-50 dark:bg-black/50 relative z-10 border-t border-gray-100 dark:border-gray-900">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center max-w-2xl mx-auto mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-brand-text-body mb-4">
+            {t("title") || "Directorio de Clusters"}
+          </h2>
+          <p className="text-brand-text text-sm md:text-base leading-relaxed">
+            {t("subtitle") || "Encuentra y conecta con los principales clusters especializados por región e industria."}
+          </p>
+        </div>
+        
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {clusters.slice(0, 8).map((cluster) => (
+            <ClusterCard
+              key={cluster.id}
+              name={cluster.name}
+              description={cluster.description}
+              location={cluster.location}
+              companies={cluster.companies}
+            />
+          ))}
+        </div>
       </div>
     </section>
   );

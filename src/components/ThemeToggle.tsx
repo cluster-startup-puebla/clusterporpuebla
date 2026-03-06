@@ -8,10 +8,11 @@ export default function ThemeToggle() {
   if (!mounted) {
     return (
       <button
-        className="fixed top-4 right-24 z-50 p-2 rounded-full border bg-white dark:bg-zinc-800 dark:border-zinc-600"
+        className="p-2.5 rounded-full border border-gray-200 bg-white dark:bg-gray-800 dark:border-gray-700 text-brand-text w-10 h-10 flex items-center justify-center"
         aria-label="Loading theme"
+        disabled
       >
-        <div className="w-5 h-5" />
+        <div className="w-5 h-5 rounded-full border-2 border-gray-300 border-t-gray-600 animate-spin" />
       </button>
     );
   }
@@ -19,7 +20,7 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={toggleTheme}
-      className="fixed top-4 right-24 z-50 p-2 rounded-full border bg-white dark:bg-zinc-800 dark:border-zinc-600 hover:bg-gray-100 dark:hover:bg-zinc-700 transition-colors"
+      className="p-2.5 rounded-full border border-gray-200 bg-white dark:bg-gray-800 dark:border-gray-700 text-brand-text hover:text-brand-primary hover:border-brand-primary transition-all w-10 h-10 flex items-center justify-center"
       aria-label={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
     >
       {theme === "light" ? (

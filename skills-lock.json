@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "nextjs-i18n": {
+      "source": "fusengine/agents",
+      "sourceType": "github",
+      "computedHash": "e074048922cf754e94e913f6ee5980edea23d1a407dc5a897db32a98ebafa80a"
+    }
+  }
+}

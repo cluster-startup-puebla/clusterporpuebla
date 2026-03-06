@@ -6,30 +6,38 @@ export default function Collaborators() {
   const t = useTranslations("Collaborators");
 
   return (
-    <section>
-      <h2>{t("title")}</h2>
-      <p>{t("subtitle")}</p>
-      
-      <div>
-        <div>
-          <span>🏛️</span>
-          <h3>{t("feature1.title")}</h3>
-          <p>{t("feature1.description")}</p>
+    <section id="directory" className="py-20 bg-white dark:bg-brand-background relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center max-w-2xl mx-auto mb-16">
+          <p className="text-brand-primary font-bold text-sm tracking-widest uppercase mb-2">
+            Colaboración
+          </p>
+          <h2 className="text-3xl md:text-4xl font-bold text-brand-text-body">
+            Con el apoyo de
+          </h2>
         </div>
+        
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          {/* Card 1 */}
+          <div className="border border-gray-200 dark:border-gray-800 rounded-2xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all bg-white dark:bg-gray-900 group">
+            <div className="w-12 h-12 bg-gray-50 dark:bg-gray-800 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-primary/10 transition-colors">
+              <span className="text-2xl">🏛️</span>
+            </div>
+            <h3 className="text-xl font-bold text-brand-text-body mb-3">{t("feature1.title") || "Gobierno e Instituciones"}</h3>
+            <p className="text-brand-text text-sm leading-relaxed">{t("feature1.description") || "Fomentando el crecimiento económico a través de alianzas estratégicas."}</p>
+          </div>
 
-        <div>
-          <span>📊</span>
-          <h3>{t("feature2.title")}</h3>
-          <p>{t("feature2.description")}</p>
-          <a href={t("feature2.link")} target="_blank" rel="noopener noreferrer">
-            {t("feature2.title")}
-          </a>
-        </div>
-
-        <div>
-          <span>🤝</span>
-          <h3>{t("feature3.title")}</h3>
-          <p>{t("feature3.description")}</p>
+          {/* Card 2 */}
+          <div className="border border-gray-200 dark:border-gray-800 rounded-2xl p-8 hover:shadow-xl hover:-translate-y-1 transition-all bg-white dark:bg-gray-900 group">
+            <div className="w-12 h-12 bg-gray-50 dark:bg-gray-800 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-primary/10 transition-colors">
+              <span className="text-2xl">🤝</span>
+            </div>
+            <h3 className="text-xl font-bold text-brand-text-body mb-3">{t("feature2.title") || "Iniciativa Privada"}</h3>
+            <p className="text-brand-text text-sm leading-relaxed mb-4">{t("feature2.description") || "Aportando innovación tecnológica e infraestructura compartida."}</p>
+            <a href={t("feature2.link") || "#"} target="_blank" rel="noopener noreferrer" className="text-brand-primary font-medium hover:underline text-sm flex items-center gap-1">
+              Conoce más <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

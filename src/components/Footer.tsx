@@ -6,53 +6,72 @@ import { Link } from "@/modules/cores/i18n/src/config/routing";
 export default function Footer() {
   const t = useTranslations("Footer");
 
-  const column1Links = t.raw("column1.links") as string[];
   const column2Links = t.raw("column2.links") as string[];
   const column3Links = t.raw("column3.links") as string[];
-  const column4Links = t.raw("column4.links") as string[];
 
   return (
-    <footer>
-      <div>
-        <div>
-          <h4>{t("column1.title")}</h4>
-          <ul>
-            {column1Links.map((link, index) => (
-              <li key={index}><Link href="#">{link}</Link></li>
-            ))}
-          </ul>
+    <footer id="contact" className="bg-white dark:bg-brand-background border-t border-gray-100 dark:border-gray-800 pt-16 pb-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        {/* Top Section */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-16">
+          
+          {/* Brand Column */}
+          <div className="lg:col-span-2">
+            <h4 className="font-bold text-lg text-brand-text-body mb-4">{t("column1.title") || "Home"}</h4>
+            <div className="pr-8">
+              <p className="font-bold text-xl text-brand-primary mb-2">Directorio Institucional</p>
+              <p className="text-brand-text text-sm leading-relaxed mb-6">
+                Encuentra las mejores empresas y conecta directamente. El directorio oficial de clusters para potenciar el desarrollo económico.
+              </p>
+            </div>
+          </div>
+
+          {/* Links Columns */}
+          <div>
+            <h4 className="font-bold text-lg text-brand-text-body mb-4">{t("column2.title") || "Categorías"}</h4>
+            <ul className="space-y-3 block">
+              {column2Links.map((link, index) => (
+                <li key={index}>
+                  <Link href="#" className="text-brand-text hover:text-brand-primary transition-colors text-sm">{link}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-bold text-lg text-brand-text-body mb-4">{t("column3.title") || "Información"}</h4>
+            <ul className="space-y-3 block">
+              {column3Links.map((link, index) => (
+                <li key={index}>
+                  <Link href="#" className="text-brand-text hover:text-brand-primary transition-colors text-sm">{link}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="font-bold text-lg text-brand-text-body mb-4">{t("column4.title") || "Login"}</h4>
+            <div className="flex gap-4">
+              {/* Social Icons Placeholders */}
+              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-white transition-all">f</a>
+              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-white transition-all">x</a>
+              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-white transition-all">in</a>
+            </div>
+          </div>
         </div>
 
-        <div>
-          <h4>{t("column2.title")}</h4>
-          <ul>
-            {column2Links.map((link, index) => (
-              <li key={index}><Link href="#">{link}</Link></li>
-            ))}
-          </ul>
+        {/* Bottom Section */}
+        <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-100 dark:border-gray-800">
+          <p className="text-sm text-gray-400 mb-4 md:mb-0">
+            {t("copyright") || "© 2026 Directorio Institucional. Todos los derechos reservados."}
+          </p>
+          <div className="flex gap-4 float-right text-gray-400">
+             <span>Terms</span>
+             <span>Privacy</span>
+          </div>
         </div>
-
-        <div>
-          <h4>{t("column3.title")}</h4>
-          <ul>
-            {column3Links.map((link, index) => (
-              <li key={index}><Link href="#">{link}</Link></li>
-            ))}
-          </ul>
-        </div>
-
-        <div>
-          <h4>{t("column4.title")}</h4>
-          <ul>
-            {column4Links.map((link, index) => (
-              <li key={index}><a href="#" target="_blank" rel="noopener noreferrer">{link}</a></li>
-            ))}
-          </ul>
-        </div>
-      </div>
-
-      <div>
-        <p>{t("copyright")}</p>
+        
       </div>
     </footer>
   );

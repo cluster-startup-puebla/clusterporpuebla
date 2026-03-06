@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-primary: var(--brand-color-primary);
+  --color-brand-secondary: var(--brand-color-secondary);
+  --color-brand-accent: var(--brand-color-accent);
+  --color-brand-text: var(--brand-color-text);
+  --color-brand-text-body: var(--brand-color-text-body);
+  --color-brand-background: var(--brand-color-background);
+  --color-brand-dark-green: var(--brand-color-dark-green);
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  
+  --brand-color-primary: #6B1C36;
+  --brand-color-secondary: #997D4F;
+  --brand-color-accent: #459385;
+  --brand-color-text: #4D4D4D;
+  --brand-color-text-body: #333333;
+  --brand-color-background: #ffffff;
+  --brand-color-dark-green: #13322B;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  
+  /* In dark mode, we keep primary and secondary mostly the same but maybe invert backgrounds */
+  --brand-color-primary: #802030; /* slightly lighter for dark mode contrast */
+  --brand-color-secondary: #B19463; /* slightly lighter bronze */
+  --brand-color-accent: #5BBAA9; /* lighter teal for dark contrast */
+  --brand-color-text: #A3A3A3; /* lighter gray for secondary texts */
+  --brand-color-text-body: #E5E5E5; /* near white for main text */
+  --brand-color-background: #0a0a0a;
+  --brand-color-dark-green: #1A473D;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
 }

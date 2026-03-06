@@ -1,13 +1,6 @@
 "use client";
 
-import LanguageSwitcher from "./LanguageSwitcher";
-import ThemeToggle from "./ThemeToggle";
-
+// Client-only layout wrapper if needed for future providers
 export default function ClientLayout() {
-  return (
-    <>
-      <LanguageSwitcher />
-      <ThemeToggle />
-    </>
-  );
+  return null;
 }
