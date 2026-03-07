@@ -71,7 +71,7 @@ export default function ClustersGrid() {
         
         {visibleClusters.length === 0 ? (
           <div className="text-center py-10">
-            <p className="text-brand-text text-lg">No se encontraron clusters que coincidan con &quot;{searchTerm}&quot;</p>
+            <p className="text-brand-text text-lg">{t("noResults", { searchTerm })}</p>
           </div>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -93,7 +93,7 @@ export default function ClustersGrid() {
               onClick={() => setVisibleCount(prev => prev + ITEMS_PER_PAGE)}
               className="bg-white dark:bg-gray-800 text-brand-text-body border border-gray-200 dark:border-gray-700 px-8 py-3 rounded-full font-medium shadow-sm hover:shadow-md hover:bg-gray-50 dark:hover:bg-gray-700 transition-all cursor-pointer"
             >
-              Cargar más clusters ({filteredClusters.length - visibleCount} restantes)
+              {t("loadMore", { remaining: filteredClusters.length - visibleCount })}
             </button>
           </div>
         )}

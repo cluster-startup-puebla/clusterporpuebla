@@ -22,7 +22,7 @@ export default function Footer() {
             <div className="pr-8">
               <p className="font-bold text-xl text-brand-primary mb-2">ClusterXpuebla</p>
               <p className="text-brand-text text-sm leading-relaxed mb-6">
-                Encuentra las mejores empresas y conecta directamente. El directorio oficial de clusters para potenciar el desarrollo económico.
+                {t("column1.description")}
               </p>
             </div>
           </div>
@@ -64,7 +64,7 @@ export default function Footer() {
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-center items-center pt-8 border-t border-gray-100 dark:border-gray-800">
           <p className="text-sm text-gray-400 mb-4 md:mb-0 text-center">
-            © {new Date().getFullYear()} Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA.
+            {t("copyright", { year: new Date().getFullYear() })}
           </p>
         </div>
         

@@ -17,8 +17,11 @@
     "badge3": "Innovation"
   },
   "Collaborators": {
+    "sectionTitle": "Collaboration",
+    "sectionSubtitle": "WITH THE SUPPORT OF",
     "title": "Driven in Collaboration with",
     "subtitle": "A joint effort to strengthen the industrial competitiveness of Puebla",
+    "learnMore": "Learn more",
     "feature1": {
       "title": "Government of the State of Puebla",
       "description": "In strategic alliance with the state government to promote sustainable industrial growth and quality job generation throughout Puebla."
@@ -38,7 +41,11 @@
     "subtitle": "Each cluster represents an articulated ecosystem of companies, talent, and specialized infrastructure. Find your sector and connect with business opportunities, collaboration, and growth.",
     "companies": "active companies",
     "location": "Location",
-    "viewMore": "View more"
+    "viewMore": "View more",
+    "noResults": "No clusters found matching \"{searchTerm}\"",
+    "loadMore": "Load more clusters ({remaining} remaining)",
+    "dummyDescription": "Brief description of the cluster and its industrial specialization",
+    "dummyLocation": "Puebla Region"
   },
   "CTA": {
     "title": "Do You Want to Join a Cluster?",
@@ -48,21 +55,43 @@
   "Footer": {
     "column1": {
       "title": "Directory",
-      "links": ["Home", "All Clusters", "Cluster Map", "Statistics"]
+      "description": "Find the best companies and connect directly. The official cluster directory to boost economic development.",
+      "links": [
+        "Home",
+        "All Clusters",
+        "Cluster Map",
+        "Statistics"
+      ]
     },
     "column2": {
       "title": "Resources",
-      "links": ["Support Programs", "Tax Incentives", "Calls for Proposals", "News"]
+      "links": [
+        "Support Programs",
+        "Tax Incentives",
+        "Calls for Proposals",
+        "News"
+      ]
     },
     "column3": {
       "title": "Institutional",
-      "links": ["About Us", "Contact", "Privacy Policy", "Terms of Use"]
+      "links": [
+        "About Us",
+        "Contact",
+        "Privacy Policy",
+        "Terms of Use"
+      ]
     },
     "column4": {
       "title": "Follow Us",
-      "links": ["Facebook", "Twitter", "LinkedIn", "YouTube", "Instagram"]
+      "links": [
+        "Facebook",
+        "Twitter",
+        "LinkedIn",
+        "YouTube",
+        "Instagram"
+      ]
     },
-    "copyright": "© 2025 Directory of Industrial Clusters of Puebla. Initiative in collaboration with the Government of the State of Puebla and SEDETRA."
+    "copyright": "© {year} Directory of Industrial Clusters of Puebla. Initiative in collaboration with the Government of the State of Puebla and SEDETRA."
   },
   "Common": {
     "language": "Language",

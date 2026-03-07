@@ -17,8 +17,11 @@
     "badge3": "Innovación"
   },
   "Collaborators": {
+    "sectionTitle": "Colaboración",
+    "sectionSubtitle": "CON EL APOYO DE",
     "title": "Impulsado en Colaboración con",
     "subtitle": "Un esfuerzo conjunto para fortalecer la competitividad industrial de Puebla",
+    "learnMore": "Conoce más",
     "feature1": {
       "title": "Gobierno del Estado de Puebla",
       "description": "En alianza estratégica con el gobierno estatal para promover el crecimiento industrial sostenible y la generación de empleos de calidad en todo el territorio poblano."
@@ -38,7 +41,11 @@
     "subtitle": "Cada cluster representa un ecosistema articulado de empresas, talento e infraestructura especializada. Encuentra tu sector y conecta con oportunidades de negocio, colaboración y crecimiento.",
     "companies": "empresas activas",
     "location": "Ubicación",
-    "viewMore": "Ver más"
+    "viewMore": "Ver más",
+    "noResults": "No se encontraron clusters que coincidan con \"{searchTerm}\"",
+    "loadMore": "Cargar más clusters ({remaining} restantes)",
+    "dummyDescription": "Descripción breve del cluster y su especialización industrial",
+    "dummyLocation": "Región Puebla"
   },
   "CTA": {
     "title": "¿Quieres Afiliarte a un Cluster?",
@@ -48,21 +55,43 @@
   "Footer": {
     "column1": {
       "title": "Directorio",
-      "links": ["Inicio", "Todos los Clusters", "Mapa de Clusters", "Estadísticas"]
+      "description": "Encuentra las mejores empresas y conecta directamente. El directorio oficial de clusters para potenciar el desarrollo económico.",
+      "links": [
+        "Inicio",
+        "Todos los Clusters",
+        "Mapa de Clusters",
+        "Estadísticas"
+      ]
     },
     "column2": {
       "title": "Recursos",
-      "links": ["Programas de Apoyo", "Incentivos Fiscales", "Convocatorias", "Noticias"]
+      "links": [
+        "Programas de Apoyo",
+        "Incentivos Fiscales",
+        "Convocatorias",
+        "Noticias"
+      ]
     },
     "column3": {
       "title": "Institucional",
-      "links": ["Acerca de", "Contacto", "Política de Privacidad", "Términos de Uso"]
+      "links": [
+        "Acerca de",
+        "Contacto",
+        "Política de Privacidad",
+        "Términos de Uso"
+      ]
     },
     "column4": {
       "title": "Síguenos",
-      "links": ["Facebook", "Twitter", "LinkedIn", "YouTube", "Instagram"]
+      "links": [
+        "Facebook",
+        "Twitter",
+        "LinkedIn",
+        "YouTube",
+        "Instagram"
+      ]
     },
-    "copyright": "© 2025 Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA."
+    "copyright": "© {year} Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA."
   },
   "Common": {
     "language": "Idioma",

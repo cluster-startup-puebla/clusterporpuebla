@@ -10,10 +10,10 @@ export default function Collaborators() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <p className="text-brand-primary font-bold text-sm tracking-widest uppercase mb-2">
-            Colaboración
+            {t("sectionTitle") || "Colaboración"}
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-brand-text-body">
-            CON EL APOYO DE
+            {t("sectionSubtitle") || "CON EL APOYO DE"}
           </h2>
         </div>
         
@@ -26,7 +26,7 @@ export default function Collaborators() {
             <h3 className="text-xl font-bold text-brand-text-body mb-3">{t("feature1.title") || "Gobierno e Instituciones"}</h3>
             <p className="text-brand-text text-sm leading-relaxed mb-4">{t("feature1.description") || "Fomentando el crecimiento económico a través de alianzas estratégicas."}</p>
             <a href="https://www.puebla.gob.mx/" target="_blank" rel="noopener noreferrer" className="text-brand-primary font-medium hover:underline text-sm flex items-center gap-1">
-              Conoce más <span aria-hidden="true">&rarr;</span>
+              {t("learnMore")} <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
 
@@ -38,7 +38,7 @@ export default function Collaborators() {
             <h3 className="text-xl font-bold text-brand-text-body mb-3">{t("feature2.title") || "Iniciativa Privada"}</h3>
             <p className="text-brand-text text-sm leading-relaxed mb-4">{t("feature2.description") || "Aportando innovación tecnológica e infraestructura compartida."}</p>
             <a href={t("feature2.link") || "#"} target="_blank" rel="noopener noreferrer" className="text-brand-primary font-medium hover:underline text-sm flex items-center gap-1">
-              Conoce más <span aria-hidden="true">&rarr;</span>
+              {t("learnMore")} <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </div>
