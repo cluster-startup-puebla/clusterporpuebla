@@ -64,7 +64,7 @@ export default function Footer() {
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-center items-center pt-8 border-t border-gray-100 dark:border-gray-800">
           <p className="text-sm text-gray-400 mb-4 md:mb-0 text-center">
-            {t("copyright") || "© 2026 ClusterXpuebla. Todos los derechos reservados."}
+            © {new Date().getFullYear()} Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA.
           </p>
         </div>
         

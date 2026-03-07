@@ -13,7 +13,7 @@ export default function Collaborators() {
             Colaboración
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-brand-text-body">
-            Con el apoyo de
+            CON EL APOYO DE
           </h2>
         </div>
         
