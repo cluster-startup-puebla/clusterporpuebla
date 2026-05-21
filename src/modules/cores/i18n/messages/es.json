@@ -14,7 +14,8 @@
     "searchButton": "Buscar",
     "badge1": "Manufactura",
     "badge2": "Automotriz",
-    "badge3": "Innovación"
+    "badge3": "Innovación",
+    "orderDisclaimer": "* el orden de aparición de los clústeres no sigue ningún criterio específico"
   },
   "Collaborators": {
     "sectionTitle": "Colaboración",
@@ -92,6 +93,13 @@
       ]
     },
     "copyright": "© {year} Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA."
+  },
+  "Meta": {
+    "homeTitle": "Clústeres de Puebla — Directorio del ecosistema",
+    "homeDescription": "Directorio oficial de los 22 clústeres del ecosistema productivo del Estado de Puebla. Conoce su razón social, ubicación, contactos y postula a colaborar.",
+    "clusterDescriptionWithLegal": "{legalName} — perfil oficial dentro del ecosistema de clústeres del Estado de Puebla. Contactos, dirección y redes.",
+    "clusterDescription": "{name} — perfil dentro del ecosistema de clústeres del Estado de Puebla.",
+    "notFoundTitle": "Clúster no encontrado"
   },
   "ClusterDetail": {
     "back": "Volver al directorio",

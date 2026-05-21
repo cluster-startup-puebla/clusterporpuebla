@@ -14,7 +14,8 @@
     "searchButton": "Search",
     "badge1": "Manufacturing",
     "badge2": "Automotive",
-    "badge3": "Innovation"
+    "badge3": "Innovation",
+    "orderDisclaimer": "* the order in which the clusters appear does not follow any specific criteria"
   },
   "Collaborators": {
     "sectionTitle": "Collaboration",
@@ -92,6 +93,13 @@
       ]
     },
     "copyright": "© {year} Directory of Industrial Clusters of Puebla. Initiative in collaboration with the Government of the State of Puebla and SEDETRA."
+  },
+  "Meta": {
+    "homeTitle": "Clústeres de Puebla — Directory of the ecosystem",
+    "homeDescription": "Official directory of the 22 clusters in the productive ecosystem of the State of Puebla. Discover their legal name, location, contacts and apply to collaborate.",
+    "clusterDescriptionWithLegal": "{legalName} — official profile within the cluster ecosystem of the State of Puebla. Contacts, address and social media.",
+    "clusterDescription": "{name} — profile within the cluster ecosystem of the State of Puebla.",
+    "notFoundTitle": "Cluster not found"
   },
   "ClusterDetail": {
     "back": "Back to directory",

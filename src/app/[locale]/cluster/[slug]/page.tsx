@@ -21,15 +21,16 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: ClusterDetailPageProps): Promise<Metadata> {
   const { locale, slug } = await params;
   const cluster = await getClusterBySlug(slug);
+  const tMeta = await getTranslations({ locale, namespace: "Meta" });
 
   if (!cluster) {
-    return { title: "Clúster no encontrado" };
+    return { title: tMeta("notFoundTitle") };
   }
 
   const title = cluster.name;
   const description = cluster.legalName
-    ? `${cluster.legalName} — perfil oficial dentro del ecosistema de clústeres del Estado de Puebla. Contactos, dirección y redes.`
-    : `${cluster.name} — perfil dentro del ecosistema de clústeres del Estado de Puebla.`;
+    ? tMeta("clusterDescriptionWithLegal", { legalName: cluster.legalName })
+    : tMeta("clusterDescription", { name: cluster.name });
   const image = cluster.logo || "/logo-clusters-puebla.jpg";
   const canonicalPath = `/${locale}/cluster/${cluster.slug}`;
 

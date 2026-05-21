@@ -39,7 +39,7 @@ export default function Hero({ clusters }: HeroProps) {
         </div>
 
         <p className="mt-16 text-center text-[11px] text-brand-text/60 italic">
-          * el orden de aparición de los clústeres no sigue ningún criterio específico
+          {t("orderDisclaimer")}
         </p>
       </div>
     </section>
