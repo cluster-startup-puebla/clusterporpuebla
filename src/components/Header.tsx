@@ -5,19 +5,34 @@ import Image from "next/image";
 import { Link } from "@/modules/cores/i18n/src/config/routing";
 import ThemeToggle from "@/components/ThemeToggle";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export default function Header() {
   const t = useTranslations("Navigation");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
-  // We can hardcode or use translations, relying on existing or adding overrides if needed.
-  // Using generic fallbacks if translation is missing since keys might change.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-brand-card/95 backdrop-blur-md border-b border-brand-border">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-20">
+    <header className="sticky top-0 z-50 w-full">
+      <div
+        className={`transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+          scrolled
+            ? "max-w-6xl mx-auto mt-8 rounded-full bg-brand-card/90 backdrop-blur-md border border-brand-border shadow-lg px-5 sm:px-7"
+            : "w-full bg-brand-card/95 backdrop-blur-md border-b border-brand-border px-4 sm:px-6 lg:px-8"
+        }`}
+      >
+        <div
+          className={`flex justify-between items-center mx-auto transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+            scrolled ? "h-14 max-w-none" : "h-20 max-w-7xl"
+          }`}
+        >
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center gap-2">
             <Link href="/" className="flex items-center gap-3">
@@ -26,11 +41,18 @@ export default function Header() {
                 alt="Clúster por Puebla"
                 width={44}
                 height={44}
-                className="rounded-lg"
+                className={`rounded-lg transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+                  scrolled ? "w-8 h-8" : "w-11 h-11"
+                }`}
                 priority
               />
-              <span className="font-bold text-xl text-brand-text-body tracking-tight">
-                Clúster <span className="text-brand-primary">por</span> Puebla
+              <span
+                className={`flex flex-col font-bold tracking-tight leading-none transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+                  scrolled ? "text-sm" : "text-base md:text-lg"
+                }`}
+              >
+                <span className="text-brand-primary">CLÚSTERES</span>
+                <span className="text-brand-secondary">DE PUEBLA</span>
               </span>
             </Link>
           </div>
@@ -50,9 +72,9 @@ export default function Header() {
               <ThemeToggle />
               <LanguageSwitcher />
             </div>
-            
+
             {/* Mobile Menu Button */}
-            <button 
+            <button
               className="md:hidden p-2 -mr-2 text-brand-text hover:text-brand-primary transition-colors focus:outline-none"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
@@ -70,16 +92,19 @@ export default function Header() {
 
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <div className="md:hidden border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-brand-background shadow-lg">
+        <div
+          className={`md:hidden mx-auto border border-brand-border bg-brand-card shadow-lg transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+            scrolled ? "max-w-6xl mt-2 rounded-3xl" : "w-full"
+          }`}
+        >
           <div className="px-4 pt-2 pb-6 space-y-4">
             <Link onClick={() => setIsMenuOpen(false)} href="#home" className="block text-brand-text hover:text-brand-primary font-medium transition-colors">{t("home")}</Link>
             <Link onClick={() => setIsMenuOpen(false)} href="#directory" className="block text-brand-text hover:text-brand-primary font-medium transition-colors">Colaboración</Link>
             <Link onClick={() => setIsMenuOpen(false)} href="#clusters" className="block text-brand-text hover:text-brand-primary font-medium transition-colors">{t("clusters")}</Link>
             <Link onClick={() => setIsMenuOpen(false)} href="#contact" className="block text-brand-text hover:text-brand-primary font-medium transition-colors">{t("contact")}</Link>
-            
-            {/* Mobile Toggles */}
-            <div className="pt-4 mt-2 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
-              <span className="text-sm font-medium text-gray-500 dark:text-gray-400">Preferencias</span>
+
+            <div className="pt-4 mt-2 border-t border-brand-border flex items-center justify-between">
+              <span className="text-sm font-medium text-brand-text">Preferencias</span>
               <div className="flex items-center gap-3">
                 <ThemeToggle />
                 <LanguageSwitcher />

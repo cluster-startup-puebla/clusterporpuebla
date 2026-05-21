@@ -24,12 +24,15 @@ export default function Footer() {
               <div className="flex items-center gap-3 mb-3">
                 <Image
                   src="/logo-clusters-puebla.jpg"
-                  alt="Clúster por Puebla"
+                  alt="Clústeres de Puebla"
                   width={40}
                   height={40}
                   className="rounded-lg"
                 />
-                <p className="font-bold text-xl text-brand-primary">Clúster por Puebla</p>
+                <div className="flex flex-col font-bold text-base md:text-lg leading-none">
+                  <span className="text-brand-primary">CLÚSTERES</span>
+                  <span className="text-brand-secondary">DE PUEBLA</span>
+                </div>
               </div>
               <p className="text-brand-text text-sm leading-relaxed mb-6">
                 {t("column1.description")}
