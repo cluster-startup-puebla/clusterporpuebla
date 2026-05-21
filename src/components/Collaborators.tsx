@@ -17,13 +17,13 @@ export default function Collaborators() {
               <img
                 src="/assets/logo_puebla_gob.svg"
                 alt="Gobierno de Puebla"
-                className="h-10 md:h-12 object-contain grayscale hover:grayscale-0 transition-all"
+                className="h-10 md:h-12 object-contain grayscale dark:invert dark:grayscale-0 hover:grayscale-0 transition-all"
               />
             </a>
             <img
               src="/assets/sedetra.png"
               alt="SEDETRA"
-              className="h-10 md:h-12 object-contain grayscale hover:grayscale-0 transition-all"
+              className="h-10 md:h-12 object-contain grayscale dark:invert dark:grayscale-0 hover:grayscale-0 transition-all"
             />
           </div>
         </div>
