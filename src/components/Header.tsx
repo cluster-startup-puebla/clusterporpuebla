@@ -7,9 +7,9 @@ import ThemeToggle from "@/components/ThemeToggle";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useEffect, useRef, useState } from "react";
 
-const NAV_LINKS: { href: string; key: "home" | "directory" | "clusters" | "contact" }[] = [
+const NAV_LINKS: { href: string; key: "home" | "collaboration" | "clusters" | "contact" }[] = [
   { href: "/#home", key: "home" },
-  { href: "/#directory", key: "directory" },
+  { href: "/#directory", key: "collaboration" },
   { href: "/#clusters", key: "clusters" },
   { href: "/#contact", key: "contact" },
 ];
@@ -59,7 +59,7 @@ export default function Header() {
       <div
         className={`transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
           scrolled
-            ? "max-w-6xl mx-auto rounded-full bg-brand-card/90 backdrop-blur-md border border-brand-border shadow-lg px-5 sm:px-7"
+            ? "w-[95%] sm:w-auto sm:max-w-6xl mx-auto rounded-full bg-brand-card/90 backdrop-blur-md border border-brand-border shadow-lg px-5 sm:px-7"
             : "w-full bg-brand-card/95 backdrop-blur-md border-b border-brand-border px-4 sm:px-6 lg:px-8"
         }`}
       >
@@ -100,7 +100,7 @@ export default function Header() {
                 href={l.href}
                 className="text-brand-text hover:text-brand-primary font-medium transition-colors"
               >
-                {l.key === "directory" ? "Colaboración" : t(l.key)}
+                {t(l.key)}
               </Link>
             ))}
           </nav>
@@ -138,7 +138,7 @@ export default function Header() {
         <div
           ref={menuRef}
           className={`md:hidden mx-auto border border-brand-border bg-brand-card shadow-lg transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
-            scrolled ? "max-w-6xl mt-2 rounded-3xl" : "w-full"
+            scrolled ? "w-[95%] sm:max-w-6xl mt-2 rounded-3xl" : "w-full"
           }`}
         >
           <div className="px-4 pt-2 pb-6 space-y-4">
@@ -149,7 +149,7 @@ export default function Header() {
                 onClick={() => setIsMenuOpen(false)}
                 className="block text-brand-text hover:text-brand-primary font-medium transition-colors"
               >
-                {l.key === "directory" ? "Colaboración" : t(l.key)}
+                {t(l.key)}
               </Link>
             ))}
 
