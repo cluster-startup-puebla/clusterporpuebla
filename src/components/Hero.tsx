@@ -1,14 +1,12 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useSearchStore } from "@/store/useSearchStore";
 
 export default function Hero() {
   const t = useTranslations("Hero");
-  const { searchTerm, setSearchTerm } = useSearchStore();
 
   return (
-    <section id="home" className="relative w-full overflow-hidden bg-white dark:bg-brand-background pt-16 pb-24">
+    <section id="home" className="relative w-full overflow-hidden bg-brand-background pt-16 pb-24">
       {/* Background Decorative Blobs */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0 pointer-events-none">
         <div className="absolute -top-20 -left-20 w-64 h-64 bg-brand-secondary/20 rounded-full blur-3xl"></div>
@@ -28,34 +26,6 @@ export default function Hero() {
               {t("subtitle") || "Search and connect to your classified ads by new categories here."}
             </p>
 
-            {/* Search Bar */}
-            <div className="flex bg-white dark:bg-gray-800 rounded-full shadow-lg p-2 mb-8 max-w-lg border border-gray-100 dark:border-gray-700">
-              <input
-                type="text"
-                placeholder={t("searchPlaceholder") || "Search any category"}
-                className="flex-grow bg-transparent border-none outline-none px-6 text-brand-text-body placeholder-gray-400"
-                value={searchTerm}
-                onChange={(e) => setSearchTerm(e.target.value)}
-              />
-              <button className="bg-brand-primary hover:bg-brand-primary/90 text-white w-12 h-12 rounded-full flex items-center justify-center transition-colors">
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                </svg>
-              </button>
-            </div>
-
-            {/* Badges / Quick Links */}
-            <div className="flex flex-wrap gap-3">
-              <span className="px-6 py-2 rounded-full bg-brand-primary text-white font-medium text-sm shadow-sm cursor-pointer hover:opacity-90 transition-opacity">
-                {t("badge1") || "Home"}
-              </span>
-              <span className="px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-brand-text border border-gray-200 dark:border-gray-700 font-medium text-sm shadow-sm cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
-                {t("badge2") || "New"}
-              </span>
-              <span className="px-6 py-2 rounded-full bg-white dark:bg-gray-800 text-brand-text border border-gray-200 dark:border-gray-700 font-medium text-sm shadow-sm cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
-                {t("badge3") || "Post"}
-              </span>
-            </div>
           </div>
 
           {/* Right Mockups Image Placeholder */}

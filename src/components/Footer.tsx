@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 import { Link } from "@/modules/cores/i18n/src/config/routing";
 
 export default function Footer() {
@@ -10,7 +11,7 @@ export default function Footer() {
   const column3Links = t.raw("column3.links") as string[];
 
   return (
-    <footer id="contact" className="bg-white dark:bg-brand-background border-t border-gray-100 dark:border-gray-800 pt-16 pb-8">
+    <footer id="contact" className="bg-brand-card border-t border-brand-border pt-16 pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Top Section */}
@@ -20,7 +21,16 @@ export default function Footer() {
           <div className="lg:col-span-2">
             <h4 className="font-bold text-lg text-brand-text-body mb-4">{t("column1.title") || "Home"}</h4>
             <div className="pr-8">
-              <p className="font-bold text-xl text-brand-primary mb-2">ClusterXpuebla</p>
+              <div className="flex items-center gap-3 mb-3">
+                <Image
+                  src="/logo-clusters-puebla.jpg"
+                  alt="Clúster por Puebla"
+                  width={40}
+                  height={40}
+                  className="rounded-lg"
+                />
+                <p className="font-bold text-xl text-brand-primary">Clúster por Puebla</p>
+              </div>
               <p className="text-brand-text text-sm leading-relaxed mb-6">
                 {t("column1.description")}
               </p>

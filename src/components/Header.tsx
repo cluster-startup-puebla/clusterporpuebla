@@ -1,6 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 import { Link } from "@/modules/cores/i18n/src/config/routing";
 import ThemeToggle from "@/components/ThemeToggle";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
@@ -14,17 +15,22 @@ export default function Header() {
   // Using generic fallbacks if translation is missing since keys might change.
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-brand-background/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+    <header className="sticky top-0 z-50 w-full bg-brand-card/95 backdrop-blur-md border-b border-brand-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center gap-2">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-brand-primary flex items-center justify-center text-white font-bold text-xl">
-                C
-              </div>
+            <Link href="/" className="flex items-center gap-3">
+              <Image
+                src="/logo-clusters-puebla.jpg"
+                alt="Clúster por Puebla"
+                width={44}
+                height={44}
+                className="rounded-lg"
+                priority
+              />
               <span className="font-bold text-xl text-brand-text-body tracking-tight">
-                Cluster<span className="text-brand-primary">X</span>puebla
+                Clúster <span className="text-brand-primary">por</span> Puebla
               </span>
             </Link>
           </div>
