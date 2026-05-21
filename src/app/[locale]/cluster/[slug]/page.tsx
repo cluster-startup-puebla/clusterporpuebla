@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import { ArrowLeft, ExternalLink, Globe, MapPin, Phone, Mail, Link2 } from "lucide-react";
 import type { Locale } from "@/modules/cores/i18n/src/interfaces/i18n.interface";
 import Header from "@/components/Header";
@@ -43,10 +44,13 @@ function socialLabel(url: string): string {
 }
 
 export default async function ClusterDetailPage({ params }: ClusterDetailPageProps) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
   const cluster = await getClusterBySlug(slug);
 
   if (!cluster) notFound();
+
+  const t = await getTranslations({ locale, namespace: "ClusterDetail" });
+  const empty = t("empty");
 
   return (
     <>
@@ -58,7 +62,7 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
             className="text-brand-secondary hover:text-brand-primary text-sm font-medium mb-6 inline-flex items-center gap-1"
           >
             <ArrowLeft className="w-4 h-4" />
-            Volver al directorio
+            {t("back")}
           </Link>
 
           <div className="bg-brand-card rounded-3xl border border-brand-border shadow-sm overflow-hidden">
@@ -109,20 +113,20 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
               <div>
                 <h3 className="text-xs uppercase tracking-wide text-brand-text mb-2 inline-flex items-center gap-1.5">
                   <MapPin className="w-3.5 h-3.5" />
-                  Dirección
+                  {t("address")}
                 </h3>
-                <p className="text-brand-text-body text-sm">{cluster.address || "—"}</p>
+                <p className="text-brand-text-body text-sm">{cluster.address || empty}</p>
               </div>
 
               <div>
-                <h3 className="text-xs uppercase tracking-wide text-brand-text mb-2">Razón social</h3>
-                <p className="text-brand-text-body text-sm">{cluster.legalName || "—"}</p>
+                <h3 className="text-xs uppercase tracking-wide text-brand-text mb-2">{t("legalName")}</h3>
+                <p className="text-brand-text-body text-sm">{cluster.legalName || empty}</p>
               </div>
             </div>
 
-            {/* Redes sociales */}
+            {/* Socials */}
             <div className="border-t border-brand-border p-8 md:p-12">
-              <h3 className="text-xs uppercase tracking-wide text-brand-text mb-4">Redes sociales</h3>
+              <h3 className="text-xs uppercase tracking-wide text-brand-text mb-4">{t("socials")}</h3>
               {cluster.socials.length > 0 ? (
                 <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
                   {cluster.socials.map((s) => (
@@ -134,21 +138,21 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
                         className="inline-flex items-center gap-2.5 text-brand-accent hover:text-brand-primary text-sm break-all group"
                       >
                         <Link2 className="w-4 h-4 flex-shrink-0" />
-                        <span className="font-medium">{socialNetwork(s)}:</span>
-                        <span className="opacity-80">{socialLabel(s)}</span>
+                        <span className="font-medium">{socialNetwork(s)}</span>
+                        <span className="opacity-80 hidden sm:inline">: {socialLabel(s)}</span>
                         <ExternalLink className="w-3.5 h-3.5 opacity-60 group-hover:opacity-100" />
                       </a>
                     </li>
                   ))}
                 </ul>
               ) : (
-                <p className="text-brand-text-body text-sm">—</p>
+                <p className="text-brand-text-body text-sm">{empty}</p>
               )}
             </div>
 
-            {/* Contactos */}
+            {/* Contacts */}
             <div className="border-t border-brand-border p-8 md:p-12">
-              <h3 className="text-xs uppercase tracking-wide text-brand-text mb-4">Contactos</h3>
+              <h3 className="text-xs uppercase tracking-wide text-brand-text mb-4">{t("contacts")}</h3>
               {cluster.contacts.length > 0 ? (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   {cluster.contacts.map((c, i) => (
@@ -158,9 +162,9 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
                     >
                       <div>
                         <div className="text-xs font-semibold text-brand-primary uppercase tracking-wide mb-1">
-                          {c.role || "—"}
+                          {c.role || empty}
                         </div>
-                        <div className="text-brand-text-body font-bold">{c.name || "—"}</div>
+                        <div className="text-brand-text-body font-bold">{c.name || empty}</div>
                       </div>
 
                       {c.phone && (
@@ -186,7 +190,7 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
                   ))}
                 </div>
               ) : (
-                <p className="text-brand-text-body text-sm">—</p>
+                <p className="text-brand-text-body text-sm">{empty}</p>
               )}
             </div>
           </div>

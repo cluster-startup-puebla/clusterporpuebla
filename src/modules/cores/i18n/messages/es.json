@@ -93,6 +93,17 @@
     },
     "copyright": "© {year} Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA."
   },
+  "ClusterDetail": {
+    "back": "Volver al directorio",
+    "legalName": "Razón social",
+    "address": "Dirección",
+    "website": "Sitio web",
+    "socials": "Redes sociales",
+    "contacts": "Contactos",
+    "phone": "Tel",
+    "email": "Email",
+    "empty": "—"
+  },
   "Common": {
     "language": "Idioma",
     "changeLanguage": "Cambiar idioma",
