@@ -4,5 +4,5 @@ import { routing } from '@/modules/cores/i18n/src/config/routing'
 export default createMiddleware(routing)
 
 export const config = {
-  matcher: ['/', '/(es|en)/:path*']
+  matcher: ['/((?!api|_next|_vercel|.*\\..*).*)']
 }
