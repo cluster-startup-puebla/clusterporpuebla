@@ -13,8 +13,6 @@ interface OrbitProps {
 }
 
 function Orbit({ items, radius, duration, reverse = false, size = 52 }: OrbitProps) {
-  // Same keyframes for parent and counter-child — direction is what differs.
-  // This guarantees they stay perfectly in sync (no drift / desync).
   const parentDir: "normal" | "reverse" = reverse ? "reverse" : "normal";
   const childDir: "normal" | "reverse" = reverse ? "normal" : "reverse";
 
@@ -79,6 +77,61 @@ function Orbit({ items, radius, duration, reverse = false, size = 52 }: OrbitPro
   );
 }
 
+interface VariantProps {
+  inner: ClusterWithSlug[];
+  outer: ClusterWithSlug[];
+  containerHeight: number;
+  silhouette: number;
+  glow: number;
+  innerRadius: number;
+  innerSize: number;
+  outerRadius: number;
+  outerSize: number;
+  className: string;
+}
+
+function OrbitVariant({
+  inner,
+  outer,
+  containerHeight,
+  silhouette,
+  glow,
+  innerRadius,
+  innerSize,
+  outerRadius,
+  outerSize,
+  className,
+}: VariantProps) {
+  return (
+    <div
+      className={`relative w-full ${className}`}
+      style={{ height: `${containerHeight}px` }}
+    >
+      <div
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full opacity-25 blur-3xl pointer-events-none"
+        style={{ width: `${glow}px`, height: `${glow}px`, background: "var(--gradient-brand)" }}
+      />
+
+      <div
+        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center z-10 pointer-events-none"
+        style={{ width: `${silhouette}px`, height: `${silhouette}px` }}
+      >
+        <Image
+          src="/clusters/puebla-silueta.png"
+          alt="Estado de Puebla"
+          width={silhouette}
+          height={silhouette}
+          className="object-contain drop-shadow-md dark:invert"
+          priority
+        />
+      </div>
+
+      <Orbit items={inner} radius={innerRadius} duration={40} size={innerSize} />
+      <Orbit items={outer} radius={outerRadius} duration={60} reverse size={outerSize} />
+    </div>
+  );
+}
+
 interface OrbitingClustersProps {
   clusters: ClusterWithSlug[];
 }
@@ -89,27 +142,34 @@ export default function OrbitingClusters({ clusters }: OrbitingClustersProps) {
   const outer = withLogo.slice(8);
 
   return (
-    <div className="relative h-[440px] w-full hidden lg:block">
-      {/* soft background glow */}
-      <div
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[360px] h-[360px] rounded-full opacity-25 blur-3xl pointer-events-none"
-        style={{ background: "var(--gradient-brand)" }}
+    <>
+      {/* Mobile / tablet — compact */}
+      <OrbitVariant
+        className="lg:hidden mx-auto"
+        inner={inner}
+        outer={outer}
+        containerHeight={340}
+        silhouette={64}
+        glow={260}
+        innerRadius={68}
+        innerSize={36}
+        outerRadius={140}
+        outerSize={42}
       />
 
-      {/* center: Puebla state silhouette (black in light, white in dark) */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 flex items-center justify-center z-10 pointer-events-none">
-        <Image
-          src="/clusters/puebla-silueta.png"
-          alt="Estado de Puebla"
-          width={96}
-          height={96}
-          className="object-contain drop-shadow-md dark:invert"
-          priority
-        />
-      </div>
-
-      <Orbit items={inner} radius={95} duration={40} size={48} />
-      <Orbit items={outer} radius={185} duration={60} reverse size={56} />
-    </div>
+      {/* Desktop — full size */}
+      <OrbitVariant
+        className="hidden lg:block"
+        inner={inner}
+        outer={outer}
+        containerHeight={440}
+        silhouette={96}
+        glow={360}
+        innerRadius={95}
+        innerSize={48}
+        outerRadius={185}
+        outerSize={56}
+      />
+    </>
   );
 }
