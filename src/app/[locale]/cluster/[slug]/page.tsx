@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { ArrowLeft, ExternalLink, Globe, MapPin, Phone, Mail, Link2 } from "lucide-react";
 import type { Locale } from "@/modules/cores/i18n/src/interfaces/i18n.interface";
@@ -15,6 +16,64 @@ interface ClusterDetailPageProps {
 export async function generateStaticParams() {
   const clusters = await getClusters();
   return clusters.map((c) => ({ slug: c.slug }));
+}
+
+export async function generateMetadata({ params }: ClusterDetailPageProps): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const cluster = await getClusterBySlug(slug);
+
+  if (!cluster) {
+    return { title: "Clúster no encontrado" };
+  }
+
+  const title = cluster.name;
+  const description = cluster.legalName
+    ? `${cluster.legalName} — perfil oficial dentro del ecosistema de clústeres del Estado de Puebla. Contactos, dirección y redes.`
+    : `${cluster.name} — perfil dentro del ecosistema de clústeres del Estado de Puebla.`;
+  const image = cluster.logo || "/logo-clusters-puebla.jpg";
+  const canonicalPath = `/${locale}/cluster/${cluster.slug}`;
+
+  return {
+    title,
+    description,
+    keywords: [
+      cluster.name,
+      cluster.legalName,
+      "clúster",
+      "Puebla",
+      "ecosistema empresarial",
+      "directorio Puebla",
+    ].filter(Boolean) as string[],
+    alternates: {
+      canonical: canonicalPath,
+      languages: {
+        es: `/es/cluster/${cluster.slug}`,
+        en: `/en/cluster/${cluster.slug}`,
+      },
+    },
+    openGraph: {
+      type: "profile",
+      locale: locale === "en" ? "en_US" : "es_MX",
+      title,
+      description,
+      url: canonicalPath,
+      siteName: "Clústeres de Puebla",
+      images: [
+        {
+          url: image,
+          width: 1200,
+          height: 1200,
+          alt: cluster.name,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
+    },
+  };
 }
 
 function toHref(value: string): string {
