@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import Collaborators from "@/components/Collaborators";
 import ClustersGrid from "@/components/ClustersGrid";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
@@ -13,6 +14,7 @@ export default async function HomePage() {
       <Header />
       <main>
         <Hero />
+        <Collaborators />
         <ClustersGrid clusters={clusters} />
         <CTA />
       </main>
