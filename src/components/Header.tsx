@@ -2,15 +2,25 @@
 
 import { useTranslations } from "next-intl";
 import Image from "next/image";
-import { Link } from "@/modules/cores/i18n/src/config/routing";
+import { Link, usePathname } from "@/modules/cores/i18n/src/config/routing";
 import ThemeToggle from "@/components/ThemeToggle";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+
+const NAV_LINKS: { href: string; key: "home" | "directory" | "clusters" | "contact" }[] = [
+  { href: "/#home", key: "home" },
+  { href: "/#directory", key: "directory" },
+  { href: "/#clusters", key: "clusters" },
+  { href: "/#contact", key: "contact" },
+];
 
 export default function Header() {
   const t = useTranslations("Navigation");
+  const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const menuRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -19,12 +29,37 @@ export default function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Close menu on route change
+  useEffect(() => {
+    setIsMenuOpen(false);
+  }, [pathname]);
+
+  // Close menu on outside click / tap
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    const onPointerDown = (e: MouseEvent | TouchEvent) => {
+      const target = e.target as Node;
+      if (menuRef.current?.contains(target) || buttonRef.current?.contains(target)) return;
+      setIsMenuOpen(false);
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    document.addEventListener("touchstart", onPointerDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("touchstart", onPointerDown);
+    };
+  }, [isMenuOpen]);
+
   return (
-    <header className="sticky top-0 z-50 w-full">
+    <header
+      className={`sticky top-0 z-50 w-full transition-[padding] duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
+        scrolled ? "pt-4" : "pt-0"
+      }`}
+    >
       <div
         className={`transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
           scrolled
-            ? "max-w-6xl mx-auto mt-8 rounded-full bg-brand-card/90 backdrop-blur-md border border-brand-border shadow-lg px-5 sm:px-7"
+            ? "max-w-6xl mx-auto rounded-full bg-brand-card/90 backdrop-blur-md border border-brand-border shadow-lg px-5 sm:px-7"
             : "w-full bg-brand-card/95 backdrop-blur-md border-b border-brand-border px-4 sm:px-6 lg:px-8"
         }`}
       >
@@ -38,7 +73,7 @@ export default function Header() {
             <Link href="/" className="flex items-center gap-3">
               <Image
                 src="/logo-clusters-puebla.jpg"
-                alt="Clúster por Puebla"
+                alt="Clústeres de Puebla"
                 width={44}
                 height={44}
                 className={`rounded-lg transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
@@ -59,10 +94,15 @@ export default function Header() {
 
           {/* Center Navigation */}
           <nav className="hidden md:flex space-x-8">
-            <Link href="#home" className="text-brand-text hover:text-brand-primary font-medium transition-colors">{t("home")}</Link>
-            <Link href="#directory" className="text-brand-text hover:text-brand-primary font-medium transition-colors">Colaboración</Link>
-            <Link href="#clusters" className="text-brand-text hover:text-brand-primary font-medium transition-colors">{t("clusters")}</Link>
-            <Link href="#contact" className="text-brand-text hover:text-brand-primary font-medium transition-colors">{t("contact")}</Link>
+            {NAV_LINKS.map((l) => (
+              <Link
+                key={l.key}
+                href={l.href}
+                className="text-brand-text hover:text-brand-primary font-medium transition-colors"
+              >
+                {l.key === "directory" ? "Colaboración" : t(l.key)}
+              </Link>
+            ))}
           </nav>
 
           {/* Right Actions */}
@@ -75,8 +115,11 @@ export default function Header() {
 
             {/* Mobile Menu Button */}
             <button
+              ref={buttonRef}
               className="md:hidden p-2 -mr-2 text-brand-text hover:text-brand-primary transition-colors focus:outline-none"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label={isMenuOpen ? "Cerrar menú" : "Abrir menú"}
+              aria-expanded={isMenuOpen}
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 {isMenuOpen ? (
@@ -93,15 +136,22 @@ export default function Header() {
       {/* Mobile Menu */}
       {isMenuOpen && (
         <div
+          ref={menuRef}
           className={`md:hidden mx-auto border border-brand-border bg-brand-card shadow-lg transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
             scrolled ? "max-w-6xl mt-2 rounded-3xl" : "w-full"
           }`}
         >
           <div className="px-4 pt-2 pb-6 space-y-4">
-            <Link onClick={() => setIsMenuOpen(false)} href="#home" className="block text-brand-text hover:text-brand-primary font-medium transition-colors">{t("home")}</Link>
-            <Link onClick={() => setIsMenuOpen(false)} href="#directory" className="block text-brand-text hover:text-brand-primary font-medium transition-colors">Colaboración</Link>
-            <Link onClick={() => setIsMenuOpen(false)} href="#clusters" className="block text-brand-text hover:text-brand-primary font-medium transition-colors">{t("clusters")}</Link>
-            <Link onClick={() => setIsMenuOpen(false)} href="#contact" className="block text-brand-text hover:text-brand-primary font-medium transition-colors">{t("contact")}</Link>
+            {NAV_LINKS.map((l) => (
+              <Link
+                key={l.key}
+                href={l.href}
+                onClick={() => setIsMenuOpen(false)}
+                className="block text-brand-text hover:text-brand-primary font-medium transition-colors"
+              >
+                {l.key === "directory" ? "Colaboración" : t(l.key)}
+              </Link>
+            ))}
 
             <div className="pt-4 mt-2 border-t border-brand-border flex items-center justify-between">
               <span className="text-sm font-medium text-brand-text">Preferencias</span>
