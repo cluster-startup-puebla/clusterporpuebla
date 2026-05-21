@@ -3,6 +3,7 @@
     "home": "Home",
     "clusters": "Clusters",
     "directory": "Directory",
+    "collaboration": "Collaboration",
     "resources": "Resources",
     "contact": "Contact",
     "registerCompany": "Register Company"
@@ -93,6 +94,17 @@
       ]
     },
     "copyright": "© {year} Directory of Industrial Clusters of Puebla. Initiative in collaboration with the Government of the State of Puebla and SEDETRA."
+  },
+  "Status": {
+    "Constituido": "Established",
+    "No constituido": "Not established",
+    "Por confirmar": "To be confirmed"
+  },
+  "ContactRoles": {
+    "Presidente": "President",
+    "Vicepresidente": "Vice President",
+    "Cluster Manager": "Cluster Manager",
+    "Secretario": "Secretary"
   },
   "Meta": {
     "homeTitle": "Clústeres de Puebla — Directory of the ecosystem",

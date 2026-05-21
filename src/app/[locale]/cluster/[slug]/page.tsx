@@ -110,7 +110,16 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
   if (!cluster) notFound();
 
   const t = await getTranslations({ locale, namespace: "ClusterDetail" });
+  const tStatus = await getTranslations({ locale, namespace: "Status" });
+  const tRoles = await getTranslations({ locale, namespace: "ContactRoles" });
   const empty = t("empty");
+  const tx = (translator: (k: never) => string, value: string) => {
+    try {
+      return translator(value as never);
+    } catch {
+      return value;
+    }
+  };
 
   return (
     <>
@@ -146,7 +155,7 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
 
               <div className="flex-1">
                 <span className={`inline-block text-xs font-bold px-2 py-1 rounded-md mb-3 ${statusClasses(cluster.status)}`}>
-                  {cluster.status}
+                  {tx(tStatus, cluster.status)}
                 </span>
                 <h1 className="text-3xl md:text-4xl font-bold text-brand-text-body mb-2">
                   {cluster.name}
@@ -222,7 +231,7 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
                     >
                       <div>
                         <div className="text-xs font-semibold text-brand-primary uppercase tracking-wide mb-1">
-                          {c.role || empty}
+                          {c.role ? tx(tRoles, c.role) : empty}
                         </div>
                         <div className="text-brand-text-body font-bold">{c.name || empty}</div>
                       </div>

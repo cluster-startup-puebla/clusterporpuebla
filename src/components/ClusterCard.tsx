@@ -22,7 +22,15 @@ function statusClasses(status: string): string {
 
 export default function ClusterCard({ slug, name, legalName, logo, status, address }: ClusterCardProps) {
   const t = useTranslations("Clusters");
+  const tStatus = useTranslations("Status");
   const initial = name.charAt(0).toUpperCase();
+  const statusLabel = ((): string => {
+    try {
+      return tStatus(status as never);
+    } catch {
+      return status;
+    }
+  })();
 
   return (
     <Link
@@ -43,7 +51,7 @@ export default function ClusterCard({ slug, name, legalName, logo, status, addre
           <div className="text-4xl font-bold text-brand-primary/40">{initial}</div>
         )}
         <div className={`absolute top-4 right-4 text-xs font-bold px-2 py-1 rounded-md backdrop-blur-sm ${statusClasses(status)}`}>
-          {status}
+          {statusLabel}
         </div>
       </div>
 
