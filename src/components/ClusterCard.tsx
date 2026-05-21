@@ -1,56 +1,71 @@
 "use client";
 
+import Link from "next/link";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 
 interface ClusterCardProps {
+  slug: string;
   name: string;
-  description: string;
-  location: string;
-  companies: number;
+  legalName: string;
+  logo: string;
+  status: string;
+  address: string;
 }
 
-export default function ClusterCard({ name, description, location, companies }: ClusterCardProps) {
+function statusClasses(status: string): string {
+  const s = status.toLowerCase();
+  if (s.includes("no constituido")) return "text-brand-primary bg-brand-primary/10";
+  if (s.includes("por confirmar")) return "text-brand-secondary bg-brand-yellow/30";
+  return "text-brand-accent bg-brand-accent/10";
+}
+
+export default function ClusterCard({ slug, name, legalName, logo, status, address }: ClusterCardProps) {
   const t = useTranslations("Clusters");
+  const initial = name.charAt(0).toUpperCase();
 
   return (
-    <div className="bg-white dark:bg-gray-900 rounded-3xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all group">
-      {/* Top Banner Image Placeholder */}
-      <div className="h-48 w-full bg-brand-primary/10 dark:bg-gray-800 relative">
-        {/* Placeholder Badge top right */}
-        <div className="absolute top-4 right-4 bg-white/90 dark:bg-gray-900/90 text-brand-primary text-xs font-bold px-2 py-1 rounded-md backdrop-blur-sm">
-          {companies} {t("companies") || "Empresas"}
-        </div>
-        
-        {/* Avatar/Logo overlapping bottom left */}
-        <div className="absolute -bottom-6 left-6 w-16 h-16 bg-white dark:bg-gray-800 rounded-xl shadow-md border-4 border-white dark:border-gray-900 flex items-center justify-center text-xl overflow-hidden p-1">
-          <div className="w-full h-full bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center text-brand-text">C</div>
+    <Link
+      href={`/cluster/${slug}`}
+      className="bg-brand-card rounded-3xl overflow-hidden border border-brand-border shadow-sm hover:shadow-md hover:-translate-y-1 transition-all group block"
+    >
+      <div className="h-48 w-full bg-white relative flex items-center justify-center border-b border-brand-border">
+        {logo ? (
+          <Image
+            src={logo}
+            alt={name}
+            fill
+            sizes="(max-width: 768px) 100vw, 320px"
+            className="object-contain p-6"
+            unoptimized
+          />
+        ) : (
+          <div className="text-4xl font-bold text-brand-primary/40">{initial}</div>
+        )}
+        <div className={`absolute top-4 right-4 text-xs font-bold px-2 py-1 rounded-md backdrop-blur-sm ${statusClasses(status)}`}>
+          {status}
         </div>
       </div>
 
-      {/* Card Content */}
-      <div className="p-6 pt-10">
-        <h3 className="font-bold text-lg text-brand-text-body mb-1 group-hover:text-brand-primary transition-colors line-clamp-1">{name}</h3>
-        
-        {/* Stars Placeholder */}
-        <div className="flex text-yellow-400 text-xs mb-3">
-          ★★★★★
-        </div>
-
-        <p className="text-brand-text text-xs line-clamp-2 mb-4">
-          {description}
+      <div className="p-6">
+        <h3 className="font-bold text-lg text-brand-text-body mb-1 group-hover:text-brand-primary transition-colors line-clamp-1">
+          {name}
+        </h3>
+        <p className="text-brand-text text-xs line-clamp-2 mb-4 min-h-[2rem]">
+          {legalName}
         </p>
-
-        {/* Footer info (matches price area in design) */}
-        <div className="flex justify-between items-center mt-auto border-t border-gray-50 dark:border-gray-800 pt-4">
-          <div className="flex flex-col">
-            <span className="text-xs text-brand-text">{t("location") || "Región"}</span>
-            <span className="font-semibold text-sm text-brand-text-body">{location}</span>
+        <div className="flex justify-between items-center border-t border-gray-50 dark:border-gray-800 pt-4">
+          <div className="flex flex-col flex-1 min-w-0">
+            <span className="text-xs text-brand-text">{t("location") || "Ubicación"}</span>
+            <span className="font-semibold text-sm text-brand-text-body line-clamp-1">
+              {address || "Puebla"}
+            </span>
           </div>
-          <button className="text-brand-accent hover:text-brand-primary font-medium text-sm transition-colors cursor-pointer flex items-center gap-1">
+          <span className="text-brand-accent group-hover:text-brand-primary font-medium text-sm transition-colors flex items-center gap-1 ml-3">
             {t("viewMore") || "Ver más"} &rarr;
-          </button>
+          </span>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
