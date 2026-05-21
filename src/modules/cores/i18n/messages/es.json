@@ -93,7 +93,9 @@
         "Instagram"
       ]
     },
-    "copyright": "© {year} Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA."
+    "copyright": "© {year} Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA.",
+    "madeBy": "elaborado con",
+    "madeByConnector": "por"
   },
   "Status": {
     "Constituido": "Constituido",

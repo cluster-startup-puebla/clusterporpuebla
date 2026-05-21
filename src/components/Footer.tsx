@@ -75,9 +75,20 @@ export default function Footer() {
         </div>
 
         {/* Bottom Section */}
-        <div className="flex flex-col md:flex-row justify-center items-center pt-8 border-t border-gray-100 dark:border-gray-800">
-          <p className="text-sm text-gray-400 mb-4 md:mb-0 text-center">
+        <div className="flex flex-col items-center gap-2 pt-8 border-t border-gray-100 dark:border-gray-800">
+          <p className="text-sm text-gray-400 text-center">
             {t("copyright", { year: new Date().getFullYear() })}
+          </p>
+          <p className="text-xs text-gray-400 text-center">
+            {t("madeBy")} <span aria-label="amor" role="img">❤️</span> {t("madeByConnector")}{" "}
+            <a
+              href="https://sabia.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-orange-500 hover:text-orange-600 font-semibold transition-colors"
+            >
+              sabia.dev
+            </a>
           </p>
         </div>
         
