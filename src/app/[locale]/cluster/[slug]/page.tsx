@@ -55,19 +55,19 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-brand-background py-16">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <main className="min-h-screen bg-brand-background py-6 sm:py-16">
+        <div className="max-w-5xl mx-auto sm:px-6 lg:px-8">
           <Link
             href="/#clusters"
-            className="text-brand-secondary hover:text-brand-primary text-sm font-medium mb-6 inline-flex items-center gap-1"
+            className="text-brand-secondary hover:text-brand-primary text-sm font-medium mb-6 inline-flex items-center gap-1 px-4 sm:px-0"
           >
             <ArrowLeft className="w-4 h-4" />
             {t("back")}
           </Link>
 
-          <div className="bg-brand-card rounded-3xl border border-brand-border shadow-sm overflow-hidden">
+          <div className="sm:bg-brand-card sm:rounded-3xl sm:border sm:border-brand-border sm:shadow-sm sm:overflow-hidden">
             {/* Header */}
-            <div className="p-8 md:p-12 flex flex-col md:flex-row gap-8 items-start">
+            <div className="p-4 sm:p-8 md:p-12 flex flex-col md:flex-row gap-8 items-start">
               <div className="w-32 h-32 md:w-40 md:h-40 relative flex-shrink-0 bg-white rounded-2xl flex items-center justify-center border border-brand-border">
                 {cluster.logo ? (
                   <Image
@@ -109,7 +109,7 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
             </div>
 
             {/* Información general */}
-            <div className="border-t border-brand-border p-8 md:p-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="border-t border-brand-border p-4 sm:p-8 md:p-12 grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
                 <h3 className="text-xs uppercase tracking-wide text-brand-text mb-2 inline-flex items-center gap-1.5">
                   <MapPin className="w-3.5 h-3.5" />
@@ -125,7 +125,7 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
             </div>
 
             {/* Socials */}
-            <div className="border-t border-brand-border p-8 md:p-12">
+            <div className="border-t border-brand-border p-4 sm:p-8 md:p-12">
               <h3 className="text-xs uppercase tracking-wide text-brand-text mb-4">{t("socials")}</h3>
               {cluster.socials.length > 0 ? (
                 <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -151,7 +151,7 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
             </div>
 
             {/* Contacts */}
-            <div className="border-t border-brand-border p-8 md:p-12">
+            <div className="border-t border-brand-border p-4 sm:p-8 md:p-12">
               <h3 className="text-xs uppercase tracking-wide text-brand-text mb-4">{t("contacts")}</h3>
               {cluster.contacts.length > 0 ? (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
