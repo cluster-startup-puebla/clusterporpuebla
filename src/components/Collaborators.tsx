@@ -2,6 +2,27 @@
 
 import { useTranslations } from "next-intl";
 
+const allies = [
+  {
+    src: "/aliados/logo-estado.svg",
+    alt: "Gobierno del Estado de Puebla",
+    href: "https://www.puebla.gob.mx/",
+    frame: "h-12 md:h-14",
+  },
+  {
+    src: "/aliados/logo-sedetra.png",
+    alt: "SEDETRA",
+    href: "https://sedetra.puebla.gob.mx/",
+    frame: "h-10 md:h-12",
+  },
+  {
+    src: "/aliados/logo-cinco-de-mayo.png",
+    alt: "Puebla Cinco de Mayo",
+    href: "https://www.puebla.gob.mx/",
+    frame: "h-12 md:h-14",
+  },
+];
+
 export default function Collaborators() {
   const t = useTranslations("Collaborators");
 
@@ -12,19 +33,19 @@ export default function Collaborators() {
           <p className="text-brand-text font-semibold text-xs tracking-widest uppercase">
             {t("sectionSubtitle") || "Con el apoyo de"}
           </p>
-          <div className="flex items-center gap-10 md:gap-14 opacity-80">
-            <a href="https://www.puebla.gob.mx/" target="_blank" rel="noopener noreferrer" aria-label="Gobierno de Puebla">
-              <img
-                src="/assets/logo_puebla_gob.svg"
-                alt="Gobierno de Puebla"
-                className="h-10 md:h-12 object-contain grayscale dark:invert dark:grayscale-0 hover:grayscale-0 transition-all"
-              />
-            </a>
-            <img
-              src="/assets/sedetra.png"
-              alt="SEDETRA"
-              className="h-10 md:h-12 object-contain grayscale dark:invert dark:grayscale-0 hover:grayscale-0 transition-all"
-            />
+          <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6">
+            {allies.map((ally) => (
+              <a
+                key={ally.src}
+                href={ally.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={ally.alt}
+                className="bg-white rounded-xl px-3 py-2"
+              >
+                <img src={ally.src} alt={ally.alt} className={`${ally.frame} w-auto object-contain`} />
+              </a>
+            ))}
           </div>
         </div>
       </div>

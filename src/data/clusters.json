@@ -1,309 +1,524 @@
 [
   {
     "id": 1,
-    "name": "Cluster Turístico de Puebla",
-    "legalName": "Cluster Turístico y Asociación de Empresarios del Centro Histórico de Puebla AC",
-    "logo": "/clusters/cluster-01-turistico-puebla.png",
-    "website": "barriandopuebla.com",
-    "status": "Constituido",
-    "address": "5 oriente 612, Centro, Puebla",
-    "socials": [
-      "facebook.com/BarriandoPue",
-      "twitter.com/barriandopuebla",
-      "instagram.com/barriando_puebla"
-    ],
+    "name": "Clúster Agroalimentario",
+    "legalName": "Clúster de Productores Agro-Alimentarios de Puebla A.C.",
+    "logo": "/clusters/cluster-06-agroalimentario.png",
+    "website": "clusteragropuebla.com",
+    "status": "Activo",
+    "address": "Calle 16 Nte. 110, Segunda Secc, 75560 Esperanza, Pue.",
+    "socials": [],
     "contacts": [
-      { "role": "Presidente", "name": "Alexander Rafael Gehrke Sánchez", "phone": "222 199 5848", "email": "gehrke@live.com.mx" },
-      { "role": "Cluster Manager", "name": "Georgina Vigueras", "phone": "221 524 5087", "email": "direccion@barriandopuebla.com" }
+      {
+        "role": "Presidente",
+        "name": "Luis Joel Aguirre Morales",
+        "phone": "222 293 6926",
+        "email": "qwelt7@gmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Josselyn Hipolito Rodriguez",
+        "phone": "222 708 1222",
+        "email": "info@clusteragropue.com"
+      }
     ]
   },
   {
     "id": 2,
-    "name": "CLAUZ",
-    "legalName": "Clúster Automotriz de Puebla y Tlaxcala",
-    "logo": "/clusters/cluster-02-clauz.jpg",
-    "website": "clauz.mx",
-    "status": "Constituido",
-    "address": "Landing Empresarial CCU BUAP",
+    "name": "Clúster de Arte y Cultura",
+    "legalName": "Clúster del Ecosistema de Cultura y Arte del Estado de Puebla",
+    "logo": "/clusters/cluster-02-arte-cultura.png",
+    "website": "clusterdeculturayartedepuebla.com",
+    "status": "Activo",
+    "address": "Av. 35 Pte. 3111, El Vergel, 72400 Heroica Puebla de Zaragoza, Pue.",
     "socials": [
-      "linkedin.com/company/clauz",
-      "twitter.com/clauz_mx",
-      "instagram.com/clauzmx"
+      "https://www.facebook.com/clusterdeculturayartepuebla?ref=1",
+      "https://www.instagram.com/clusterdeculturayarte"
     ],
     "contacts": [
-      { "role": "Presidente", "name": "Jesús Rascón Celma (al 30 de mayo)", "phone": "", "email": "" },
-      { "role": "Cluster Manager", "name": "Mónica Doger (Directora General) / Annia Llerenas (Gerencia Proveedores y ESG)", "phone": "222 212 8301", "email": "gerenciaproveedores@gmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Leticia Mojica Zavaleta",
+        "phone": "55 3660 6363",
+        "email": "leticiamz@clusterdeculturayartedepuebla.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Yesiel González López",
+        "phone": "222 324 7690",
+        "email": "yezielg@clusterdeculturayartedepuebla.com"
+      }
     ]
   },
   {
     "id": 3,
-    "name": "Educación y Desarrollo del Talento",
-    "legalName": "Cluster de Educación y Desarrollo de Talento de Puebla, A.C.",
-    "logo": "/clusters/cluster-03-educacion-talento.png",
-    "website": "",
-    "status": "Constituido",
-    "address": "",
+    "name": "Clúster Automotriz Puebla-Tlaxcala",
+    "legalName": "Clúster Automotriz de Puebla y Tlaxcala",
+    "logo": "/clusters/cluster-02-clauz.jpg",
+    "website": "clauz.mx",
+    "status": "Activo",
+    "address": "Chinantla 10, Col. la PAZ, Puebla",
     "socials": [
-      "facebook.com/EduClusterPuebla",
-      "linkedin.com/company/educlusterpuebla",
-      "twitter.com/EduClusterPue"
+      "https://mx.linkedin.com/company/clauz",
+      "https://twitter.com/clauz_mx",
+      "https://www.instagram.com/clauzmx/?hl=es"
     ],
     "contacts": [
-      { "role": "Presidente", "name": "Denise Costes Intriago", "phone": "222 481 5380", "email": "denise@icum.edu.mx" },
-      { "role": "Cluster Manager", "name": "Ana Lilia Barbosa Villaseñor", "phone": "222 162 7455", "email": "cluster.educacion.puebla@gmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Víctor Cota",
+        "phone": "55 8045 0392",
+        "email": "presidencia@clauz.mx"
+      },
+      {
+        "role": "Directora general",
+        "name": "Monica Doger, Directora General / Annia Llerenas (Gerencia Proveedores y ESG)",
+        "phone": "222 212 8301",
+        "email": "mdoger@clauz.mx, gerenciaproveedores@clauz.mx"
+      }
     ]
   },
   {
     "id": 4,
-    "name": "Clúster de Tecnologías y Servicios Empresariales",
-    "legalName": "Clúster Puebla TIC AC",
-    "logo": "/clusters/cluster-04-tic.gif",
-    "website": "clusterpueblatic.mx",
-    "status": "Constituido",
-    "address": "Lateral Vía Atlixcáyotl 6514 P1, San Andrés Cholula, Puebla",
-    "socials": [
-      "linkedin.com/company/clusterpueblatic",
-      "facebook.com/clusterpueblatic",
-      "twitter.com/clusterpuetic"
-    ],
+    "name": "Clúster de la Construcción",
+    "legalName": "",
+    "logo": "/clusters/cluster-17-construccion.jpg",
+    "website": "",
+    "status": "Independiente",
+    "address": "Av. 25 Ote. 215, El Carmen, 72530 Puebla, Pue.",
+    "socials": [],
     "contacts": [
-      { "role": "Presidente", "name": "Manuel Alberto Pérez Coutiño", "phone": "222 210 4150", "email": "presidencia@clusterpueblatic.mx" },
-      { "role": "Cluster Manager", "name": "Tere Lima", "phone": "222 465 9277", "email": "direccion@clusterpueblatic.mx" }
+      {
+        "role": "Presidente",
+        "name": "Alberto Ramírez y Ramírez",
+        "phone": "",
+        "email": "aramirez@rmzarquitectos.com.mx"
+      }
     ]
   },
   {
     "id": 5,
-    "name": "Clúster iTEXCON",
-    "legalName": "Clúster de la Industria Textil y de la Confección iTEXCON",
-    "logo": "/clusters/cluster-05-itexcon.png",
-    "website": "itexcon.com.mx",
-    "status": "Constituido",
-    "address": "C. 11 Sur 2104, Centro histórico, 72420 Puebla",
+    "name": "Clúster de Economía Creativa",
+    "legalName": "SUBCOMIN A.C.",
+    "logo": "/clusters/cluster-19-economia-creativa.jpg",
+    "website": "creapuebla.org",
+    "status": "Activo",
+    "address": "",
     "socials": [
-      "facebook.com/itexcon",
-      "x.com/ClusterItexcon",
-      "instagram.com/clusteritexcon",
-      "linkedin.com/company/cluster-itexcon"
+      "https://www.linkedin.com/company/crea-puebla-cl%C3%BAster-de-la-industria-creativa",
+      "https://www.facebook.com/profile.php?id=61558072396223&mibextid=ZbWKwL"
     ],
     "contacts": [
-      { "role": "Presidente", "name": "Carlos Couttolenc López", "phone": "222 123 6564", "email": "ccouttolenc@textileslalibertad.com" },
-      { "role": "Cluster Manager", "name": "Claudia Sánchez Regules", "phone": "222 565 9631", "email": "direccion@itexcon.com.mx" }
+      {
+        "role": "Presidente",
+        "name": "Roberto Quintero Vega",
+        "phone": "222 322 8848",
+        "email": "rcqv1969@gmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Yoalli Gonzalez Huerta",
+        "phone": "222 525 0978",
+        "email": "yoalligonzalez@creapuebla.org"
+      }
     ]
   },
   {
     "id": 6,
-    "name": "Agroalimentario de Puebla",
-    "legalName": "Clúster de Productores Agro-Alimentarios de Puebla A.C.",
-    "logo": "/clusters/cluster-06-agroalimentario.png",
-    "website": "",
-    "status": "Constituido",
-    "address": "Calle 16 Nte. 110, Segunda Secc, 75560 Esperanza, Pue.",
-    "socials": [],
+    "name": "Clúster de Educación y Desarrollo del Talento",
+    "legalName": "Cluster de Educación y Desarrollo de Talento de Puebla, A.C.",
+    "logo": "/clusters/cluster-03-educacion-talento.png",
+    "website": "clustereducacion.com",
+    "status": "Activo",
+    "address": "Av. Del Castillo 5933, Lomas de Angelópolis, CP. 72830 San Andrés Cholula, Puebla.",
+    "socials": [
+      "https://www.facebook.com/clusterdeducacion",
+      "https://www.instagram.com/educlusterpuebla",
+      "https://www.linkedin.com/company/educlusterpuebla"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "Francisco Álvarez Laso", "phone": "", "email": "alvarez7377@hotmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Roberto Javier López Méndez",
+        "phone": "222 662 4363",
+        "email": "javi3rmendez13@gmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Nuria Montserrat Yanes Munguia",
+        "phone": "220 337 5673",
+        "email": "cluster.educacion.puebla@gmail.com"
+      }
     ]
   },
   {
     "id": 7,
-    "name": "Energético Poblano",
+    "name": "Clúster Energético",
     "legalName": "Cluster Energético de Puebla A.C.",
     "logo": "/clusters/cluster-07-energetico.jpg",
     "website": "clusterenergeticopuebla.com",
-    "status": "Constituido",
-    "address": "Paseo Ópera 9 int. 204, segundo piso, Lomas de Angelópolis, 72830 Puebla",
+    "status": "Activo",
+    "address": "Paseo Opera 9 int 204 segundo piso, Lomas de Angelópolis, 72830 Heroica Puebla de Zaragoza, Pue",
     "socials": [
-      "twitter.com/clusterepuebla",
-      "linkedin.com/company/clusterenergetico"
+      "https://twitter.com/clusterepuebla",
+      "https://mx.linkedin.com/company/clusterenergetico"
     ],
     "contacts": [
-      { "role": "Presidente", "name": "Ing. Sergio Zugasti", "phone": "222 304 6078", "email": "presidencia@clusterenergeticopuebla.com" },
-      { "role": "Cluster Manager", "name": "Ing. Valeria Mirón León", "phone": "244 112 3614", "email": "info@clusternergeticopuebla.com" }
+      {
+        "role": "Presidente",
+        "name": "Ing. Sergio Zugasti",
+        "phone": "222 304 6078",
+        "email": "presidencia@clusterenergeticopuebla.com"
+      },
+      {
+        "role": "Presidente entrante",
+        "name": "Juan Francisco Méndez",
+        "phone": "221 117 9700",
+        "email": ""
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Ing. Valeria Mirón León",
+        "phone": "244 112 3614",
+        "email": "info@clusternergeticopuebla.com, clusterenergeticopuebla@gmail.com"
+      }
     ]
   },
   {
     "id": 8,
-    "name": "Turismo Médico",
-    "legalName": "Clúster de Turismo Médico de Puebla, A.C.",
-    "logo": "/clusters/cluster-08-pueblacare.png",
-    "website": "pueblacare.com",
-    "status": "Constituido",
-    "address": "Av. Kepler 2143, Reserva Territorial Atlixcáyotl, San Andrés Cholula, CP 72810",
-    "socials": [
-      "https://www.facebook.com/pueblacare",
-      "https://www.instagram.com/pueblacare/"
-    ],
+    "name": "Clúster de Mármol y Ónix",
+    "legalName": "Clúster de Marmol y Onix de Puebla",
+    "logo": "/clusters/cluster-10-marmol-onix.png",
+    "website": "",
+    "status": "En proceso",
+    "address": "CARRETERA TECALI-TEPEACA TECALI KILÓMETRO 2.5 No. Ext. 5020 TECALI DE HERRERA, 75254 Puebla, Pue.",
+    "socials": [],
     "contacts": [
-      { "role": "Presidente", "name": "Lic. Sergio I. Juárez Martínez", "phone": "221 349 1439", "email": "presidencia@pueblacare.com" },
-      { "role": "Cluster Manager", "name": "Yunuen Vázquez Zamora", "phone": "222 128 1685", "email": "direccion@pueblacare.com" }
+      {
+        "role": "Presidente",
+        "name": "Julio Cruz",
+        "phone": "222 140 1441",
+        "email": "elements.julio@gmail.com"
+      },
+      {
+        "role": "Consejo administrativo",
+        "name": "Joaquín Bernal",
+        "phone": "55 6666 8005",
+        "email": "direccion@geolux.com.mx"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Álvaro Flores",
+        "phone": "",
+        "email": "floresalvaromc@gmail.com, alvaro.flores@upaep.edu.mx"
+      }
     ]
   },
   {
     "id": 9,
-    "name": "Mezcal y Agave",
-    "legalName": "Clúster de Agave del Estado de Puebla",
-    "logo": "/clusters/cluster-09-mezcal-agave.png",
-    "website": "concytep.gob.mx",
-    "status": "Constituido",
-    "address": "Santiago Coatepec, 75896 Coatepec, Pue.",
-    "socials": ["facebook.com/clusteragaveuttehuacan"],
+    "name": "Clúster Metalmecánica",
+    "legalName": "Metalclus Puebla A.C.",
+    "logo": "/clusters/cluster-16-metalmecanica.png",
+    "website": "",
+    "status": "Activo",
+    "address": "Tetela 30, La Paz, 72160 Heroica Puebla de Zaragoza, Pue",
+    "socials": [],
     "contacts": [
-      { "role": "Presidente", "name": "Alondra Dorely Meza Hernández", "phone": "238 163 0739", "email": "mezcal60fierros@gmail.com" },
-      { "role": "Cluster Manager", "name": "Elvira Rodríguez Marcos", "phone": "233 103 0673", "email": "clusterdeagavedelestadodepuebl@gmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Horacio Peredo Elguero",
+        "phone": "222 813 7404",
+        "email": "hperedo.direccionoperaciones@servmetal.com"
+      },
+      {
+        "role": "Vicepresidente",
+        "name": "Carlos Fernandez Suarez",
+        "phone": "222 238 5280",
+        "email": "Carlos@temsa.com.mx"
+      }
     ]
   },
   {
     "id": 10,
-    "name": "Mármol y Ónix",
-    "legalName": "No constituido (confirmado)",
-    "logo": "/clusters/cluster-10-marmol-onix.png",
-    "website": "",
-    "status": "No constituido",
-    "address": "Carretera Tecali-Tepeaca km 2.5, No. Ext. 5020, Tecali de Herrera, 75254 Puebla",
-    "socials": [],
+    "name": "Clúster de Mezcal y Agave",
+    "legalName": "Clúster de Agave del Estado de Puebla",
+    "logo": "/clusters/cluster-09-mezcal-agave.png",
+    "website": "concytep.gob.mx/?r3d=cluster-de-agave-de-la-region-arida-de-puebla",
+    "status": "Subclúster en Agro",
+    "address": "Santiago Coatepec, 75896 Coatepec, Pue.",
+    "socials": [
+      "https://www.facebook.com/clusteragaveuttehuacan"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "Álvaro Flores", "phone": "", "email": "floresalvaromc@gmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Alondra Dorely Meza Hernández",
+        "phone": "238 163 0739",
+        "email": "mezcal60fierros@gmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Elvira Rodríguez Marcos",
+        "phone": "233 103 0673",
+        "email": "clusterdeagavedelestadodepuebl@gmail.com"
+      }
     ]
   },
   {
     "id": 11,
-    "name": "Industria del Mueble y la Madera",
+    "name": "Clúster del Mueble y la Madera",
     "legalName": "Clúster Industrial del Mueble y Madera de Puebla",
     "logo": "/clusters/cluster-11-mueble-madera.png",
     "website": "",
-    "status": "Constituido",
-    "address": "Km 12.5 Carretera Federal Puebla-Atlixco, Chipilo, Puebla, CP 74325",
+    "status": "Inactivo",
+    "address": "Kilometro 12,5, Carretera Federal Puebla Atlixco, Chipilo Puebla, C.P. 74325",
     "socials": [],
     "contacts": [
-      { "role": "Presidente", "name": "Miguel Ángel Cagigal Zorrilla", "phone": "222 614 0719", "email": "mcagigal@hotmail.com" },
-      { "role": "Cluster Manager", "name": "Oscar García Gómez", "phone": "222 714 7266", "email": "g.gomezoscar@gmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Miguel Ángel Cagigal Zorrilla",
+        "phone": "222 614 0719",
+        "email": "mcagigal@hotmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Óscar García Gómez",
+        "phone": "222 714 7266",
+        "email": "g.gomezoscar@gmail.com"
+      }
     ]
   },
   {
     "id": 12,
-    "name": "Hospitalidad de Atlixco",
-    "legalName": "Clúster del Valle de Atlixco, A.C.",
-    "logo": "/clusters/cluster-12-atlixco.png",
-    "website": "",
-    "status": "Constituido",
-    "address": "Paseo del Cristo 1292 local 5, Club de Golf El Cristo, Atlixco, CP 74293",
-    "socials": [],
+    "name": "Clúster de Plásticos y Economía Circular",
+    "legalName": "Clúster Poblano de la Industria del Plástico",
+    "logo": "/clusters/cluster-18-plasticos.png",
+    "website": "redesclusterplasti.wixsite.com/cluster-de-pl",
+    "status": "Activo",
+    "address": "47 norte 1207 Aquiles Serdán",
+    "socials": [
+      "https://www.facebook.com/share/1Est4hUHGd"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "María Laura del Rocío Huerta Ortega", "phone": "222 364 9139", "email": "mlrh2010@hotmail.com" },
-      { "role": "Cluster Manager", "name": "Claudia Betanzos Hernández", "phone": "222 530 0199", "email": "claudiabetanzos@gmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Silvia Ávila Cholula",
+        "phone": "331 526 7828",
+        "email": "fannyfreschsshow@gmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Patricia López Molina",
+        "phone": "222 653 7189",
+        "email": "patrlmo@gmail.com"
+      }
     ]
   },
   {
     "id": 13,
-    "name": "Turismo, Innovación y Tradición Cholula",
-    "legalName": "Cluster Económico, Cultural y Turístico de Cholula A.C.",
-    "logo": "/clusters/cluster-13-cholula.png",
+    "name": "Clúster de Química Farmacéutica",
+    "legalName": "Clúster de Química para la Industria Poblana",
+    "logo": "/clusters/cluster-15-quimica-farmaceutica.jpg",
     "website": "",
-    "status": "Constituido",
-    "address": "",
-    "socials": [],
+    "status": "Activo",
+    "address": "Calle 24 Poniente 3503-5 Colonia Valle Dorado. Puebla, Pue.",
+    "socials": [
+      "https://www.facebook.com/profile.php?id=61563151139561"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "José Gregorio Porras Vázquez", "phone": "222 413 8286", "email": "lalunita.facturacion@outlook.es" },
-      { "role": "Cluster Manager", "name": "José Raúl Angulo Arriaga", "phone": "221 206 2895", "email": "raul.angulo@live.com" }
+      {
+        "role": "Presidente",
+        "name": "Ing. José Ignacio Rojas González",
+        "phone": "222 249 4195",
+        "email": "apiq.puebla@gmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Ing. Mariana Vázquez Ramírez",
+        "phone": "222 465 1905",
+        "email": ""
+      }
     ]
   },
   {
     "id": 14,
-    "name": "Hospitalidad de Xicotepec",
-    "legalName": "Clúster Sierra Norte de Puebla Xicotepec-Huauchinango A.C.",
-    "logo": "/clusters/cluster-14-xicotepec.jpg",
-    "website": "",
-    "status": "Constituido",
+    "name": "Clúster Vive Puebla",
+    "legalName": "Clúster Vive Puebla",
+    "logo": "/clusters/cluster-14-vive-puebla.png",
+    "website": "vivepuebla.mx",
+    "status": "Activo",
     "address": "",
-    "socials": ["facebook.com/ClusterSNP"],
+    "socials": [
+      "https://www.instagram.com/vivepuebla.mx"
+    ],
     "contacts": [
-      { "role": "Cluster Manager", "name": "Nayeli Olivares Vargas", "phone": "", "email": "naye.olivares26@gmail.com" }
+      {
+        "role": "Presidenta",
+        "name": "María Angélica Galindo Dib",
+        "phone": "222 310 9778",
+        "email": "presidencia@vivepuebla.mx"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Germán Ruiz",
+        "phone": "221 116 2739",
+        "email": "direccion.ejecutiva@vivepuebla.mx"
+      }
     ]
   },
   {
     "id": 15,
-    "name": "Industria Química Farmacéutica",
-    "legalName": "Clúster de Química para la Industria Poblana",
-    "logo": "/clusters/cluster-15-quimica-farmaceutica.jpg",
-    "website": "",
-    "status": "Constituido",
-    "address": "Calle 24 Poniente 3503-5, Col. Valle Dorado, Puebla",
-    "socials": ["facebook.com/profile.php?id=61563151139561"],
+    "name": "Clúster de Startups e Innovación",
+    "legalName": "Cluster de Startups e innovacion A.C",
+    "logo": "/clusters/cluster-startups-puebla.png",
+    "website": "clusterdestartups.org/es",
+    "status": "Activo",
+    "address": "C. 14 Pte. 111-Loc 11, San Juan Aquiahuac, 72810 San Andrés Cholula, Pue.",
+    "socials": [
+      "https://www.instagram.com/cluster_startups"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "Ing. José Ignacio Rojas González", "phone": "222 249 4195", "email": "apiq.puebla@gmail.com" },
-      { "role": "Cluster Manager", "name": "Ing. Mariana Vázquez Ramírez", "phone": "222 465 1905", "email": "" }
+      {
+        "role": "Presidente",
+        "name": "Yamil Álvarez",
+        "phone": "222 189 6400",
+        "email": "presidencia@clusterdestartups.org"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Álvaro Castillo",
+        "phone": "221 240 1587",
+        "email": "vicepresidencia@clusterdestartups.org"
+      }
     ]
   },
   {
     "id": 16,
-    "name": "Industria Metalmecánica",
-    "legalName": "Metalclus Puebla A.C.",
-    "logo": "/clusters/cluster-16-metalmecanica.png",
-    "website": "",
-    "status": "Constituido",
-    "address": "Tetela 30, La Paz, 72160 Puebla",
-    "socials": [],
+    "name": "Clúster de Tecnologías y Servicios Empresariales",
+    "legalName": "Clúster Puebla TIC A.C.",
+    "logo": "/clusters/cluster-04-tic.gif",
+    "website": "clusterpueblatic.mx",
+    "status": "Activo",
+    "address": "Lateral Vía Atlixcayotl 6514 P1, San Andrés Cholula, Puebla",
+    "socials": [
+      "https://mx.linkedin.com/company/clusterpueblatic",
+      "https://www.facebook.com/clusterpueblatic",
+      "https://www.instagram.com/clusterpueblatic"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "Horacio Peredo Elguero", "phone": "222 813 7404", "email": "hperedo.direccionoperaciones@servmetal.xyz" },
-      { "role": "Vicepresidente", "name": "Carlos Fernández Suárez", "phone": "222 238 5280", "email": "carlos@temsa.com.mx" },
-      { "role": "Cluster Manager", "name": "Luis Estefan Castaneyra", "phone": "222 451 7042", "email": "castaneyra95@hotmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Manuel Alberto Pérez Coutiño",
+        "phone": "222 210 4150",
+        "email": "presidencia@clusterpueblatic.mx"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Teresa Lima Poblano",
+        "phone": "m. 2224659277 Of. 2222104150",
+        "email": "direccion@clusterpueblatic.mx"
+      }
     ]
   },
   {
     "id": 17,
-    "name": "Industria Construcción",
-    "legalName": "No constituido (confirmado)",
-    "logo": "/clusters/cluster-17-construccion.jpg",
-    "website": "",
-    "status": "No constituido",
-    "address": "Av. 25 Ote. 215, El Carmen, 72530 Puebla",
-    "socials": [],
+    "name": "Clúster Textil iTEXCON",
+    "legalName": "Clúster de la Industria Textil y de la Confección iTEXCON",
+    "logo": "/clusters/cluster-05-itexcon.png",
+    "website": "itexcon.com.mx",
+    "status": "Independiente",
+    "address": "C. 11 Sur 2104, Zona Sin Asignación de Nombre de Col 35, Centro histórico de Puebla, 72420 Heroica Puebla de Zaragoza, Pue.",
+    "socials": [
+      "https://www.facebook.com/itexcon",
+      "https://x.com/ClusterItexcon",
+      "https://www.instagram.com/clusteritexcon",
+      "https://www.linkedin.com/company/cluster-itexcon/about"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "Alberto Ramírez y Ramírez", "phone": "", "email": "aramirez@rmzarquitectos.com.mx" }
+      {
+        "role": "Presidente",
+        "name": "Carlos Couttolenc López",
+        "phone": "222 123 6564",
+        "email": "ccouttolenc@textileslalibertad.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Claudia Sánchez Regules",
+        "phone": "222 565 9631",
+        "email": "direccion@itexcon.com.mx, asotex@citex.com"
+      }
     ]
   },
   {
     "id": 18,
-    "name": "Industria del Plástico",
-    "legalName": "Clúster Poblano de la Industria del Plástico",
-    "logo": "/clusters/cluster-18-plasticos.png",
+    "name": "Clúster de Turismo de Atlixco",
+    "legalName": "Clúster del Valle de Atlixco, A.C.",
+    "logo": "/clusters/cluster-12-atlixco.png",
     "website": "",
-    "status": "Constituido",
-    "address": "34 Nte. 1030, Col. Humboldt",
+    "status": "Activo",
+    "address": "Paseo del Cristo 1292 local 5. Club de Golf El Cristo, Atlixco. CP 74293",
     "socials": [],
     "contacts": [
-      { "role": "Presidente", "name": "Silvia Ávila", "phone": "331 526 7828", "email": "clusterplasticos@gmail.com" },
-      { "role": "Cluster Manager", "name": "Diana Corona", "phone": "221 164 3969", "email": "" }
+      {
+        "role": "Presidente",
+        "name": "María Laura del Rocío Huerta Ortega",
+        "phone": "222 364 9139",
+        "email": "mlrh2010@hotmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Claudia Betanzos Hernández",
+        "phone": "222 530 0199",
+        "email": "claudiabetanzos@gmail.com"
+      }
     ]
   },
   {
     "id": 19,
-    "name": "Economía Creativa",
-    "legalName": "SUBCOMIN A.C.",
-    "logo": "/clusters/cluster-19-economia-creativa.jpg",
-    "website": "creapuebla.org",
-    "status": "Constituido",
-    "address": "",
-    "socials": [
-      "linkedin.com/company/crea-puebla",
-      "facebook.com/profile.php?id=61558072396223"
-    ],
+    "name": "Clúster de Turismo Chignahuapan-Zacatlán",
+    "legalName": "Innovación y experiencias turísticas Chignahuapan-Zacatlán A.C.",
+    "logo": "/clusters/cluster-20-chignahuapan-zacatlan.png",
+    "website": "",
+    "status": "Activo",
+    "address": "Andador Juárez 5, Centro, 73310 Santa Julia, Pue.",
+    "socials": [],
     "contacts": [
-      { "role": "Presidente", "name": "Roberto Quintero Vega", "phone": "222 322 8848", "email": "" },
-      { "role": "Cluster Manager", "name": "Yoalli González Huerta", "phone": "222 525 0978", "email": "yoalligonzalez@creapuebla.org" }
+      {
+        "role": "Presidente",
+        "name": "Maru Fernandez",
+        "phone": "797 122 5007",
+        "email": "tomatodozac@gmail.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Eirick Rodríguez",
+        "phone": "55 3566 4076",
+        "email": "clusterzacatlanchignahuapan@gmail.com"
+      }
     ]
   },
   {
     "id": 20,
-    "name": "Innovación y Experiencias Turísticas Chignahuapan-Zacatlán",
-    "legalName": "Innovación y Experiencias Turísticas Chignahuapan-Zacatlán A.C.",
-    "logo": "/clusters/cluster-20-chignahuapan-zacatlan.png",
+    "name": "Clúster de Turismo de Cholula",
+    "legalName": "Clúster Economico, Cultural y Turistico de Cholula A.C.",
+    "logo": "/clusters/cluster-13-cholula.png",
     "website": "",
-    "status": "Constituido",
-    "address": "Andador Juárez 5, Centro, 73310 Santa Julia, Pue.",
+    "status": "Activo",
+    "address": "",
     "socials": [],
     "contacts": [
-      { "role": "Presidente", "name": "Maru Fernández", "phone": "797 122 5007", "email": "" },
-      { "role": "Cluster Manager", "name": "Eirick Rodríguez", "phone": "55 3566 4076", "email": "clusterzacatlanchignahuapan@gmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Jose Gregorio Porras Vazquez",
+        "phone": "222 413 8286",
+        "email": "lalunita.facturacion@outlook.es"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Jose Raul Angulo Arriaga",
+        "phone": "221 206 2895",
+        "email": "raul.angulo@live.com"
+      }
     ]
   },
   {
@@ -312,26 +527,99 @@
     "legalName": "Clúster Turístico Regional de Montaña y Niebla de la Sierra Nororiental, A.C.",
     "logo": "/clusters/cluster-21-sierra-nororiental.png",
     "website": "sierranororiental.com.mx",
-    "status": "Constituido",
+    "status": "Activo",
     "address": "Teziutlán",
-    "socials": ["facebook.com/clusterturisticosierranororiental"],
+    "socials": [
+      "https://www.facebook.com/clusterturisticosierranororiental?_rdr"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "Litva María Lazaneo Molina", "phone": "231 103 8403", "email": "litlaz@hotmail.com" },
-      { "role": "Secretario", "name": "Adrián Martínez Román", "phone": "231 116 7800", "email": "cocinamarquesa84@gmail.com" }
+      {
+        "role": "Presidente",
+        "name": "Litva Maria Lazaneo Molina",
+        "phone": "231 103 8403",
+        "email": "litlaz@hotmail.com, clustertmn.direccion@gmail.com, litva.lazaneo@gmail.com"
+      },
+      {
+        "role": "Secretario",
+        "name": "Adrián Martínez Román",
+        "phone": "231 116 7800",
+        "email": "cocinamarquesa84@gmail.com"
+      }
     ]
   },
   {
     "id": 22,
-    "name": "Clúster Startups",
-    "legalName": "Clúster Startups Puebla",
-    "logo": "/clusters/cluster-startups-puebla.png",
+    "name": "Clúster de Turismo de Xicotepec",
+    "legalName": "Clúster Sierra Norte de Puebla Xicotepec - Huauchinango A.C.",
+    "logo": "/clusters/cluster-14-xicotepec.jpg",
     "website": "",
-    "status": "Por confirmar",
+    "status": "Inactivo",
     "address": "",
-    "socials": [],
+    "socials": [
+      "https://www.facebook.com/ClusterSNP"
+    ],
     "contacts": [
-      { "role": "Presidente", "name": "Yamil Álvarez", "phone": "222 189 6400", "email": "" },
-      { "role": "Cluster Manager", "name": "Álvaro Castillo", "phone": "221 240 1587", "email": "hola@alvarocastillo.dev" }
+      {
+        "role": "Cluster Manager",
+        "name": "Nayeli Olivares Vargas",
+        "phone": "55 4359 5714",
+        "email": "naye.olivares26@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Clúster Turístico del Centro de Puebla",
+    "legalName": "Cluster turístico y asociación de empresarios del centro histórico de Puebla AC",
+    "logo": "/clusters/cluster-01-turistico-puebla.png",
+    "website": "barriando.org",
+    "status": "Activo",
+    "address": "5 oriente 612 Centro, Puebla",
+    "socials": [
+      "https://www.facebook.com/BarriandoPue",
+      "https://twitter.com/barriandopuebla",
+      "https://www.instagram.com/barriando_puebla"
+    ],
+    "contacts": [
+      {
+        "role": "Presidente",
+        "name": "Alexander Rafael Gehrke Sánchez",
+        "phone": "222 199 5848",
+        "email": "gehrke@live.com.mx"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Georgina Vigueras",
+        "phone": "221 524 5087",
+        "email": "clusterturistico.pue@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Clúster de Turismo Médico",
+    "legalName": "Clúster de Turismo Médico de Puebla, A.C.",
+    "logo": "/clusters/cluster-08-pueblacare.png",
+    "website": "pueblacare.com",
+    "status": "Activo",
+    "address": "Av. Kepler No. 2143, Reserva Territorial Atlixcáyotl, San Andrés Cholula, Pue. CP72810",
+    "socials": [
+      "https://www.instagram.com/pueblacare",
+      "https://www.facebook.com/pueblacare"
+    ],
+    "contacts": [
+      {
+        "role": "Presidente",
+        "name": "Lic. Sergio I. Juárez Martínez",
+        "phone": "221 349 1439",
+        "email": "presidencia@pueblacare.com"
+      },
+      {
+        "role": "Cluster Manager",
+        "name": "Yunuen Vázquez Zamora",
+        "phone": "222 128 1685",
+        "email": "direccion@pueblacare.com"
+      }
     ]
   }
 ]

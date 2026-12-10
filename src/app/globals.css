@@ -63,9 +63,20 @@
   --brand-color-text: #A3A3A3;
 }
 
-@keyframes orbit-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+@property --orbit-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: true;
+}
+
+@keyframes orbit-angle-fwd {
+  from { --orbit-angle: 0deg; }
+  to { --orbit-angle: 360deg; }
+}
+
+@keyframes orbit-angle-rev {
+  from { --orbit-angle: 0deg; }
+  to { --orbit-angle: -360deg; }
 }
 
 html {

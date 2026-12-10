@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import type { ClusterCategory } from "@/lib/cluster-filters";
 
 interface ClusterCardProps {
   slug: string;
@@ -11,16 +12,21 @@ interface ClusterCardProps {
   logo: string;
   status: string;
   address: string;
+  category: ClusterCategory;
 }
 
 function statusClasses(status: string): string {
   const s = status.toLowerCase();
-  if (s.includes("no constituido")) return "text-brand-primary bg-brand-primary/10";
-  if (s.includes("por confirmar")) return "text-brand-secondary bg-brand-yellow/30";
+  if (s.includes("inactivo") || s.includes("independiente") || s.includes("no constituido")) {
+    return "text-brand-primary bg-brand-primary/10";
+  }
+  if (s.includes("en proceso") || s.includes("subclúster") || s.includes("por confirmar")) {
+    return "text-brand-secondary bg-brand-yellow/30";
+  }
   return "text-brand-accent bg-brand-accent/10";
 }
 
-export default function ClusterCard({ slug, name, legalName, logo, status, address }: ClusterCardProps) {
+export default function ClusterCard({ slug, name, legalName, logo, status, address, category }: ClusterCardProps) {
   const t = useTranslations("Clusters");
   const tStatus = useTranslations("Status");
   const initial = name.charAt(0).toUpperCase();
@@ -56,6 +62,9 @@ export default function ClusterCard({ slug, name, legalName, logo, status, addre
       </div>
 
       <div className="p-6">
+        <p className="mb-1 text-[11px] font-semibold uppercase tracking-wide text-brand-secondary">
+          {t(`filters.categories.${category}`)}
+        </p>
         <h3 className="font-bold text-lg text-brand-text-body mb-1 group-hover:text-brand-primary transition-colors line-clamp-1">
           {name}
         </h3>

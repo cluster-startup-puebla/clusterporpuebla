@@ -34,8 +34,8 @@
       "link": "https://sedetra.puebla.gob.mx/"
     },
     "feature3": {
-      "title": "Por confirmar",
-      "description": "Espacio reservado para tercera institución colaboradora"
+      "title": "Puebla Cinco de Mayo",
+      "description": "Con la marca Puebla Cinco de Mayo, el directorio se suma a la identidad del estado."
     }
   },
   "Clusters": {
@@ -44,7 +44,28 @@
     "companies": "empresas activas",
     "location": "Ubicación",
     "viewMore": "Ver más",
-    "noResults": "No se encontraron clusters que coincidan con \"{searchTerm}\"",
+    "noResults": "Ningún clúster coincide con la búsqueda o los filtros.",
+    "filters": {
+      "searchLabel": "Buscar por nombre",
+      "searchPlaceholder": "Nombre o razón social",
+      "clearSearch": "Borrar búsqueda",
+      "type": "Tipo",
+      "status": "Estado",
+      "all": "Todos",
+      "clear": "Limpiar filtros",
+      "resultCount": "{shown} de {total} clústeres",
+      "statusHint": "Constituido incluye activos, inactivos y el subclúster de agro.",
+      "categories": {
+        "transformacion": "Transformación",
+        "servicio": "Servicio",
+        "turismo": "Turismo"
+      },
+      "statuses": {
+        "constituido": "Constituido",
+        "independiente": "Independiente",
+        "en_proceso": "En proceso"
+      }
+    },
     "loadMore": "Cargar más clusters ({remaining} restantes)",
     "dummyDescription": "Descripción breve del cluster y su especialización industrial",
     "dummyLocation": "Región Puebla"
@@ -98,19 +119,28 @@
     "madeByConnector": "por"
   },
   "Status": {
+    "Activo": "Activo",
+    "Inactivo": "Inactivo",
+    "En proceso": "En proceso",
+    "Independiente": "Independiente",
+    "Subclúster en Agro": "Subclúster en Agro",
     "Constituido": "Constituido",
     "No constituido": "No constituido",
     "Por confirmar": "Por confirmar"
   },
   "ContactRoles": {
     "Presidente": "Presidente",
+    "Presidenta": "Presidenta",
+    "Presidente entrante": "Presidente entrante",
     "Vicepresidente": "Vicepresidente",
     "Cluster Manager": "Cluster Manager",
+    "Directora general": "Directora general",
+    "Consejo administrativo": "Consejo administrativo",
     "Secretario": "Secretario"
   },
   "Meta": {
     "homeTitle": "Clústeres de Puebla — Directorio del ecosistema",
-    "homeDescription": "Directorio oficial de los 22 clústeres del ecosistema productivo del Estado de Puebla. Conoce su razón social, ubicación, contactos y postula a colaborar.",
+    "homeDescription": "Directorio oficial de los 24 clústeres del ecosistema productivo del Estado de Puebla. Conoce su razón social, ubicación, contactos y postula a colaborar.",
     "clusterDescriptionWithLegal": "{legalName} — perfil oficial dentro del ecosistema de clústeres del Estado de Puebla. Contactos, dirección y redes.",
     "clusterDescription": "{name} — perfil dentro del ecosistema de clústeres del Estado de Puebla.",
     "notFoundTitle": "Clúster no encontrado"

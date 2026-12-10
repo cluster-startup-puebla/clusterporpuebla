@@ -13,8 +13,7 @@ interface OrbitProps {
 }
 
 function Orbit({ items, radius, duration, reverse = false, size = 52 }: OrbitProps) {
-  const parentDir: "normal" | "reverse" = reverse ? "reverse" : "normal";
-  const childDir: "normal" | "reverse" = reverse ? "normal" : "reverse";
+  const spin = reverse ? "orbit-angle-rev" : "orbit-angle-fwd";
 
   return (
     <div
@@ -24,8 +23,8 @@ function Orbit({ items, radius, duration, reverse = false, size = 52 }: OrbitPro
         height: `${radius * 2}px`,
         marginLeft: `${-radius}px`,
         marginTop: `${-radius}px`,
-        animation: `orbit-spin ${duration}s linear infinite`,
-        animationDirection: parentDir,
+        animation: `${spin} ${duration}s linear infinite`,
+        transform: "rotate(var(--orbit-angle))",
       }}
     >
       <div className="absolute inset-0 rounded-full border-2 border-dotted border-brand-secondary/30" />
@@ -45,16 +44,10 @@ function Orbit({ items, radius, duration, reverse = false, size = 52 }: OrbitPro
               top: "50%",
               width: `${size}px`,
               height: `${size}px`,
-              transform: `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`,
+              transform: `translate(calc(-50% + ${x}px), calc(-50% + ${y}px)) rotate(calc(var(--orbit-angle) * -1))`,
             }}
           >
-            <div
-              className="w-full h-full rounded-full bg-white border border-brand-border shadow-md flex items-center justify-center overflow-hidden transition-transform group-hover:scale-110"
-              style={{
-                animation: `orbit-spin ${duration}s linear infinite`,
-                animationDirection: childDir,
-              }}
-            >
+            <div className="w-full h-full rounded-full bg-white border border-brand-border shadow-md flex items-center justify-center overflow-hidden transition-transform group-hover:scale-110">
               {c.logo ? (
                 <Image
                   src={c.logo}

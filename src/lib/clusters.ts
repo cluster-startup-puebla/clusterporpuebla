@@ -1,4 +1,10 @@
 import clustersData from "@/data/clusters.json";
+import {
+  categoryOf,
+  listingStatusOf,
+  type ClusterCategory,
+  type ListingStatus,
+} from "@/lib/cluster-filters";
 
 export type Contact = {
   role: string;
@@ -19,7 +25,11 @@ export type Cluster = {
   contacts: Contact[];
 };
 
-export type ClusterWithSlug = Cluster & { slug: string };
+export type ClusterWithSlug = Cluster & {
+  slug: string;
+  category: ClusterCategory;
+  listingStatus: ListingStatus;
+};
 
 export function slugify(input: string): string {
   return input
@@ -31,7 +41,12 @@ export function slugify(input: string): string {
 }
 
 export async function getClusters(): Promise<ClusterWithSlug[]> {
-  return (clustersData as Cluster[]).map((c) => ({ ...c, slug: slugify(c.name) }));
+  return (clustersData as Cluster[]).map((c) => ({
+    ...c,
+    slug: slugify(c.name),
+    category: categoryOf(c.id),
+    listingStatus: listingStatusOf(c.status),
+  }));
 }
 
 export async function getClusterBySlug(slug: string): Promise<ClusterWithSlug | null> {

@@ -34,8 +34,8 @@
       "link": "https://sedetra.puebla.gob.mx/"
     },
     "feature3": {
-      "title": "To be confirmed",
-      "description": "Space reserved for third collaborating institution"
+      "title": "Puebla Cinco de Mayo",
+      "description": "With the Puebla Cinco de Mayo brand, the directory joins the state's identity."
     }
   },
   "Clusters": {
@@ -44,7 +44,28 @@
     "companies": "active companies",
     "location": "Location",
     "viewMore": "View more",
-    "noResults": "No clusters found matching \"{searchTerm}\"",
+    "noResults": "No cluster matches this search or these filters.",
+    "filters": {
+      "searchLabel": "Search by name",
+      "searchPlaceholder": "Name or legal name",
+      "clearSearch": "Clear search",
+      "type": "Type",
+      "status": "Status",
+      "all": "All",
+      "clear": "Clear filters",
+      "resultCount": "{shown} of {total} clusters",
+      "statusHint": "Established includes active, inactive, and the agro subcluster.",
+      "categories": {
+        "transformacion": "Transformation",
+        "servicio": "Service",
+        "turismo": "Tourism"
+      },
+      "statuses": {
+        "constituido": "Established",
+        "independiente": "Independent",
+        "en_proceso": "In progress"
+      }
+    },
     "loadMore": "Load more clusters ({remaining} remaining)",
     "dummyDescription": "Brief description of the cluster and its industrial specialization",
     "dummyLocation": "Puebla Region"
@@ -98,19 +119,28 @@
     "madeByConnector": "by"
   },
   "Status": {
+    "Activo": "Active",
+    "Inactivo": "Inactive",
+    "En proceso": "In progress",
+    "Independiente": "Independent",
+    "Subclúster en Agro": "Subcluster in agro",
     "Constituido": "Established",
     "No constituido": "Not established",
     "Por confirmar": "To be confirmed"
   },
   "ContactRoles": {
     "Presidente": "President",
+    "Presidenta": "President",
+    "Presidente entrante": "Incoming president",
     "Vicepresidente": "Vice President",
     "Cluster Manager": "Cluster Manager",
+    "Directora general": "General director",
+    "Consejo administrativo": "Administrative board",
     "Secretario": "Secretary"
   },
   "Meta": {
     "homeTitle": "Clústeres de Puebla — Directory of the ecosystem",
-    "homeDescription": "Official directory of the 22 clusters in the productive ecosystem of the State of Puebla. Discover their legal name, location, contacts and apply to collaborate.",
+    "homeDescription": "Official directory of the 24 clusters in the productive ecosystem of the State of Puebla. Discover their legal name, location, contacts and apply to collaborate.",
     "clusterDescriptionWithLegal": "{legalName} — official profile within the cluster ecosystem of the State of Puebla. Contacts, address and social media.",
     "clusterDescription": "{name} — profile within the cluster ecosystem of the State of Puebla.",
     "notFoundTitle": "Cluster not found"
