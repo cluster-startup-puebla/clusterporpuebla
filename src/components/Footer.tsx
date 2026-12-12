@@ -1,7 +1,6 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import Image from "next/image";
 import { Link } from "@/modules/cores/i18n/src/config/routing";
 
 export default function Footer() {
@@ -22,13 +21,6 @@ export default function Footer() {
             <h4 className="font-bold text-lg text-brand-text-body mb-4">{t("column1.title") || "Home"}</h4>
             <div className="pr-8">
               <div className="flex items-center gap-3 mb-3">
-                <Image
-                  src="/logo-clusters-puebla.jpg"
-                  alt="Clústeres de Puebla"
-                  width={40}
-                  height={40}
-                  className="rounded-lg"
-                />
                 <div className="flex flex-col font-bold text-base md:text-lg leading-none">
                   <span className="text-brand-primary">CLÚSTERES</span>
                   <span className="text-brand-secondary">DE PUEBLA</span>
@@ -67,9 +59,9 @@ export default function Footer() {
             <h4 className="font-bold text-lg text-brand-text-body mb-4">{t("column4.title") || "Login"}</h4>
             <div className="flex gap-4">
               {/* Social Icons Placeholders */}
-              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-white transition-all">f</a>
-              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-white transition-all">x</a>
-              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-white transition-all">in</a>
+              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-brand-on-primary transition-all">f</a>
+              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-brand-on-primary transition-all">x</a>
+              <a href="#" className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center text-brand-text hover:bg-brand-primary hover:text-brand-on-primary transition-all">in</a>
             </div>
           </div>
         </div>

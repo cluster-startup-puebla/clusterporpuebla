@@ -1,7 +1,6 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import Image from "next/image";
 import { Link, usePathname } from "@/modules/cores/i18n/src/config/routing";
 import ThemeToggle from "@/components/ThemeToggle";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
@@ -71,16 +70,6 @@ export default function Header() {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center gap-2">
             <Link href="/" className="flex items-center gap-3">
-              <Image
-                src="/logo-clusters-puebla.jpg"
-                alt="Clústeres de Puebla"
-                width={44}
-                height={44}
-                className={`rounded-lg transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
-                  scrolled ? "w-8 h-8" : "w-11 h-11"
-                }`}
-                priority
-              />
               <span
                 className={`flex flex-col font-bold tracking-tight leading-none transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
                   scrolled ? "text-sm" : "text-base md:text-lg"

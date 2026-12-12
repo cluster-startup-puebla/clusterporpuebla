@@ -161,12 +161,12 @@ function FilterGroup<T extends string>({
               onClick={() => onChange(option.value)}
               className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary/40 ${
                 selected
-                  ? "border-brand-primary bg-brand-primary text-white"
+                  ? "border-brand-primary bg-brand-primary text-brand-on-primary"
                   : "border-brand-border bg-brand-background text-brand-text-body hover:border-brand-secondary/40"
               } ${option.count === 0 && !selected ? "opacity-50" : ""}`}
             >
               <span>{option.label}</span>
-              <span className={selected ? "text-white/80" : "text-brand-text"}>{option.count}</span>
+              <span className={selected ? "text-brand-on-primary/70" : "text-brand-text"}>{option.count}</span>
             </button>
           );
         })}

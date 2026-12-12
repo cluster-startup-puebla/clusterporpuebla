@@ -86,7 +86,7 @@ function toHref(value: string): string {
 function statusClasses(status: string): string {
   const s = status.toLowerCase();
   if (s.includes("inactivo") || s.includes("independiente") || s.includes("no constituido")) {
-    return "text-brand-primary bg-brand-primary/10";
+    return "text-brand-secondary bg-brand-primary/15";
   }
   if (s.includes("en proceso") || s.includes("subclúster") || s.includes("por confirmar")) {
     return "text-brand-secondary bg-brand-yellow/30";

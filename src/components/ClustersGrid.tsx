@@ -57,7 +57,7 @@ export default function ClustersGrid({ clusters }: ClustersGridProps) {
               <button
                 type="button"
                 onClick={() => setFilters(EMPTY_CLUSTER_FILTERS)}
-                className="mt-4 rounded-full bg-brand-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary/40"
+                className="mt-4 rounded-full bg-brand-primary px-4 py-2 text-sm font-medium text-brand-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary/40"
               >
                 {t("filters.clear")}
               </button>

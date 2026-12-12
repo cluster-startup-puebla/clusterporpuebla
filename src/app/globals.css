@@ -9,6 +9,7 @@
   --color-brand-purple: var(--brand-color-purple);
   --color-brand-yellow: var(--brand-color-yellow);
   --color-brand-ink: var(--brand-color-ink);
+  --color-brand-on-primary: var(--brand-color-on-primary);
   --color-brand-text: var(--brand-color-text);
   --color-brand-text-body: var(--brand-color-text-body);
   --color-brand-background: var(--brand-color-background);
@@ -18,49 +19,50 @@
 }
 
 :root {
-  --background: #FBF7F2;
-  --foreground: #1A1A1A;
+  --background: #F4F7F6;
+  --foreground: #011F21;
 
-  /* Brand — derived from "Clúster por Puebla" logo */
-  --brand-color-primary: #E6097B;       /* pink — CLÚSTERES */
-  --brand-color-secondary: #4A1357;     /* deep purple — DE PUEBLA */
-  --brand-color-accent: #20BEB6;        /* teal */
-  --brand-color-purple: #A65EBE;
-  --brand-color-yellow: #F3C218;
-  --brand-color-ink: #1A1A1A;
+  /* Light reading of the consejo palette: white field, deep green ink, gold and node green. */
+  --brand-color-primary: #C89030;
+  --brand-color-secondary: #011F21;
+  --brand-color-accent: #2C6E38;
+  --brand-color-purple: #8C7133;
+  --brand-color-yellow: #E09D33;
+  --brand-color-ink: #011F21;
+  --brand-color-on-primary: #011F21;
 
-  /* Surfaces */
-  --brand-color-background: #FBF7F2;    /* cream — institutional letter background */
+  --brand-color-background: #F4F7F6;
   --brand-color-card: #FFFFFF;
-  --brand-color-muted: #F3EFE9;
-  --brand-color-border: #E8E0D4;
+  --brand-color-muted: #E7EFED;
+  --brand-color-border: #D3DEDB;
 
-  /* Text */
-  --brand-color-text-body: #1A1A1A;
-  --brand-color-text: #5C5247;
+  --brand-color-text-body: #011F21;
+  --brand-color-text: #4E6062;
 
-  /* Decorative gradient (matches logo border) */
-  --gradient-brand: linear-gradient(135deg, #F3C218 0%, #20BEB6 35%, #A65EBE 65%, #E6097B 100%);
+  --gradient-brand: linear-gradient(135deg, #E09D33 0%, #C89030 42%, #54B448 100%);
 }
 
 .dark {
-  --background: #0A0A0A;
-  --foreground: #EDEDED;
+  --background: #011F21;
+  --foreground: #FFFFFF;
 
-  --brand-color-primary: #F0399C;
-  --brand-color-secondary: #B580D0;
-  --brand-color-accent: #4FD4CC;
-  --brand-color-purple: #C68BD6;
-  --brand-color-yellow: #F5D04A;
-  --brand-color-ink: #EDEDED;
+  --brand-color-primary: #C89030;
+  --brand-color-secondary: #FFFFFF;
+  --brand-color-accent: #54B448;
+  --brand-color-purple: #8C7133;
+  --brand-color-yellow: #E09D33;
+  --brand-color-ink: #FFFFFF;
+  --brand-color-on-primary: #011F21;
 
-  --brand-color-background: #0A0A0A;
-  --brand-color-card: #141414;
-  --brand-color-muted: #1C1C1C;
-  --brand-color-border: #2A2A2A;
+  --brand-color-background: #011F21;
+  --brand-color-card: #042628;
+  --brand-color-muted: #032224;
+  --brand-color-border: #1A3C3E;
 
-  --brand-color-text-body: #EDEDED;
-  --brand-color-text: #A3A3A3;
+  --brand-color-text-body: #FFFFFF;
+  --brand-color-text: #90A0A0;
+
+  --gradient-brand: linear-gradient(135deg, #E09D33 0%, #C89030 42%, #54B448 100%);
 }
 
 @property --orbit-angle {
