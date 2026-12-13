@@ -58,7 +58,6 @@ interface VariantProps {
   outer: ClusterWithSlug[];
   containerHeight: number;
   silhouette: number;
-  glow: number;
   innerRadius: number;
   innerSize: number;
   outerRadius: number;
@@ -71,7 +70,6 @@ function OrbitVariant({
   outer,
   containerHeight,
   silhouette,
-  glow,
   innerRadius,
   innerSize,
   outerRadius,
@@ -83,11 +81,6 @@ function OrbitVariant({
       className={`relative w-full ${className}`}
       style={{ height: `${containerHeight}px` }}
     >
-      <div
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full opacity-25 blur-3xl pointer-events-none"
-        style={{ width: `${glow}px`, height: `${glow}px`, background: "var(--gradient-brand)" }}
-      />
-
       <div
         className="pointer-events-none absolute top-1/2 left-1/2 z-10 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center"
         style={{ width: `${silhouette}px`, height: `${silhouette}px` }}
@@ -125,7 +118,6 @@ export default function OrbitingClusters({ clusters }: OrbitingClustersProps) {
         outer={outer}
         containerHeight={340}
         silhouette={64}
-        glow={260}
         innerRadius={68}
         innerSize={36}
         outerRadius={140}
@@ -138,7 +130,6 @@ export default function OrbitingClusters({ clusters }: OrbitingClustersProps) {
         outer={outer}
         containerHeight={440}
         silhouette={96}
-        glow={360}
         innerRadius={95}
         innerSize={48}
         outerRadius={185}

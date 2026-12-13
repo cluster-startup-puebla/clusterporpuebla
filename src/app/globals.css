@@ -39,7 +39,6 @@
   --brand-color-text-body: #011F21;
   --brand-color-text: #4E6062;
 
-  --gradient-brand: linear-gradient(135deg, #E09D33 0%, #C89030 42%, #54B448 100%);
 }
 
 .dark {
@@ -61,8 +60,6 @@
 
   --brand-color-text-body: #FFFFFF;
   --brand-color-text: #90A0A0;
-
-  --gradient-brand: linear-gradient(135deg, #E09D33 0%, #C89030 42%, #54B448 100%);
 }
 
 html {
