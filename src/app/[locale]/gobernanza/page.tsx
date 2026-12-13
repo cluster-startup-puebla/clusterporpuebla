@@ -30,6 +30,14 @@ export async function generateMetadata({ params }: LocalePageProps): Promise<Met
       description,
       url: `/${locale}/gobernanza`,
       siteName: "Clústeres de Puebla",
+      images: [
+        {
+          url: "/og-ecosistema.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Consejo del Ecosistema de Clústeres de Puebla",
+        },
+      ],
     },
   };
 }

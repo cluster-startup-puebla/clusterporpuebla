@@ -51,10 +51,10 @@ export async function generateMetadata({
       url: `/${locale}`,
       images: [
         {
-          url: "/logo-clusters-puebla.jpg",
+          url: "/og-ecosistema.jpg",
           width: 1200,
-          height: 1200,
-          alt: "Clústeres de Puebla",
+          height: 630,
+          alt: "Consejo del Ecosistema de Clústeres de Puebla",
         },
       ],
     },
@@ -62,7 +62,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["/logo-clusters-puebla.jpg"],
+      images: ["/og-ecosistema.jpg"],
     },
   };
 }

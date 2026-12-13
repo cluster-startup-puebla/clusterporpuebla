@@ -47,10 +47,10 @@ export const metadata: Metadata = {
       "Directorio oficial de los 22 clústeres del ecosistema productivo del Estado de Puebla.",
     images: [
       {
-        url: "/logo-clusters-puebla.jpg",
+        url: "/og-ecosistema.jpg",
         width: 1200,
-        height: 1200,
-        alt: "Clústeres de Puebla",
+        height: 630,
+        alt: "Consejo del Ecosistema de Clústeres de Puebla",
       },
     ],
   },
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     title: "Clústeres de Puebla — Directorio del ecosistema",
     description:
       "Directorio oficial de los 22 clústeres del ecosistema productivo del Estado de Puebla.",
-    images: ["/logo-clusters-puebla.jpg"],
+    images: ["/og-ecosistema.jpg"],
   },
   robots: {
     index: true,
