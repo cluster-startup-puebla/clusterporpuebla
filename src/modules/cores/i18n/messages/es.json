@@ -46,22 +46,23 @@
     "viewMore": "Ver más",
     "noResults": "Ningún clúster coincide con la búsqueda o los filtros.",
     "filters": {
-      "searchLabel": "Buscar por nombre",
-      "searchPlaceholder": "Nombre o razón social",
+      "searchLabel": "Buscar un clúster",
+      "searchPlaceholder": "Nombre, razón social o municipio",
       "clearSearch": "Borrar búsqueda",
-      "type": "Tipo",
-      "status": "Estado",
+      "type": "Sector",
+      "status": "Situación",
       "all": "Todos",
       "clear": "Limpiar filtros",
       "resultCount": "{shown} de {total} clústeres",
-      "statusHint": "Constituido incluye activos, inactivos y el subclúster de agro.",
+      "statusHint": "Activo incluye el subclúster de agro. La tarjeta conserva el estatus de origen.",
       "categories": {
-        "transformacion": "Transformación",
-        "servicio": "Servicio",
+        "transformacion": "Industria",
+        "servicio": "Servicios",
         "turismo": "Turismo"
       },
       "statuses": {
-        "constituido": "Constituido",
+        "activo": "Activo",
+        "inactivo": "Inactivo",
         "independiente": "Independiente",
         "en_proceso": "En proceso"
       }

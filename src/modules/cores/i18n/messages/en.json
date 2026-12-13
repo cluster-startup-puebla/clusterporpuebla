@@ -46,22 +46,23 @@
     "viewMore": "View more",
     "noResults": "No cluster matches this search or these filters.",
     "filters": {
-      "searchLabel": "Search by name",
-      "searchPlaceholder": "Name or legal name",
+      "searchLabel": "Find a cluster",
+      "searchPlaceholder": "Name, legal name, or municipality",
       "clearSearch": "Clear search",
-      "type": "Type",
-      "status": "Status",
+      "type": "Sector",
+      "status": "Availability",
       "all": "All",
       "clear": "Clear filters",
       "resultCount": "{shown} of {total} clusters",
-      "statusHint": "Established includes active, inactive, and the agro subcluster.",
+      "statusHint": "Active includes the agro subcluster. The card still shows the source status.",
       "categories": {
-        "transformacion": "Transformation",
-        "servicio": "Service",
+        "transformacion": "Industry",
+        "servicio": "Services",
         "turismo": "Tourism"
       },
       "statuses": {
-        "constituido": "Established",
+        "activo": "Active",
+        "inactivo": "Inactive",
         "independiente": "Independent",
         "en_proceso": "In progress"
       }
