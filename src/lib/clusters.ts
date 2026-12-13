@@ -5,6 +5,7 @@ import {
   type ClusterCategory,
   type ListingStatus,
 } from "@/lib/cluster-filters";
+import { memberPhonesVisible, withoutMemberPhones } from "@/lib/member-phones";
 
 export type Contact = {
   role: string;
@@ -41,12 +42,16 @@ export function slugify(input: string): string {
 }
 
 export async function getClusters(): Promise<ClusterWithSlug[]> {
-  return (clustersData as Cluster[]).map((c) => ({
-    ...c,
-    slug: slugify(c.name),
-    category: categoryOf(c.id),
-    listingStatus: listingStatusOf(c.status),
-  }));
+  const showPhones = memberPhonesVisible(process.env.SHOW_MEMBER_PHONES);
+  return (clustersData as Cluster[]).map((c) => {
+    const cluster = {
+      ...c,
+      slug: slugify(c.name),
+      category: categoryOf(c.id),
+      listingStatus: listingStatusOf(c.status),
+    };
+    return showPhones ? cluster : withoutMemberPhones(cluster);
+  });
 }
 
 export async function getClusterBySlug(slug: string): Promise<ClusterWithSlug | null> {

@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "node --experimental-strip-types --test src/lib/cluster-filters.test.ts"
+    "test": "node --experimental-strip-types --test src/lib/cluster-filters.test.ts src/lib/member-phones.test.ts"
   },
   "dependencies": {
     "lucide-react": "^1.16.0",
