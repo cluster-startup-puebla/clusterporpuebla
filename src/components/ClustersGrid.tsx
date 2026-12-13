@@ -1,11 +1,10 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import { useTranslations } from "next-intl";
 import ClusterCard from "./ClusterCard";
 import ClusterFilters from "./ClusterFilters";
 import {
-  EMPTY_CLUSTER_FILTERS,
   filterClusters,
   hasActiveFilters,
   type ClusterFilterState,
@@ -14,11 +13,13 @@ import type { ClusterWithSlug } from "@/lib/clusters";
 
 interface ClustersGridProps {
   clusters: ClusterWithSlug[];
+  filters: ClusterFilterState;
+  onChange: (patch: Partial<ClusterFilterState>) => void;
+  onClear: () => void;
 }
 
-export default function ClustersGrid({ clusters }: ClustersGridProps) {
+export default function ClustersGrid({ clusters, filters, onChange, onClear }: ClustersGridProps) {
   const t = useTranslations("Clusters");
-  const [filters, setFilters] = useState<ClusterFilterState>(EMPTY_CLUSTER_FILTERS);
 
   const filteredClusters = useMemo(
     () => filterClusters(clusters, filters),
@@ -29,7 +30,7 @@ export default function ClustersGrid({ clusters }: ClustersGridProps) {
   return (
     <section
       id="clusters"
-      className="scroll-mt-28 py-20 bg-brand-muted relative z-10 border-t border-brand-border"
+      className="scroll-mt-24 py-20 bg-brand-muted relative z-10 border-t border-brand-border"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-10">
@@ -46,8 +47,8 @@ export default function ClustersGrid({ clusters }: ClustersGridProps) {
           clusters={clusters}
           filters={filters}
           shown={filteredClusters.length}
-          onChange={(patch) => setFilters((current) => ({ ...current, ...patch }))}
-          onClear={() => setFilters(EMPTY_CLUSTER_FILTERS)}
+          onChange={onChange}
+          onClear={onClear}
         />
 
         {filteredClusters.length === 0 ? (
@@ -56,7 +57,7 @@ export default function ClustersGrid({ clusters }: ClustersGridProps) {
             {filtering ? (
               <button
                 type="button"
-                onClick={() => setFilters(EMPTY_CLUSTER_FILTERS)}
+                onClick={onClear}
                 className="mt-4 rounded-full bg-brand-primary px-4 py-2 text-sm font-medium text-brand-on-primary hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary/40"
               >
                 {t("filters.clear")}

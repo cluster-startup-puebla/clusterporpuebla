@@ -9,10 +9,11 @@
     "registerCompany": "Registrar Empresa"
   },
   "Hero": {
-    "title": "Descubre el Ecosistema Industrial Poblano",
-    "subtitle": "Conecta con los 24 clusters industriales que articulan el desarrollo económico de Puebla. Una red integrada de innovación, talento y oportunidades.",
-    "searchPlaceholder": "Busca por industria, sector o región...",
+    "title": "Encuentra el clúster de tu sector",
+    "subtitle": "24 clústeres del ecosistema productivo de Puebla. Busca por nombre, razón social o municipio.",
+    "searchPlaceholder": "Nombre, razón social o municipio",
     "searchButton": "Buscar",
+    "searchLabel": "Buscar un clúster",
     "badge1": "Manufactura",
     "badge2": "Automotriz",
     "badge3": "Innovación",
@@ -72,50 +73,23 @@
     "dummyLocation": "Región Puebla"
   },
   "CTA": {
-    "title": "¿Quieres Afiliarte a un Cluster?",
-    "description": "Únete a una asociación empresarial de tu sector y fortalece tu negocio. Los clusters agrupan empresas privadas para articular acciones conjuntas, acceder a programas de apoyo, compartir conocimiento y amplificar oportunidades de crecimiento.",
-    "button": "Solicitar Afiliación"
+    "title": "¿Quieres afiliarte a un clúster?",
+    "description": "La afiliación se pide al clúster. Elige el tuyo en el directorio y usa los contactos de su ficha.",
+    "button": "Elegir un clúster"
   },
   "Footer": {
     "column1": {
       "title": "Directorio",
-      "description": "Encuentra las mejores empresas y conecta directamente. El directorio oficial de clusters para potenciar el desarrollo económico.",
-      "links": [
-        "Inicio",
-        "Todos los Clusters",
-        "Mapa de Clusters",
-        "Estadísticas"
-      ]
+      "description": "Directorio de los 24 clústeres del ecosistema productivo de Puebla, con el apoyo del Gobierno del Estado y SEDETRA."
     },
-    "column2": {
-      "title": "Recursos",
-      "links": [
-        "Programas de Apoyo",
-        "Incentivos Fiscales",
-        "Convocatorias",
-        "Noticias"
-      ]
+    "directoryLink": "Ver los clústeres",
+    "supportLabel": "Con el apoyo de",
+    "support": {
+      "gobierno": "Gobierno del Estado de Puebla",
+      "sedetra": "SEDETRA",
+      "cincoDeMayo": "Puebla Cinco de Mayo"
     },
-    "column3": {
-      "title": "Institucional",
-      "links": [
-        "Acerca de",
-        "Contacto",
-        "Política de Privacidad",
-        "Términos de Uso"
-      ]
-    },
-    "column4": {
-      "title": "Síguenos",
-      "links": [
-        "Facebook",
-        "Twitter",
-        "LinkedIn",
-        "YouTube",
-        "Instagram"
-      ]
-    },
-    "copyright": "© {year} Directorio de Clusters Industriales de Puebla. Iniciativa en colaboración con el Gobierno del Estado de Puebla y SEDETRA.",
+    "copyright": "© {year} Directorio de clústeres de Puebla. Iniciativa con el Gobierno del Estado de Puebla y SEDETRA.",
     "madeBy": "elaborado con",
     "madeByConnector": "por"
   },

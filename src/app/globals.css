@@ -65,24 +65,9 @@
   --gradient-brand: linear-gradient(135deg, #E09D33 0%, #C89030 42%, #54B448 100%);
 }
 
-@property --orbit-angle {
-  syntax: "<angle>";
-  initial-value: 0deg;
-  inherits: true;
-}
-
-@keyframes orbit-angle-fwd {
-  from { --orbit-angle: 0deg; }
-  to { --orbit-angle: 360deg; }
-}
-
-@keyframes orbit-angle-rev {
-  from { --orbit-angle: 0deg; }
-  to { --orbit-angle: -360deg; }
-}
-
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
 }
 
 body {

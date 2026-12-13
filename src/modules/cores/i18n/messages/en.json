@@ -9,10 +9,11 @@
     "registerCompany": "Register Company"
   },
   "Hero": {
-    "title": "Discover the Puebla Industrial Ecosystem",
-    "subtitle": "Connect with the 24 industrial clusters that drive economic development in Puebla. An integrated network of innovation, talent, and opportunities.",
-    "searchPlaceholder": "Search by industry, sector or region...",
+    "title": "Find the cluster for your sector",
+    "subtitle": "24 clusters in Puebla's productive ecosystem. Search by name, legal name, or municipality.",
+    "searchPlaceholder": "Name, legal name, or municipality",
     "searchButton": "Search",
+    "searchLabel": "Find a cluster",
     "badge1": "Manufacturing",
     "badge2": "Automotive",
     "badge3": "Innovation",
@@ -72,50 +73,23 @@
     "dummyLocation": "Puebla Region"
   },
   "CTA": {
-    "title": "Do You Want to Join a Cluster?",
-    "description": "Join a business association in your sector and strengthen your business. Clusters group private companies to articulate joint actions, access support programs, share knowledge, and amplify growth opportunities.",
-    "button": "Request Affiliation"
+    "title": "Want to join a cluster?",
+    "description": "You ask the cluster itself. Pick one in the directory and use the contacts on its page.",
+    "button": "Choose a cluster"
   },
   "Footer": {
     "column1": {
       "title": "Directory",
-      "description": "Find the best companies and connect directly. The official cluster directory to boost economic development.",
-      "links": [
-        "Home",
-        "All Clusters",
-        "Cluster Map",
-        "Statistics"
-      ]
+      "description": "Directory of Puebla's 24 clusters, with the support of the State Government and SEDETRA."
     },
-    "column2": {
-      "title": "Resources",
-      "links": [
-        "Support Programs",
-        "Tax Incentives",
-        "Calls for Proposals",
-        "News"
-      ]
+    "directoryLink": "See the clusters",
+    "supportLabel": "With the support of",
+    "support": {
+      "gobierno": "Government of the State of Puebla",
+      "sedetra": "SEDETRA",
+      "cincoDeMayo": "Puebla Cinco de Mayo"
     },
-    "column3": {
-      "title": "Institutional",
-      "links": [
-        "About Us",
-        "Contact",
-        "Privacy Policy",
-        "Terms of Use"
-      ]
-    },
-    "column4": {
-      "title": "Follow Us",
-      "links": [
-        "Facebook",
-        "Twitter",
-        "LinkedIn",
-        "YouTube",
-        "Instagram"
-      ]
-    },
-    "copyright": "© {year} Directory of Industrial Clusters of Puebla. Initiative in collaboration with the Government of the State of Puebla and SEDETRA.",
+    "copyright": "© {year} Directory of Puebla's clusters. Initiative with the Government of the State of Puebla and SEDETRA.",
     "madeBy": "made with",
     "madeByConnector": "by"
   },

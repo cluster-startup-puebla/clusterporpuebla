@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/modules/cores/i18n/src/config/routing";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { ArrowLeft, ExternalLink, Globe, MapPin, Phone, Mail } from "lucide-react";
@@ -186,7 +186,7 @@ export default async function ClusterDetailPage({ params }: ClusterDetailPagePro
       <main className="min-h-screen bg-brand-background py-6 sm:py-16">
         <div className="max-w-5xl mx-auto sm:px-6 lg:px-8">
           <Link
-            href="/#clusters"
+            href={`/#${cluster.slug}`}
             className="text-brand-secondary hover:text-brand-primary text-sm font-medium mb-6 inline-flex items-center gap-1 px-4 sm:px-0"
           >
             <ArrowLeft className="w-4 h-4" />

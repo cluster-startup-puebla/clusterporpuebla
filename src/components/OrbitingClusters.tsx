@@ -1,69 +1,52 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import type { ClusterWithSlug } from "@/lib/clusters";
 
-interface OrbitProps {
-  items: ClusterWithSlug[];
-  radius: number;
-  duration: number;
-  reverse?: boolean;
-  size?: number;
-}
-
-function Orbit({ items, radius, duration, reverse = false, size = 52 }: OrbitProps) {
-  const spin = reverse ? "orbit-angle-rev" : "orbit-angle-fwd";
-
+function Orbit({ items, radius, size = 52 }: { items: ClusterWithSlug[]; radius: number; size?: number }) {
   return (
     <div
+      aria-hidden="true"
       className="absolute top-1/2 left-1/2"
       style={{
         width: `${radius * 2}px`,
         height: `${radius * 2}px`,
         marginLeft: `${-radius}px`,
         marginTop: `${-radius}px`,
-        animation: `${spin} ${duration}s linear infinite`,
-        transform: "rotate(var(--orbit-angle))",
       }}
     >
       <div className="absolute inset-0 rounded-full border-2 border-dotted border-brand-secondary/30" />
-
       {items.map((c, i) => {
         const angle = (i / items.length) * 2 * Math.PI;
         const x = Math.round(Math.cos(angle) * radius * 100) / 100;
         const y = Math.round(Math.sin(angle) * radius * 100) / 100;
         return (
-          <Link
+          <div
             key={c.id}
-            href={`/cluster/${c.slug}`}
-            aria-label={c.name}
-            className="absolute group"
+            className="absolute"
             style={{
               left: "50%",
               top: "50%",
               width: `${size}px`,
               height: `${size}px`,
-              transform: `translate(calc(-50% + ${x}px), calc(-50% + ${y}px)) rotate(calc(var(--orbit-angle) * -1))`,
+              transform: `translate(calc(-50% + ${x}px), calc(-50% + ${y}px))`,
             }}
           >
-            <div className="w-full h-full rounded-full bg-white border border-brand-border shadow-md flex items-center justify-center overflow-hidden transition-transform group-hover:scale-110">
+            <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-full border border-brand-border bg-white shadow-md">
               {c.logo ? (
                 <Image
                   src={c.logo}
-                  alt={c.name}
+                  alt=""
                   width={size}
                   height={size}
-                  className="object-contain w-full h-full p-1.5"
+                  className="h-full w-full object-contain p-1.5"
                   unoptimized
                 />
               ) : (
-                <span className="text-sm font-bold text-brand-primary/60">
-                  {c.name.charAt(0)}
-                </span>
+                <span className="text-sm font-bold text-brand-primary/60">{c.name.charAt(0)}</span>
               )}
             </div>
-          </Link>
+          </div>
         );
       })}
     </div>
@@ -106,7 +89,7 @@ function OrbitVariant({
       />
 
       <div
-        className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center z-10 pointer-events-none"
+        className="pointer-events-none absolute top-1/2 left-1/2 z-10 flex -translate-x-1/2 -translate-y-1/2 items-center justify-center"
         style={{ width: `${silhouette}px`, height: `${silhouette}px` }}
       >
         <Image
@@ -119,8 +102,8 @@ function OrbitVariant({
         />
       </div>
 
-      <Orbit items={inner} radius={innerRadius} duration={40} size={innerSize} />
-      <Orbit items={outer} radius={outerRadius} duration={60} reverse size={outerSize} />
+      <Orbit items={inner} radius={innerRadius} size={innerSize} />
+      <Orbit items={outer} radius={outerRadius} size={outerSize} />
     </div>
   );
 }
@@ -136,7 +119,6 @@ export default function OrbitingClusters({ clusters }: OrbitingClustersProps) {
 
   return (
     <>
-      {/* Mobile / tablet — compact */}
       <OrbitVariant
         className="lg:hidden mx-auto"
         inner={inner}
@@ -150,7 +132,6 @@ export default function OrbitingClusters({ clusters }: OrbitingClustersProps) {
         outerSize={42}
       />
 
-      {/* Desktop — full size */}
       <OrbitVariant
         className="hidden lg:block"
         inner={inner}

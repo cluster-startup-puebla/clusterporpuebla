@@ -40,8 +40,9 @@ export default function ClusterCard({ slug, name, legalName, logo, status, addre
 
   return (
     <Link
+      id={slug}
       href={`/cluster/${slug}`}
-      className="bg-brand-card rounded-3xl overflow-hidden border border-brand-border shadow-sm hover:shadow-md hover:-translate-y-1 transition-all group block"
+      className="scroll-mt-24 bg-brand-card rounded-3xl overflow-hidden border border-brand-border shadow-sm hover:shadow-md hover:-translate-y-1 transition-all group block"
     >
       <div className="h-48 w-full bg-white relative flex items-center justify-center border-b border-brand-border">
         {logo ? (
