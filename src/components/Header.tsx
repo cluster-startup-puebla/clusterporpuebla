@@ -6,10 +6,11 @@ import ThemeToggle from "@/components/ThemeToggle";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useEffect, useRef, useState } from "react";
 
-const NAV_LINKS: { href: string; key: "home" | "collaboration" | "clusters" | "contact" }[] = [
+const NAV_LINKS: { href: string; key: "home" | "collaboration" | "clusters" | "governance" | "contact" }[] = [
   { href: "/#home", key: "home" },
   { href: "/#directory", key: "collaboration" },
   { href: "/#clusters", key: "clusters" },
+  { href: "/gobernanza", key: "governance" },
   { href: "/#contact", key: "contact" },
 ];
 
@@ -49,15 +50,19 @@ export default function Header() {
         </div>
 
         <nav className="hidden md:flex space-x-8">
-          {NAV_LINKS.map((l) => (
-            <Link
-              key={l.key}
-              href={l.href}
-              className="text-brand-text hover:text-brand-primary font-medium transition-colors"
-            >
-              {t(l.key)}
-            </Link>
-          ))}
+          {NAV_LINKS.map((l) => {
+            const current = l.href === pathname;
+            return (
+              <Link
+                key={l.key}
+                href={l.href}
+                aria-current={current ? "page" : undefined}
+                className={`font-medium transition-colors hover:text-brand-primary ${current ? "text-brand-primary" : "text-brand-text"}`}
+              >
+                {t(l.key)}
+              </Link>
+            );
+          })}
         </nav>
 
         <div className="flex items-center gap-3">
@@ -95,7 +100,8 @@ export default function Header() {
                 key={l.key}
                 href={l.href}
                 onClick={() => setOpenPath(null)}
-                className="block text-brand-text hover:text-brand-primary font-medium transition-colors"
+                aria-current={l.href === pathname ? "page" : undefined}
+                className={`block font-medium transition-colors hover:text-brand-primary ${l.href === pathname ? "text-brand-primary" : "text-brand-text"}`}
               >
                 {t(l.key)}
               </Link>

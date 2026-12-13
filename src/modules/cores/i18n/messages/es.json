@@ -4,6 +4,7 @@
     "clusters": "Clústeres",
     "directory": "Directorio",
     "collaboration": "Colaboración",
+    "governance": "Gobernanza",
     "resources": "Recursos",
     "contact": "Contacto",
     "registerCompany": "Registrar Empresa"
@@ -130,6 +131,25 @@
     "phone": "Tel",
     "email": "Email",
     "empty": "—"
+  },
+  "Governance": {
+    "metaTitle": "Gobernanza",
+    "metaDescription": "Mesa directiva y enlace del ecosistema de clústeres de Puebla.",
+    "heroEyebrow": "Gobernanza",
+    "heroTitle": "La mesa del ecosistema",
+    "heroDescription": "Quienes coordinan el directorio de clústeres de Puebla: la mesa directiva y el enlace institucional.",
+    "boardTitle": "Mesa directiva",
+    "boardDescription": "El presidente, la vicepresidencia, la secretaría y la tesorería del ecosistema.",
+    "presidentRole": "Presidente",
+    "viceRole": "Vicepresidente",
+    "secretaryRole": "Secretaria",
+    "treasurerRole": "Tesorero / Tesorera",
+    "vacant": "Vacante",
+    "liaisonTitle": "Enlace",
+    "liaisonDescription": "Relación con gobierno y comunicación pública del ecosistema.",
+    "governmentRelations": "Relaciones gubernamentales",
+    "liaisonRole": "Enlace",
+    "publicRelations": "Relaciones públicas"
   },
   "Common": {
     "language": "Idioma",

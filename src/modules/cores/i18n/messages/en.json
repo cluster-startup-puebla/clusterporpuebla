@@ -4,6 +4,7 @@
     "clusters": "Clusters",
     "directory": "Directory",
     "collaboration": "Collaboration",
+    "governance": "Governance",
     "resources": "Resources",
     "contact": "Contact",
     "registerCompany": "Register Company"
@@ -130,6 +131,25 @@
     "phone": "Phone",
     "email": "Email",
     "empty": "—"
+  },
+  "Governance": {
+    "metaTitle": "Governance",
+    "metaDescription": "Board and liaison of Puebla's cluster ecosystem.",
+    "heroEyebrow": "Governance",
+    "heroTitle": "The ecosystem board",
+    "heroDescription": "The people who coordinate Puebla's cluster directory: the board and the institutional liaison.",
+    "boardTitle": "Board",
+    "boardDescription": "President, vice presidency, secretariat, and treasury of the ecosystem.",
+    "presidentRole": "President",
+    "viceRole": "Vice President",
+    "secretaryRole": "Secretary",
+    "treasurerRole": "Treasurer",
+    "vacant": "Vacant",
+    "liaisonTitle": "Liaison",
+    "liaisonDescription": "Government relations and public communication for the ecosystem.",
+    "governmentRelations": "Government relations",
+    "liaisonRole": "Liaison",
+    "publicRelations": "Public relations"
   },
   "Common": {
     "language": "Language",
