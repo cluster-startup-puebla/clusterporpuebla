@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import {
   filterClusters,
@@ -12,6 +13,7 @@ function cluster(partial: Partial<FilterableCluster> & Pick<FilterableCluster, "
     address: "",
     category: "transformacion",
     listingStatus: "activo",
+    searchTerms: [],
     ...partial,
   };
 }
@@ -76,5 +78,49 @@ describe("filterClusters", () => {
     const found = filterClusters(rows, { query: "", category: "all", status: "activo" });
     assert.equal(found.some((row) => row.listingStatus === "inactivo"), false);
     assert.equal(found.some((row) => row.name.includes("Mueble")), false);
+  });
+
+  it("matches a plural that is not in the official name", () => {
+    const found = filterClusters(
+      [
+        cluster({
+          name: "Clúster del Mueble y la Madera",
+          searchTerms: ["muebles", "carpinteria", "mobiliario"],
+        }),
+      ],
+      { query: "muebles", category: "all", status: "all" },
+    );
+    assert.equal(found.length, 1);
+  });
+});
+
+describe("directory search terms", () => {
+  const rows = JSON.parse(
+    readFileSync(new URL("../data/clusters.json", import.meta.url), "utf8"),
+  ).map((cluster: { name: string; legalName: string; address: string; searchTerms?: string[] }) => ({
+    name: cluster.name,
+    legalName: cluster.legalName ?? "",
+    address: cluster.address ?? "",
+    category: "transformacion" as const,
+    listingStatus: "activo" as const,
+    searchTerms: cluster.searchTerms ?? [],
+  }));
+
+  function namesFor(query: string) {
+    return filterClusters(rows, { query, category: "all", status: "all" }).map((row) => row.name);
+  }
+
+  it("finds furniture from the plural", () => {
+    assert.deepEqual(namesFor("muebles"), ["Clúster del Mueble y la Madera"]);
+    assert.deepEqual(namesFor("mueble"), ["Clúster del Mueble y la Madera"]);
+  });
+
+  it("finds agro from alimentos", () => {
+    assert.deepEqual(namesFor("alimentos"), ["Clúster Agroalimentario"]);
+  });
+
+  it("finds the creative economy from creativa and creativos", () => {
+    assert.deepEqual(namesFor("creativa"), ["Clúster de Economía Creativa"]);
+    assert.deepEqual(namesFor("creativos"), ["Clúster de Economía Creativa"]);
   });
 });

@@ -24,6 +24,7 @@ export type Cluster = {
   address: string;
   socials: string[];
   contacts: Contact[];
+  searchTerms?: string[];
 };
 
 export type ClusterWithSlug = Cluster & {

@@ -29,6 +29,7 @@ export type FilterableCluster = {
   address: string;
   category: ClusterCategory;
   listingStatus: ListingStatus;
+  searchTerms?: string[];
 };
 
 const CATEGORY_BY_ID: Record<number, ClusterCategory> = {
@@ -101,7 +102,8 @@ export function filterClusters<T extends FilterableCluster>(
 
   return clusters.filter((cluster) => {
     if (query) {
-      const haystack = fold(`${cluster.name} ${cluster.legalName} ${cluster.address}`);
+      const terms = cluster.searchTerms?.join(" ") ?? "";
+      const haystack = fold(`${cluster.name} ${cluster.legalName} ${cluster.address} ${terms}`);
       if (!haystack.includes(query)) return false;
     }
     if (filters.category !== "all" && cluster.category !== filters.category) return false;
