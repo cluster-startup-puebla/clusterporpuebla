@@ -39,5 +39,5 @@ export const boardSeats: BoardSeat[] = [
 export const liaison = {
   name: "María del Pilar Pozos",
   photo: "/gobernanza/maria-del-pilar-pozos.webp",
-  roleKeys: ["governmentRelations", "liaisonRole", "publicRelations"] as const,
+  roleKeys: ["liaisonRole"] as const,
 };
