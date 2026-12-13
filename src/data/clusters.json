@@ -29,7 +29,10 @@
       "agro",
       "campo",
       "agricultura",
-      "agricultores"
+      "agricultores",
+      "agroindustria",
+      "productores",
+      "produccion"
     ]
   },
   {
@@ -63,7 +66,11 @@
       "cultura",
       "cultural",
       "artistas",
-      "artistas visuales"
+      "artistas visuales",
+      "patrimonio",
+      "museos",
+      "galerias",
+      "industrias culturales"
     ]
   },
   {
@@ -101,7 +108,11 @@
       "autopartes",
       "automoviles",
       "vehiculos",
-      "automotriz"
+      "automotriz",
+      "proveeduria",
+      "proveedores",
+      "manufactura",
+      "metalmecanica"
     ]
   },
   {
@@ -127,7 +138,10 @@
       "obras",
       "inmobiliaria",
       "vivienda",
-      "constructoras"
+      "constructoras",
+      "infraestructura",
+      "edificacion",
+      "materiales"
     ]
   },
   {
@@ -163,7 +177,15 @@
       "creativas",
       "diseno",
       "diseño",
-      "industrias creativas"
+      "industrias creativas",
+      "cultura",
+      "cultural",
+      "publicidad",
+      "medios",
+      "contenido",
+      "animacion",
+      "diseno grafico",
+      "moda"
     ]
   },
   {
@@ -201,7 +223,11 @@
       "formacion",
       "formación",
       "capacitacion",
-      "universidades"
+      "universidades",
+      "innovacion",
+      "emprendimiento",
+      "emprendedores",
+      "investigacion"
     ]
   },
   {
@@ -243,7 +269,12 @@
       "electricidad",
       "electrico",
       "solar",
-      "gas"
+      "gas",
+      "sustentable",
+      "sostenible",
+      "renovables",
+      "renovable",
+      "medio ambiente"
     ]
   },
   {
@@ -281,7 +312,10 @@
       "onix",
       "ónix",
       "piedra",
-      "cantera"
+      "cantera",
+      "construccion",
+      "obra",
+      "materiales"
     ]
   },
   {
@@ -312,7 +346,13 @@
       "metalmecanica",
       "maquinaria",
       "herreria",
-      "acero"
+      "acero",
+      "construccion",
+      "obra",
+      "estructuras",
+      "automotriz",
+      "autopartes",
+      "manufactura"
     ]
   },
   {
@@ -344,7 +384,12 @@
       "mezcal",
       "agave",
       "maguey",
-      "destilados"
+      "destilados",
+      "agro",
+      "campo",
+      "agricultura",
+      "bebida",
+      "bebidas"
     ]
   },
   {
@@ -376,7 +421,9 @@
       "madera",
       "carpinteria",
       "carpintería",
-      "mobiliario"
+      "mobiliario",
+      "manufactura",
+      "ebanisteria"
     ]
   },
   {
@@ -410,7 +457,14 @@
       "plasticos",
       "plásticos",
       "reciclaje",
-      "economia circular"
+      "economia circular",
+      "sustentable",
+      "sostenible",
+      "medio ambiente",
+      "envase",
+      "empaque",
+      "polimeros",
+      "manufactura"
     ]
   },
   {
@@ -445,7 +499,12 @@
       "farmacéutica",
       "farmacia",
       "medicamentos",
-      "laboratorio"
+      "laboratorio",
+      "salud",
+      "medicina",
+      "medico",
+      "medica",
+      "manufactura"
     ]
   },
   {
@@ -477,7 +536,13 @@
       "destino",
       "promocion",
       "promoción",
-      "marca"
+      "marca",
+      "turismo",
+      "turistico",
+      "turistica",
+      "visitantes",
+      "viaje",
+      "viajes"
     ]
   },
   {
@@ -511,7 +576,14 @@
       "emprendimiento",
       "emprendedores",
       "innovacion",
-      "innovación"
+      "innovación",
+      "tecnologia",
+      "tecnologica",
+      "tecnologico",
+      "tech",
+      "digital",
+      "software",
+      "talento"
     ]
   },
   {
@@ -548,7 +620,13 @@
       "software",
       "sistemas",
       "digital",
-      "informatica"
+      "informatica",
+      "tecnologica",
+      "tecnologico",
+      "tecnologicas",
+      "tecnologias",
+      "tech",
+      "innovacion"
     ]
   },
   {
@@ -586,7 +664,11 @@
       "confeccion",
       "confección",
       "moda",
-      "telas"
+      "telas",
+      "manufactura",
+      "vestido",
+      "prendas",
+      "maquila"
     ]
   },
   {
@@ -614,7 +696,11 @@
     ],
     "searchTerms": [
       "atlixco",
-      "valle de atlixco"
+      "valle de atlixco",
+      "destino",
+      "visitantes",
+      "viaje",
+      "viajes"
     ]
   },
   {
@@ -643,7 +729,11 @@
     "searchTerms": [
       "chignahuapan",
       "zacatlan",
-      "zacatlán"
+      "zacatlán",
+      "destino",
+      "visitantes",
+      "viaje",
+      "viajes"
     ]
   },
   {
@@ -672,7 +762,11 @@
     "searchTerms": [
       "cholula",
       "san andres cholula",
-      "san pedro cholula"
+      "san pedro cholula",
+      "destino",
+      "visitantes",
+      "viaje",
+      "viajes"
     ]
   },
   {
@@ -705,7 +799,12 @@
       "teziutlan",
       "teziutlán",
       "montana",
-      "montaña"
+      "montaña",
+      "destino",
+      "visitantes",
+      "viaje",
+      "viajes",
+      "turismo"
     ]
   },
   {
@@ -730,7 +829,11 @@
     "searchTerms": [
       "xicotepec",
       "huauchinango",
-      "sierra norte"
+      "sierra norte",
+      "destino",
+      "visitantes",
+      "viaje",
+      "viajes"
     ]
   },
   {
@@ -764,7 +867,12 @@
       "centro historico",
       "centro histórico",
       "zocalo",
-      "zócalo"
+      "zócalo",
+      "destino",
+      "visitantes",
+      "viaje",
+      "viajes",
+      "turismo"
     ]
   },
   {
@@ -799,7 +907,16 @@
       "salud",
       "hospitales",
       "clinicas",
-      "clínicas"
+      "clínicas",
+      "destino",
+      "visitantes",
+      "viaje",
+      "viajes",
+      "medicina",
+      "medico",
+      "medica",
+      "bienestar",
+      "pacientes"
     ]
   }
 ]

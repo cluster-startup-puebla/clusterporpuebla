@@ -94,6 +94,19 @@ export function hasActiveFilters(filters: ClusterFilterState): boolean {
   );
 }
 
+/** Query must start a word, so "cultura" misses "agricultura" and "tic" misses "plásticos". */
+function matchesAtWordStart(haystack: string, query: string): boolean {
+  let from = 0;
+  while (from <= haystack.length - query.length) {
+    const at = haystack.indexOf(query, from);
+    if (at === -1) return false;
+    const startsWord = at === 0 || !/[a-z0-9]/.test(haystack[at - 1] ?? "");
+    if (startsWord) return true;
+    from = at + 1;
+  }
+  return false;
+}
+
 export function filterClusters<T extends FilterableCluster>(
   clusters: T[],
   filters: ClusterFilterState,
@@ -104,7 +117,7 @@ export function filterClusters<T extends FilterableCluster>(
     if (query) {
       const terms = cluster.searchTerms?.join(" ") ?? "";
       const haystack = fold(`${cluster.name} ${cluster.legalName} ${cluster.address} ${terms}`);
-      if (!haystack.includes(query)) return false;
+      if (!matchesAtWordStart(haystack, query)) return false;
     }
     if (filters.category !== "all" && cluster.category !== filters.category) return false;
     if (filters.status !== "all" && cluster.listingStatus !== filters.status) return false;
