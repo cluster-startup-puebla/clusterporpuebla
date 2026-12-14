@@ -15,19 +15,19 @@ export const boardLead: BoardSeat = {
   photo: "/gobernanza/roberto-javier-lopez-blanco.webp",
 };
 
+export const boardVice: BoardSeat = {
+  name: "Yamil Álvarez",
+  roleKey: "viceRole",
+  clusterSlug: "cluster-de-startups-e-innovacion",
+  photo: "/gobernanza/yamil-alvarez.webp",
+};
+
 export const boardSeats: BoardSeat[] = [
   {
     name: "Silvia Ávila Cholula",
     roleKey: "secretaryRole",
     clusterSlug: "cluster-de-plasticos-y-economia-circular",
     photo: "/gobernanza/silvia-avila-blanco.webp",
-  },
-  {
-    name: "Yamil Álvarez",
-    roleKey: "viceRole",
-    clusterSlug: "cluster-de-startups-e-innovacion",
-    photo: "/gobernanza/yamil-alvarez.webp",
-    leadsMobileStack: true,
   },
   {
     name: "",
@@ -39,5 +39,4 @@ export const boardSeats: BoardSeat[] = [
 export const liaison = {
   name: "María del Pilar Pozos",
   photo: "/gobernanza/maria-del-pilar-pozos.webp",
-  roleKeys: ["liaisonRole"] as const,
 };

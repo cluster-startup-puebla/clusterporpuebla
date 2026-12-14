@@ -1,6 +1,7 @@
 import clustersData from "@/data/clusters.json";
 import {
   categoryOf,
+  isListedCluster,
   listingStatusOf,
   type ClusterCategory,
   type ListingStatus,
@@ -44,7 +45,7 @@ export function slugify(input: string): string {
 
 export async function getClusters(): Promise<ClusterWithSlug[]> {
   const showPhones = memberPhonesVisible(process.env.SHOW_MEMBER_PHONES);
-  return (clustersData as Cluster[]).map((c) => {
+  return (clustersData as Cluster[]).filter((c) => isListedCluster(c.status)).map((c) => {
     const cluster = {
       ...c,
       slug: slugify(c.name),

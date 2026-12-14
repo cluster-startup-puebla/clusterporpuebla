@@ -86,6 +86,11 @@ export function listingStatusOf(status: string): ListingStatus {
   throw new Error(`Unknown cluster status: ${status}`);
 }
 
+/** Public directory lists clusters whose source status is Activo. */
+export function isListedCluster(status: string): boolean {
+  return status.trim().toLowerCase() === "activo";
+}
+
 export function hasActiveFilters(filters: ClusterFilterState): boolean {
   return (
     filters.query.trim() !== "" ||

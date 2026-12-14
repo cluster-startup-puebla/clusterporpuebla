@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import {
   filterClusters,
+  isListedCluster,
   listingStatusOf,
   type FilterableCluster,
 } from "./cluster-filters.ts";
@@ -107,6 +108,19 @@ describe("filterClusters", () => {
       { query: "muebles", category: "all", status: "all" },
     );
     assert.equal(found.length, 1);
+  });
+});
+
+describe("public directory", () => {
+  const rows = JSON.parse(
+    readFileSync(new URL("../data/clusters.json", import.meta.url), "utf8"),
+  ) as { name: string; status: string }[];
+
+  it("lists only the 18 clusters whose status is Activo", () => {
+    const listed = rows.filter((row) => isListedCluster(row.status));
+    assert.equal(listed.length, 18);
+    assert.equal(listed.every((row) => row.status === "Activo"), true);
+    assert.equal(rows.some((row) => row.status !== "Activo" && isListedCluster(row.status)), false);
   });
 });
 

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { OrgChart, Portrait, type OrgPerson } from "@/components/governance/OrgChart";
-import { boardLead, boardSeats, liaison, type BoardSeat } from "@/data/governance";
+import { OrgChart, type OrgPerson } from "@/components/governance/OrgChart";
+import { boardLead, boardSeats, boardVice, liaison, type BoardSeat } from "@/data/governance";
 import { getClusters } from "@/lib/clusters";
 import type { LocalePageProps } from "@/modules/cores/i18n/src/interfaces/i18n.interface";
 
@@ -81,27 +81,14 @@ export default async function GovernancePage({ params }: LocalePageProps) {
               <p className="mt-4 text-brand-text">{t("boardDescription")}</p>
             </div>
             <div className="lg:col-span-8">
-              <OrgChart lead={personFrom(boardLead)} people={boardSeats.map(personFrom)} />
-            </div>
-          </div>
-        </section>
-
-        <section className="border-t border-brand-border">
-          <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-            <h2 className="text-3xl font-bold text-brand-text-body">{t("liaisonTitle")}</h2>
-            <p className="mt-4 max-w-2xl text-brand-text">{t("liaisonDescription")}</p>
-            <div className="mt-10 flex items-start gap-5 border-t border-brand-border py-8">
-              <Portrait name={liaison.name} photo={liaison.photo} />
-              <div>
-                <h3 className="text-xl font-semibold text-brand-text-body">{liaison.name}</h3>
-                <ul className="mt-3 flex flex-col gap-1">
-                  {liaison.roleKeys.map((key) => (
-                    <li key={key} className="text-sm text-brand-text">
-                      {t(key)}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <OrgChart
+                levels={[
+                  { people: [personFrom(boardLead)], featured: true },
+                  { people: [personFrom(boardVice)] },
+                  { people: boardSeats.map(personFrom) },
+                  { people: [{ name: liaison.name, photo: liaison.photo }] },
+                ]}
+              />
             </div>
           </div>
         </section>

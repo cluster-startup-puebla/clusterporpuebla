@@ -33,7 +33,7 @@ export async function generateMetadata({
   const description = t("homeDescription");
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: {
       canonical: `/${locale}`,

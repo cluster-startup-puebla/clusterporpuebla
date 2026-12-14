@@ -4,14 +4,14 @@
     "clusters": "Clústeres",
     "directory": "Directorio",
     "collaboration": "Colaboración",
-    "governance": "Gobernanza",
+    "governance": "Consejo",
     "resources": "Recursos",
     "contact": "Contacto",
     "registerCompany": "Registrar Empresa"
   },
   "Hero": {
-    "title": "Encuentra el clúster de tu sector",
-    "subtitle": "24 clústeres del ecosistema productivo de Puebla. Busca por nombre, razón social o municipio.",
+    "title": "Ecosistema de Clústeres de Puebla",
+    "subtitle": "18 clústeres del ecosistema productivo de Puebla. Busca por nombre, razón social o municipio.",
     "searchPlaceholder": "Nombre, razón social o municipio",
     "searchButton": "Buscar",
     "searchLabel": "Buscar un clúster",
@@ -41,7 +41,7 @@
     }
   },
   "Clusters": {
-    "title": "Explora Nuestros 24 Clusters Industriales",
+    "title": "Explora Nuestros 18 Clusters Industriales",
     "subtitle": "Cada cluster representa un ecosistema articulado de empresas, talento e infraestructura especializada. Encuentra tu sector y conecta con oportunidades de negocio, colaboración y crecimiento.",
     "companies": "empresas activas",
     "location": "Ubicación",
@@ -81,8 +81,9 @@
   "Footer": {
     "column1": {
       "title": "Directorio",
-      "description": "Directorio de los 24 clústeres del ecosistema productivo de Puebla, con el apoyo del Gobierno del Estado y SEDETRA."
+      "description": "Directorio de los 18 clústeres del ecosistema productivo de Puebla, con el apoyo del Gobierno del Estado y SEDETRA."
     },
+    "contactLabel": "Contacto",
     "directoryLink": "Ver los clústeres",
     "supportLabel": "Con el apoyo de",
     "support": {
@@ -115,8 +116,8 @@
     "Secretario": "Secretario"
   },
   "Meta": {
-    "homeTitle": "Clústeres de Puebla — Directorio del ecosistema",
-    "homeDescription": "Directorio oficial de los 24 clústeres del ecosistema productivo del Estado de Puebla. Conoce su razón social, ubicación, contactos y postula a colaborar.",
+    "homeTitle": "Ecosistema de Clústeres de Puebla",
+    "homeDescription": "Directorio oficial de los 18 clústeres del ecosistema productivo del Estado de Puebla. Conoce su razón social, ubicación, contactos y postula a colaborar.",
     "clusterDescriptionWithLegal": "{legalName} — perfil oficial dentro del ecosistema de clústeres del Estado de Puebla. Contactos, dirección y redes.",
     "clusterDescription": "{name} — perfil dentro del ecosistema de clústeres del Estado de Puebla.",
     "notFoundTitle": "Clúster no encontrado"
@@ -133,11 +134,11 @@
     "empty": "—"
   },
   "Governance": {
-    "metaTitle": "Gobernanza",
-    "metaDescription": "Mesa directiva y enlace del ecosistema de clústeres de Puebla.",
-    "heroEyebrow": "Gobernanza",
+    "metaTitle": "Consejo",
+    "metaDescription": "Mesa directiva del ecosistema de clústeres de Puebla.",
+    "heroEyebrow": "Consejo",
     "heroTitle": "La mesa del ecosistema",
-    "heroDescription": "Quienes coordinan el directorio de clústeres de Puebla: la mesa directiva y el enlace institucional.",
+    "heroDescription": "Quienes coordinan el directorio de clústeres de Puebla.",
     "boardTitle": "Mesa directiva",
     "boardDescription": "El presidente, la vicepresidencia, la secretaría y la tesorería del ecosistema.",
     "presidentRole": "Presidente",
@@ -148,6 +149,9 @@
     "liaisonTitle": "Enlace",
     "liaisonDescription": "Relación con gobierno y comunicación pública del ecosistema.",
     "liaisonRole": "Relaciones Gubernamentales y Públicas"
+  },
+  "Contact": {
+    "title": "Contacto"
   },
   "Common": {
     "language": "Idioma",

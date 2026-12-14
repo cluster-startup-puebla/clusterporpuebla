@@ -4,13 +4,11 @@ import { Search, X } from "lucide-react";
 import { useTranslations } from "next-intl";
 import {
   CLUSTER_CATEGORIES,
-  LISTING_STATUSES,
   filterClusters,
   hasActiveFilters,
   type ClusterCategory,
   type ClusterFilterState,
   type FilterableCluster,
-  type ListingStatus,
 } from "@/lib/cluster-filters";
 
 type FilterOption<T extends string> = {
@@ -43,15 +41,6 @@ export default function ClusterFilters<T extends FilterableCluster>({
       value,
       label: t(`filters.categories.${value}`),
       count: countWith(clusters, filters, { category: value }),
-    })),
-  ];
-
-  const statusOptions: FilterOption<ListingStatus>[] = [
-    { value: "all", label: t("filters.all"), count: countWith(clusters, filters, { status: "all" }) },
-    ...LISTING_STATUSES.map((value) => ({
-      value,
-      label: t(`filters.statuses.${value}`),
-      count: countWith(clusters, filters, { status: value }),
     })),
   ];
 
@@ -89,19 +78,12 @@ export default function ClusterFilters<T extends FilterableCluster>({
         ) : null}
       </div>
 
-      <div className="mt-5 grid gap-5 lg:grid-cols-2">
+      <div className="mt-5">
         <FilterGroup
           label={t("filters.type")}
           value={filters.category}
           options={typeOptions}
           onChange={(category) => onChange({ category })}
-        />
-        <FilterGroup
-          label={t("filters.status")}
-          hint={t("filters.statusHint")}
-          value={filters.status}
-          options={statusOptions}
-          onChange={(status) => onChange({ status })}
         />
       </div>
 

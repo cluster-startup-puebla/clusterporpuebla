@@ -79,6 +79,13 @@ body {
   align-items: center;
 }
 
+.org-chart-level {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+
 .org-chart-stem {
   display: none;
   width: 1px;
@@ -98,9 +105,13 @@ body {
 }
 
 @media (max-width: 767px) {
+  .org-chart-level + .org-chart-level {
+    margin-top: 3rem;
+  }
+
   .org-chart-row {
     gap: 4.5rem;
-    margin-top: 3rem;
+    margin-top: 0;
   }
 
   .org-chart-cell[data-mobile-first] {

@@ -4,14 +4,14 @@
     "clusters": "Clusters",
     "directory": "Directory",
     "collaboration": "Collaboration",
-    "governance": "Governance",
+    "governance": "Council",
     "resources": "Resources",
     "contact": "Contact",
     "registerCompany": "Register Company"
   },
   "Hero": {
-    "title": "Find the cluster for your sector",
-    "subtitle": "24 clusters in Puebla's productive ecosystem. Search by name, legal name, or municipality.",
+    "title": "Puebla Clusters Ecosystem",
+    "subtitle": "18 clusters in Puebla's productive ecosystem. Search by name, legal name, or municipality.",
     "searchPlaceholder": "Name, legal name, or municipality",
     "searchButton": "Search",
     "searchLabel": "Find a cluster",
@@ -41,7 +41,7 @@
     }
   },
   "Clusters": {
-    "title": "Explore Our 24 Industrial Clusters",
+    "title": "Explore Our 18 Industrial Clusters",
     "subtitle": "Each cluster represents an articulated ecosystem of companies, talent, and specialized infrastructure. Find your sector and connect with business opportunities, collaboration, and growth.",
     "companies": "active companies",
     "location": "Location",
@@ -81,8 +81,9 @@
   "Footer": {
     "column1": {
       "title": "Directory",
-      "description": "Directory of Puebla's 24 clusters, with the support of the State Government and SEDETRA."
+      "description": "Directory of Puebla's 18 clusters, with the support of the State Government and SEDETRA."
     },
+    "contactLabel": "Contact",
     "directoryLink": "See the clusters",
     "supportLabel": "With the support of",
     "support": {
@@ -115,8 +116,8 @@
     "Secretario": "Secretary"
   },
   "Meta": {
-    "homeTitle": "Clústeres de Puebla — Directory of the ecosystem",
-    "homeDescription": "Official directory of the 24 clusters in the productive ecosystem of the State of Puebla. Discover their legal name, location, contacts and apply to collaborate.",
+    "homeTitle": "Puebla Clusters Ecosystem",
+    "homeDescription": "Official directory of the 18 clusters in the productive ecosystem of the State of Puebla. Discover their legal name, location, contacts and apply to collaborate.",
     "clusterDescriptionWithLegal": "{legalName} — official profile within the cluster ecosystem of the State of Puebla. Contacts, address and social media.",
     "clusterDescription": "{name} — profile within the cluster ecosystem of the State of Puebla.",
     "notFoundTitle": "Cluster not found"
@@ -133,11 +134,11 @@
     "empty": "—"
   },
   "Governance": {
-    "metaTitle": "Governance",
-    "metaDescription": "Board and liaison of Puebla's cluster ecosystem.",
-    "heroEyebrow": "Governance",
+    "metaTitle": "Council",
+    "metaDescription": "Board of Puebla's cluster ecosystem.",
+    "heroEyebrow": "Council",
     "heroTitle": "The ecosystem board",
-    "heroDescription": "The people who coordinate Puebla's cluster directory: the board and the institutional liaison.",
+    "heroDescription": "The people who coordinate Puebla's cluster directory.",
     "boardTitle": "Board",
     "boardDescription": "President, vice presidency, secretariat, and treasury of the ecosystem.",
     "presidentRole": "President",
@@ -148,6 +149,9 @@
     "liaisonTitle": "Liaison",
     "liaisonDescription": "Government relations and public communication for the ecosystem.",
     "liaisonRole": "Government and public relations"
+  },
+  "Contact": {
+    "title": "Contact"
   },
   "Common": {
     "language": "Language",

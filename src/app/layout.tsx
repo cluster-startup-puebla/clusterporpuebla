@@ -21,11 +21,11 @@ const SITE_URL =
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Clústeres de Puebla — Directorio del ecosistema",
+    default: "Ecosistema de Clústeres de Puebla",
     template: "%s · Clústeres de Puebla",
   },
   description:
-    "Directorio oficial de los 22 clústeres del ecosistema productivo del Estado de Puebla. Conoce su razón social, ubicación, contactos y postula a colaborar.",
+    "Directorio oficial de los 18 clústeres del ecosistema productivo del Estado de Puebla. Conoce su razón social, ubicación, contactos y postula a colaborar.",
   keywords: [
     "Clústeres de Puebla",
     "Clúster por Puebla",
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "es_MX",
     siteName: "Clústeres de Puebla",
-    title: "Clústeres de Puebla — Directorio del ecosistema",
+    title: "Ecosistema de Clústeres de Puebla",
     description:
-      "Directorio oficial de los 22 clústeres del ecosistema productivo del Estado de Puebla.",
+      "Directorio oficial de los 18 clústeres del ecosistema productivo del Estado de Puebla.",
     images: [
       {
         url: "/og-ecosistema.jpg",
@@ -56,9 +56,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Clústeres de Puebla — Directorio del ecosistema",
+    title: "Ecosistema de Clústeres de Puebla",
     description:
-      "Directorio oficial de los 22 clústeres del ecosistema productivo del Estado de Puebla.",
+      "Directorio oficial de los 18 clústeres del ecosistema productivo del Estado de Puebla.",
     images: ["/og-ecosistema.jpg"],
   },
   robots: {

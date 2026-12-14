@@ -3,7 +3,7 @@ import { Link } from "@/modules/cores/i18n/src/config/routing";
 
 export type OrgPerson = {
   name: string;
-  role: string;
+  role?: string;
   clusterName?: string;
   clusterSlug?: string;
   photo?: string;
@@ -60,7 +60,9 @@ function OrgNode({ person, featured = false }: { person: OrgPerson; featured?: b
       <span className={`mt-4 font-semibold text-brand-text-body ${featured ? "text-xl" : "text-base"}`}>
         {person.name}
       </span>
-      <span className="mt-1 text-xs font-semibold uppercase tracking-widest text-brand-primary">{person.role}</span>
+      {person.role ? (
+        <span className="mt-1 text-xs font-semibold uppercase tracking-widest text-brand-primary">{person.role}</span>
+      ) : null}
       {person.clusterName && person.clusterSlug ? (
         <Link
           href={`/cluster/${person.clusterSlug}`}
@@ -73,27 +75,38 @@ function OrgNode({ person, featured = false }: { person: OrgPerson; featured?: b
   );
 }
 
-export function OrgChart({ lead, people }: { lead: OrgPerson; people: OrgPerson[] }) {
-  const cols = people.length === 2 ? "2" : people.length >= 3 ? "3" : "1";
+export type OrgLevel = {
+  people: OrgPerson[];
+  featured?: boolean;
+};
 
+export function OrgChart({ levels }: { levels: OrgLevel[] }) {
   return (
     <div className="org-chart">
-      <OrgNode person={lead} featured />
-      {people.length > 0 ? <span className="org-chart-stem" aria-hidden="true" /> : null}
-      {people.length > 0 ? (
-        <ul className="org-chart-row" data-cols={cols}>
-          {people.map((person) => (
-            <li
-              key={person.vacant ? person.role : person.name}
-              className="org-chart-cell"
-              data-mobile-first={person.leadsMobileStack ? "" : undefined}
-            >
-              <span className="org-chart-stem" aria-hidden="true" />
-              <OrgNode person={person} />
-            </li>
-          ))}
-        </ul>
-      ) : null}
+      {levels.map((level, index) => {
+        const cols = level.people.length === 2 ? "2" : level.people.length >= 3 ? "3" : "1";
+        return (
+          <div key={index} className="org-chart-level">
+            {index > 0 ? <span className="org-chart-stem" aria-hidden="true" /> : null}
+            {level.people.length <= 1 ? (
+              level.people[0] ? <OrgNode person={level.people[0]} featured={level.featured} /> : null
+            ) : (
+              <ul className="org-chart-row" data-cols={cols}>
+                {level.people.map((person) => (
+                  <li
+                    key={person.vacant ? person.role ?? person.name : person.name}
+                    className="org-chart-cell"
+                    data-mobile-first={person.leadsMobileStack ? "" : undefined}
+                  >
+                    <span className="org-chart-stem" aria-hidden="true" />
+                    <OrgNode person={person} />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 }
