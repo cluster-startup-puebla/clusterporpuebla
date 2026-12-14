@@ -52,6 +52,13 @@ export default async function GovernancePage({ params }: LocalePageProps) {
 
   function personFrom(seat: BoardSeat): OrgPerson {
     const cluster = seat.clusterSlug ? clusterBySlug.get(seat.clusterSlug) : undefined;
+    const rationale = seat.rationaleKey
+      ? {
+          lead: t(`${seat.rationaleKey}Lead`),
+          why: t(`${seat.rationaleKey}Why`),
+          close: t(`${seat.rationaleKey}Close`),
+        }
+      : undefined;
     return {
       name: seat.vacant ? t("vacant") : seat.name,
       role: t(seat.roleKey),
@@ -61,6 +68,7 @@ export default async function GovernancePage({ params }: LocalePageProps) {
       photo: seat.photo,
       vacant: seat.vacant,
       leadsMobileStack: seat.leadsMobileStack,
+      rationale,
     };
   }
 
@@ -84,6 +92,8 @@ export default async function GovernancePage({ params }: LocalePageProps) {
             </div>
             <div className="lg:col-span-8">
               <OrgChart
+                closeLabel={t("seatClose")}
+                viewClusterLabel={t("seatViewCluster")}
                 levels={[
                   { people: [personFrom(boardLead)], featured: true },
                   { people: [personFrom(boardVice)] },

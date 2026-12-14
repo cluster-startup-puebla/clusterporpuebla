@@ -6,6 +6,8 @@ export type BoardSeat = {
   vacant?: boolean;
   /** On a narrow screen this seat sits directly under the president. */
   leadsMobileStack?: boolean;
+  /** Copy key for the seat rationale shown in the dialog. */
+  rationaleKey?: "president" | "vice" | "secretary";
 };
 
 export const boardLead: BoardSeat = {
@@ -13,6 +15,7 @@ export const boardLead: BoardSeat = {
   roleKey: "presidentRole",
   clusterSlug: "cluster-de-educacion-y-desarrollo-del-talento",
   photo: "/gobernanza/roberto-javier-lopez-blanco.webp",
+  rationaleKey: "president",
 };
 
 export const boardVice: BoardSeat = {
@@ -20,6 +23,7 @@ export const boardVice: BoardSeat = {
   roleKey: "viceRole",
   clusterSlug: "cluster-de-startups-e-innovacion",
   photo: "/gobernanza/yamil-alvarez.webp",
+  rationaleKey: "vice",
 };
 
 export const boardSeats: BoardSeat[] = [
@@ -28,6 +32,7 @@ export const boardSeats: BoardSeat[] = [
     roleKey: "secretaryRole",
     clusterSlug: "cluster-de-plasticos-y-economia-circular",
     photo: "/gobernanza/silvia-avila-blanco.webp",
+    rationaleKey: "secretary",
   },
   {
     name: "",

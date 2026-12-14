@@ -148,7 +148,18 @@
     "vacant": "Vacant",
     "liaisonTitle": "Liaison",
     "liaisonDescription": "Government relations and public communication for the ecosystem.",
-    "liaisonRole": "Government and public relations"
+    "liaisonRole": "Government and public relations",
+    "seatClose": "Close",
+    "seatViewCluster": "View cluster",
+    "presidentLead": "Puebla is the country's leading education hub, and the knowledge economy is built from here.",
+    "presidentWhy": "It is strategic for this cluster to chair the council from its founding, given the structure and complexity of the challenge.",
+    "presidentClose": "Knowledge first, for social wellbeing.",
+    "viceLead": "Technology-based companies now stand among the sectors leading economic and social development worldwide.",
+    "viceWhy": "It is strategic for this sector to hold the vice presidency, to bring momentum to the ecosystem and drive technology absorption across the state.",
+    "viceClose": "Technology, as a bridge to business competitiveness.",
+    "secretaryLead": "Companies in the circular economy have shown they last longer in the market and earn stronger loyalty from employees and consumers.",
+    "secretaryWhy": "This cluster's seat on the board is strategic: it aligns Puebla's ecosystem with global priorities and puts the environment and new regulations first.",
+    "secretaryClose": "The circular economy, as a cross-cutting axis of business and social development for future generations."
   },
   "Contact": {
     "title": "Contact"

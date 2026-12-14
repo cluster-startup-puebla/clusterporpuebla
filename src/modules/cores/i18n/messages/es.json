@@ -148,7 +148,18 @@
     "vacant": "Vacante",
     "liaisonTitle": "Enlace",
     "liaisonDescription": "Relación con gobierno y comunicación pública del ecosistema.",
-    "liaisonRole": "Relaciones Gubernamentales y Públicas"
+    "liaisonRole": "Relaciones Gubernamentales y Públicas",
+    "seatClose": "Cerrar",
+    "seatViewCluster": "Ver clúster",
+    "presidentLead": "Puebla es el hub educativo más importante del país y desde aquí se genera la economía del conocimiento.",
+    "presidentWhy": "Es estratégico que este clúster presida el consejo desde su fundación, por la estructura y la complejidad del reto.",
+    "presidentClose": "El conocimiento, por delante, para el bienestar social.",
+    "viceLead": "Las empresas de base tecnológica se han posicionado entre los sectores que lideran el desarrollo económico y social en el mundo.",
+    "viceWhy": "Es estratégico que este sector asuma la vicepresidencia, para dar dinamismo al ecosistema e impulsar la absorción tecnológica en el Estado.",
+    "viceClose": "La tecnología, como puente para la competitividad empresarial.",
+    "secretaryLead": "Las empresas que participan en la economía circular han demostrado mayor permanencia en el mercado y mayor lealtad de sus colaboradores y consumidores.",
+    "secretaryWhy": "Es estratégica la participación de este clúster en la mesa directiva, para alinear al ecosistema de Puebla con las prioridades mundiales y poner por delante el medio ambiente y las nuevas regulaciones.",
+    "secretaryClose": "La economía circular, como eje transversal del desarrollo empresarial y social para las futuras generaciones."
   },
   "Contact": {
     "title": "Contacto"

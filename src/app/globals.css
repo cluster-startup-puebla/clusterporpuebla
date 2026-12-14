@@ -73,6 +73,24 @@ body {
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
 }
 
+.seat-dialog {
+  width: min(36rem, calc(100vw - 2rem));
+  max-height: min(40rem, calc(100dvh - 2rem));
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--brand-color-border);
+  border-radius: 1.5rem;
+  background: var(--brand-color-card);
+  color: var(--brand-color-text-body);
+  text-align: left;
+  box-shadow: 0 24px 80px rgb(1 31 33 / 0.28);
+}
+
+.seat-dialog::backdrop {
+  background: rgb(1 31 33 / 0.62);
+}
+
 .org-chart {
   display: flex;
   flex-direction: column;
