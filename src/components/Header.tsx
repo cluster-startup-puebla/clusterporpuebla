@@ -10,7 +10,7 @@ const NAV_LINKS: { href: string; key: "home" | "collaboration" | "clusters" | "g
   { href: "/#home", key: "home" },
   { href: "/#directory", key: "collaboration" },
   { href: "/#clusters", key: "clusters" },
-  { href: "/gobernanza", key: "governance" },
+  { href: "/consejo", key: "governance" },
   { href: "/#contact", key: "contact" },
 ];
 

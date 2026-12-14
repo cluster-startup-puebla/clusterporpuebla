@@ -17,10 +17,10 @@ export async function generateMetadata({ params }: LocalePageProps): Promise<Met
     title,
     description,
     alternates: {
-      canonical: `/${locale}/gobernanza`,
+      canonical: `/${locale}/consejo`,
       languages: {
-        es: "/es/gobernanza",
-        en: "/en/gobernanza",
+        es: "/es/consejo",
+        en: "/en/consejo",
       },
     },
     openGraph: {
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: LocalePageProps): Promise<Met
       locale: locale === "en" ? "en_US" : "es_MX",
       title,
       description,
-      url: `/${locale}/gobernanza`,
+      url: `/${locale}/consejo`,
       siteName: "Clústeres de Puebla",
       images: [
         {
@@ -48,14 +48,16 @@ export default async function GovernancePage({ params }: LocalePageProps) {
     getTranslations({ locale, namespace: "Governance" }),
     getClusters(),
   ]);
-  const clusterName = new Map(clusters.map((cluster) => [cluster.slug, cluster.name]));
+  const clusterBySlug = new Map(clusters.map((cluster) => [cluster.slug, cluster]));
 
   function personFrom(seat: BoardSeat): OrgPerson {
+    const cluster = seat.clusterSlug ? clusterBySlug.get(seat.clusterSlug) : undefined;
     return {
       name: seat.vacant ? t("vacant") : seat.name,
       role: t(seat.roleKey),
-      clusterName: seat.clusterSlug ? clusterName.get(seat.clusterSlug) : undefined,
+      clusterName: cluster?.name,
       clusterSlug: seat.clusterSlug,
+      clusterLogo: cluster?.logo || undefined,
       photo: seat.photo,
       vacant: seat.vacant,
       leadsMobileStack: seat.leadsMobileStack,
