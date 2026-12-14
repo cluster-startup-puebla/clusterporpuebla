@@ -91,9 +91,7 @@
       "sedetra": "SEDETRA",
       "cincoDeMayo": "Puebla Cinco de Mayo"
     },
-    "copyright": "© {year} Directorio de clústeres de Puebla. Iniciativa con el Gobierno del Estado de Puebla y SEDETRA.",
-    "madeBy": "elaborado con",
-    "madeByConnector": "por"
+    "copyright": "© {year} Directorio de clústeres de Puebla. Iniciativa con el Gobierno del Estado de Puebla y SEDETRA."
   },
   "Status": {
     "Activo": "Activo",

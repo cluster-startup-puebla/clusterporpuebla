@@ -56,20 +56,9 @@ export default function Footer() {
           ))}
         </ul>
 
-        <div className="mt-12 flex flex-col items-center gap-2 border-t border-brand-border pt-8">
+        <div className="mt-12 border-t border-brand-border pt-8">
           <p className="text-center text-sm text-brand-text">
             {t("copyright", { year: new Date().getFullYear() })}
-          </p>
-          <p className="text-center text-xs text-brand-text">
-            {t("madeBy")} <span aria-label="amor" role="img">❤️</span> {t("madeByConnector")}{" "}
-            <a
-              href="https://sabia.dev"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-brand-primary hover:text-brand-yellow"
-            >
-              sabia.dev
-            </a>
           </p>
         </div>
       </div>

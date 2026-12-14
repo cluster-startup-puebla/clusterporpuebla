@@ -91,9 +91,7 @@
       "sedetra": "SEDETRA",
       "cincoDeMayo": "Puebla Cinco de Mayo"
     },
-    "copyright": "© {year} Directory of Puebla's clusters. Initiative with the Government of the State of Puebla and SEDETRA.",
-    "madeBy": "made with",
-    "madeByConnector": "by"
+    "copyright": "© {year} Directory of Puebla's clusters. Initiative with the Government of the State of Puebla and SEDETRA."
   },
   "Status": {
     "Activo": "Active",
